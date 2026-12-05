@@ -70,8 +70,8 @@ Props: `children`, `className`, `glowColor`, `disableHoverInversion`, `disableHo
 1. **Container:**
    `relative group bg-[var(--card-bg)] border border-[var(--line-color)] transition-all duration-300 flex flex-col`
 2. **Solid Backing Layer (`z-[-1]`):**
-   `<div className="absolute inset-0 bg-[var(--card-bg)] pointer-events-none z-[-1] transition-colors duration-500" />`
-   Prevents infinite grid lines from bleeding through cards that override `className` with semi-transparent backgrounds (e.g., `bg-[#1c1c1c]/50`, `bg-[#FFA116]/10`).
+   `<div className="absolute inset-0 rounded-[inherit] bg-[var(--card-bg)] pointer-events-none z-[-1] transition-colors duration-500" />`
+   Prevents infinite grid lines from bleeding through cards that override `className` with semi-transparent backgrounds (e.g., `bg-[#1c1c1c]/50`, `bg-[#FFA116]/10`), while `rounded-[inherit]` ensures curved cards (`rounded-3xl`) do not leak dark corner tips outside their border radius.
 3. **1px Infinite Hairline Extensions (`z-[-2]`):**
    Rendered unless `disableInfiniteLines` is `true`, styled with `*:bg-[var(--line-color)] *:transition-colors *:duration-500`:
     - Top horizontal: `top-[-1px] left-[-100vw] right-[-100vw] h-[1px]`

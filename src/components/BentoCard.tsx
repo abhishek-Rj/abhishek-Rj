@@ -24,7 +24,7 @@ export const BentoCard: React.FC<BentoCardProps> = ({
             {...props}
         >
             {/* Solid backing to ensure transparent custom backgrounds don't reveal lines beneath */}
-            <div className="absolute inset-0 bg-[var(--card-bg)] pointer-events-none z-[-1] transition-colors duration-500" />
+            <div className="absolute inset-0 rounded-[inherit] bg-[var(--card-bg)] pointer-events-none z-[-1] transition-colors duration-500" />
             
             {/* Infinitely extending border lines - solid color prevents additive brightness on overlaps */}
             {!disableInfiniteLines && (
@@ -37,7 +37,7 @@ export const BentoCard: React.FC<BentoCardProps> = ({
             )}
             {glowColor && (
                 <div
-                    className="absolute inset-0 opacity-0 group-hover:opacity-20 transition-opacity duration-500 pointer-events-none z-0"
+                    className="absolute inset-0 rounded-[inherit] opacity-0 group-hover:opacity-20 transition-opacity duration-500 pointer-events-none z-0"
                     style={{ background: `radial-gradient(circle at center, ${glowColor} 0%, transparent 70%)` }}
                 />
             )}
