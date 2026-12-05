@@ -304,7 +304,7 @@ function Home() {
 
                 {/* X Card */}
                 <BentoCard
-                    className="flex-1 bg-[var(--card-subtle-bg)] p-4 flex items-center justify-center relative group min-h-[100px]"
+                    className="flex-1 bg-[var(--card-deep-bg)] p-4 flex items-center justify-center relative group min-h-[100px]"
                     glowColor="rgba(255, 255, 255, 0.1)"
                 >
                     <a
@@ -330,7 +330,7 @@ function Home() {
                     rel="noopener noreferrer"
                     className="block w-full h-full cursor-pointer"
                 >
-                    <div className="w-full h-full bg-[var(--card-tint-bg)] group-hover:bg-transparent rounded-[22px] p-6 flex flex-col justify-between transition-colors duration-500">
+                    <div className="w-full h-full bg-[var(--card-deep-bg)] group-hover:bg-transparent rounded-[22px] p-6 flex flex-col justify-between transition-colors duration-500">
                         <div className="flex justify-between items-start mb-4">
                             <div className="px-3 py-1 rounded-full bg-white/10 group-hover:bg-[var(--invert-text)]/10 text-xs font-medium text-white group-hover:text-[var(--invert-text)] transition-colors backdrop-blur-md">
                                 Latest Post

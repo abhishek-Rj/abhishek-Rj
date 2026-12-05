@@ -33,8 +33,7 @@
   --invert-text: #0a0a0a;
   --card-bg: #000000;
   --line-color: #1c1c1c;
-  --card-tint-bg: color-mix(in srgb, var(--card-bg) 89%, var(--invert-bg) 11%);
-  --card-subtle-bg: color-mix(in srgb, var(--card-bg) 93%, var(--invert-bg) 7%);
+  --card-deep-bg: color-mix(in srgb, var(--card-bg) 55%, #000000 45%);
 }
 
 body {
