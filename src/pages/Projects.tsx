@@ -1,4 +1,5 @@
 import { BentoCard } from "../components/BentoCard";
+import { SEO } from "../components/SEO";
 import { FaAws } from "react-icons/fa";
 import {
   SiNextdotjs,
@@ -334,6 +335,11 @@ const projects = [
 export default function Projects() {
   return (
     <div className="w-full h-full flex flex-col px-4 md:px-0 animate-in fade-in slide-in-from-bottom-4 duration-700">
+      <SEO
+        title="Projects | Abhishek Raj"
+        description="Software engineering projects by Abhishek Raj — ProcWatch, CollabNote, Russhx, VAWD Image, Web World, and systems programming work in C++, Rust, Go, Next.js, and Linux."
+        path="/projects"
+      />
       <div className="w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pb-8 relative mt-8">
           {projects.map((proj, i) => (

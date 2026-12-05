@@ -19,6 +19,7 @@ import {
   SiFigma,
 } from "react-icons/si";
 import { BentoCard } from "../components/BentoCard";
+import { SEO } from "../components/SEO";
 
 const getTechStackProps = (tech: string) => {
   switch (tech) {
@@ -335,6 +336,11 @@ export default function Experience() {
 
   return (
     <div className="w-full h-full flex flex-col px-4 md:px-0 animate-in fade-in slide-in-from-bottom-4 duration-700">
+      <SEO
+        title="Experience | Abhishek Raj"
+        description="Work experience of Abhishek Raj — Software Engineer at AfterQuery, Founding Engineer at Wiranium, and Full Stack Developer at Topprix across AI agents, Linux, Python, Remix.js, GraphQL, Postgres, and AWS."
+        path="/experience"
+      />
       <div className="w-full">
         {/* Timeline Container */}
         <div className="relative pb-8 mt-8">

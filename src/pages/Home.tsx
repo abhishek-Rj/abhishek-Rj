@@ -98,7 +98,24 @@ const renderTechRow = (items: TechIconItem[], prefix: string) =>
 
 import { BentoGrid } from "../components/BentoGrid";
 import { BentoCard } from "../components/BentoCard";
-// Removed unused useTheme
+import { SEO } from "../components/SEO";
+
+const personJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Abhishek Raj",
+    url: "https://abhishekraj.xyz/",
+    image: "https://abhishekraj.xyz/pfp.jpg",
+    jobTitle: "Software Engineer",
+    description:
+        "Software engineer focused on backend systems, distributed architecture, systems and network programming, and AI/ML.",
+    sameAs: [
+        "https://github.com/abhishek-Rj",
+        "https://www.linkedin.com/in/abhishek-rj0/",
+        "https://x.com/abhishekRj_",
+        "https://leetcode.com/u/tyrantt/",
+    ],
+};
 
 function Home() {
     const [youtubeData, setYoutubeData] = useState<any>(null);
@@ -195,14 +212,21 @@ function Home() {
     const currentDay = now.getDate();
 
     return (
-        <BentoGrid>
+        <>
+            <SEO
+                title="Abhishek Raj | Software & Systems Engineer"
+                description="Portfolio of Abhishek Raj — software engineer building backend systems, distributed architecture, AI/ML tools, and low-level Linux and systems software."
+                path="/"
+                jsonLd={personJsonLd}
+            />
+            <BentoGrid>
             {/* Hero / Bio Card */}
             <BentoCard className="md:col-span-2 md:row-span-2 p-6 md:p-8 flex flex-col justify-between group">
                 <div>
                     <div className="w-16 h-16 rounded-full bg-zinc-800 border border-white/10 overflow-hidden mb-6 filter">
                         <img
                             src="/pfp.jpg"
-                            alt="Profile"
+                            alt="Abhishek Raj"
                             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                         />
                     </div>
@@ -235,6 +259,7 @@ function Home() {
                     href="https://github.com/abhishek-Rj"
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="Abhishek Raj on GitHub"
                     className="absolute inset-0 z-20"
                 ></a>
                 <ArrowUpRight className="absolute top-6 right-6 w-6 h-6 text-zinc-500 group-hover:text-[var(--invert-text)] transition-colors z-10" />
@@ -251,6 +276,7 @@ function Home() {
                     href="https://leetcode.com/u/tyrantt/"
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="Abhishek Raj on LeetCode"
                     className="absolute inset-0 z-20"
                 ></a>
                 <ArrowUpRight className="absolute top-6 right-6 w-6 h-6 text-[#FFA116]/50 group-hover:text-[#FFA116] transition-colors z-10" />
@@ -269,6 +295,7 @@ function Home() {
                         href="https://www.linkedin.com/in/abhishek-rj0/"
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label="Abhishek Raj on LinkedIn"
                         className="absolute inset-0 z-20"
                     ></a>
                     <ArrowUpRight className="absolute top-3.5 right-3.5 w-4 h-4 text-[#0A66C2]/50 group-hover:text-white transition-colors z-10" />
@@ -284,6 +311,7 @@ function Home() {
                         href="https://x.com/abhishekRj_"
                         target="_blank"
                         rel="noopener noreferrer"
+                        aria-label="Abhishek Raj on X"
                         className="absolute inset-0 z-20"
                     ></a>
                     <ArrowUpRight className="absolute top-3.5 right-3.5 w-4 h-4 text-zinc-500 group-hover:text-[var(--invert-text)] transition-colors z-10" />
@@ -418,6 +446,7 @@ function Home() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="name@example.com"
+                        aria-label="Email address"
                         className={`${inputFieldClass} py-2.5`}
                         {...inputHoverHandlers}
                     />
@@ -426,6 +455,7 @@ function Home() {
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}
                         placeholder="Leave a message..."
+                        aria-label="Message"
                         className={`${inputFieldClass} py-2 resize-none`}
                         {...inputHoverHandlers}
                     />
@@ -471,6 +501,7 @@ function Home() {
                     href="https://cal.com/abhishek-raj-fpn29v/30min"
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="Schedule a 30 minute meeting"
                     className="absolute inset-0 z-20"
                 ></a>
                 <div className="flex justify-between items-start z-10">
@@ -482,13 +513,19 @@ function Home() {
                 <div className="flex-1 flex items-center justify-center z-10">
                     <div className="w-[74px] rounded-xl border border-white/15 group-hover:border-[var(--invert-text)]/25 overflow-hidden bg-white/[0.03] group-hover:bg-[var(--invert-text)]/[0.06] group-hover:scale-110 transition-all duration-300 shadow-sm">
                         <div className="px-2 py-1 bg-white/10 group-hover:bg-[var(--invert-text)]/15 border-b border-white/10 group-hover:border-[var(--invert-text)]/15 flex items-center justify-between transition-colors">
-                            <span className="text-[9px] font-bold tracking-widest text-zinc-300 group-hover:text-[var(--invert-text)] transition-colors">
+                            <span
+                                suppressHydrationWarning
+                                className="text-[9px] font-bold tracking-widest text-zinc-300 group-hover:text-[var(--invert-text)] transition-colors"
+                            >
                                 {currentMonth}
                             </span>
                             <span className="w-1.5 h-1.5 rounded-full bg-green-500 shadow-[0_0_6px_rgba(34,197,94,0.8)]" />
                         </div>
                         <div className="py-2 flex items-center justify-center">
-                            <span className="text-2xl font-bold leading-none text-white group-hover:text-[var(--invert-text)] transition-colors">
+                            <span
+                                suppressHydrationWarning
+                                className="text-2xl font-bold leading-none text-white group-hover:text-[var(--invert-text)] transition-colors"
+                            >
                                 {currentDay}
                             </span>
                         </div>
@@ -497,6 +534,7 @@ function Home() {
                 <h3 className="text-base font-bold text-white group-hover:text-[var(--invert-text)] transition-colors tracking-tight text-center z-10"></h3>
             </BentoCard>
         </BentoGrid>
+        </>
     );
 }
 

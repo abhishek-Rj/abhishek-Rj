@@ -1,69 +1,68 @@
-import { Routes, Route } from "react-router-dom";
+import { Outlet } from "react-router-dom";
 import { Github, Linkedin } from "lucide-react";
 import { SiX } from "react-icons/si";
 import { Header } from "./components/Header";
-import Home from "./pages/Home";
-import Experience from "./pages/Experience";
-import Projects from "./pages/Projects";
+import { ThemeProvider } from "./contexts/ThemeContext";
 
 function App() {
   return (
-    <div className="min-h-screen relative overflow-hidden text-zinc-300 font-supply p-4 md:p-8 lg:p-12">
-      {/* Background Accent Glow */}
-      <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[var(--invert-bg)] opacity-5 rounded-full blur-[120px] pointer-events-none -z-10 transition-colors duration-500" />
+    <ThemeProvider>
+      <div className="min-h-screen relative overflow-hidden text-zinc-300 font-supply p-4 md:p-8 lg:p-12">
+        {/* Background Accent Glow */}
+        <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[var(--invert-bg)] opacity-5 rounded-full blur-[120px] pointer-events-none -z-10 transition-colors duration-500" />
 
-      <div className="w-full max-w-[900px] mx-auto space-y-12 flex flex-col min-h-[calc(100vh-6rem)]">
-        <Header />
+        <div className="w-full max-w-[900px] mx-auto space-y-12 flex flex-col min-h-[calc(100vh-6rem)]">
+          <Header />
 
-        <main className="flex-grow">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/experience" element={<Experience />} />
-            <Route path="/projects" element={<Projects />} />
-          </Routes>
-        </main>
+          <main className="flex-grow">
+            <Outlet />
+          </main>
 
-        <footer className="relative py-8 px-6 mt-4 bg-[var(--card-bg)] border border-[var(--line-color)] transition-colors duration-500 flex justify-between items-center text-sm text-white/70">
-          {/* Solid backing to prevent lines from showing through */}
-          <div className="absolute inset-0 bg-[var(--card-bg)] pointer-events-none z-[-1] transition-colors duration-500" />
-          
-          {/* Infinitely extending border lines */}
-          <div className="absolute inset-0 pointer-events-none z-[-2] *:bg-[var(--line-color)] *:transition-colors *:duration-500">
-              <div className="absolute top-[-1px] left-[-100vw] right-[-100vw] h-[1px]" />
-              <div className="absolute bottom-[-1px] left-[-100vw] right-[-100vw] h-[1px]" />
-              <div className="absolute top-[-100vh] bottom-[-100vh] left-[-1px] w-[1px]" />
-              <div className="absolute top-[-100vh] bottom-[-100vh] right-[-1px] w-[1px]" />
-          </div>
-          <p>© 2026 Abhishek Raj</p>
-          <div className="flex items-center gap-4">
-            <a
-              href="https://github.com/abhishek-Rj"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
-            >
-              <Github className="w-5 h-5" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/abhishek-rj0/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
-            >
-              <Linkedin className="w-5 h-5" />
-            </a>
-            <a
-              href="https://x.com/abhishekRj_"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
-            >
-              <SiX className="w-4 h-4" />
-            </a>
-          </div>
-        </footer>
+          <footer className="relative py-8 px-6 mt-4 bg-[var(--card-bg)] border border-[var(--line-color)] transition-colors duration-500 flex justify-between items-center text-sm text-white/70">
+            {/* Solid backing to prevent lines from showing through */}
+            <div className="absolute inset-0 bg-[var(--card-bg)] pointer-events-none z-[-1] transition-colors duration-500" />
+            
+            {/* Infinitely extending border lines */}
+            <div className="absolute inset-0 pointer-events-none z-[-2] *:bg-[var(--line-color)] *:transition-colors *:duration-500">
+                <div className="absolute top-[-1px] left-[-100vw] right-[-100vw] h-[1px]" />
+                <div className="absolute bottom-[-1px] left-[-100vw] right-[-100vw] h-[1px]" />
+                <div className="absolute top-[-100vh] bottom-[-100vh] left-[-1px] w-[1px]" />
+                <div className="absolute top-[-100vh] bottom-[-100vh] right-[-1px] w-[1px]" />
+            </div>
+            <p>© 2026 Abhishek Raj</p>
+            <div className="flex items-center gap-4">
+              <a
+                href="https://github.com/abhishek-Rj"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+                className="hover:text-white transition-colors"
+              >
+                <Github className="w-5 h-5" />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/abhishek-rj0/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="hover:text-white transition-colors"
+              >
+                <Linkedin className="w-5 h-5" />
+              </a>
+              <a
+                href="https://x.com/abhishekRj_"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X (Twitter)"
+                className="hover:text-white transition-colors"
+              >
+                <SiX className="w-4 h-4" />
+              </a>
+            </div>
+          </footer>
+        </div>
       </div>
-    </div>
+    </ThemeProvider>
   );
 }
 

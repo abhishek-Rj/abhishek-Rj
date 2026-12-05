@@ -27,6 +27,14 @@
   --font-space-mono: "Space Mono", monospace;
 }
 
+:root {
+  --bg-color: #0a0a0a;
+  --invert-bg: #ffffff;
+  --invert-text: #0a0a0a;
+  --card-bg: #000000;
+  --line-color: #1c1c1c;
+}
+
 body {
   background-color: #0a0a0a;
   color: #ffffff;
