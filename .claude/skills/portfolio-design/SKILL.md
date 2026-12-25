@@ -5,7 +5,7 @@ description: Design playbook for this portfolio site. Use for any change to how 
 
 # Portfolio design
 
-The look is a **blueprint**: black sheets pinned on a near-black page, with 1px hairlines running from every card edge to the edge of the viewport. Structure comes from lines and type; colour is reserved for brands, status and hover. Token values and `BentoCard` internals are in `AGENTS.md` section 2.
+The look is a **blueprint**: black sheets pinned on a near-black page, with 1px hairlines running from every card edge to the edge of the viewport. Structure comes from lines and type; colour is reserved for brands, status and hover. Token values and `BentoCard` internals are in `CLAUDE.md` section 2.
 
 ## What makes it look like this site
 
@@ -43,9 +43,9 @@ The look is a **blueprint**: black sheets pinned on a near-black page, with 1px 
 
 ## Finish
 
-1. `npm run build`, then `npm run lint` with no errors beyond the baseline in `.claude/CLAUDE.md`.
+1. `npm run build`, then `npm run lint` with no errors beyond the baseline in `CLAUDE.md` section 6.
 2. Look at the result. Run `npx vite preview --port 4519 --strictPort` and view each affected route by its clean URL (`/projects`; `/projects.html` falls through to Home) at about 1280, 800 and 500px wide. Headless Chrome is enough for static views: `google-chrome-stable --headless --hide-scrollbars --virtual-time-budget=2000 --window-size=1280,1500 --screenshot=<scratchpad>/x.png <url>`.
 3. If colour or hover changed, use a real browser: hover the card, and click the header toggle through all five themes.
-4. Stop the preview server you started, then commit as `AGENTS.md` section 4 requires.
+4. Stop the preview server you started, then commit as `CLAUDE.md` section 4 requires.
 
 Done means each affected route was seen at all three widths, and anything not checked is named in the summary.

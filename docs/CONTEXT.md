@@ -72,7 +72,8 @@ Routes are defined in `src/routes.tsx` under the root `App` layout (`Header`, `<
 │   ├── wrangler.jsonc      # Wrangler Worker configuration
 │   ├── vitest.config.mts   # Vitest Workers test configuration
 │   └── package.json        # Worker dependencies and scripts
-├── AGENTS.md               # AI coding agent guidelines, design system & commit policy
+├── CLAUDE.md               # AI coding agent guidelines, design system & commit policy
+├── AGENTS.md               # Symlink to CLAUDE.md
 ├── README.md               # GitHub profile README
 ├── index.html              # Base HTML template
 ├── vite.config.ts          # Vite configuration (React SWC + Tailwind v4 plugins)
