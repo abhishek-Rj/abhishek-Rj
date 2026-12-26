@@ -40,7 +40,7 @@ The design is finished and approved. The job is to build it faithfully, not to r
 
 - **Message dialog.** POST JSON `{ email, message? }` to `https://backend.abhishekr2077.workers.dev/contact`. It worked only if the response is ok and contains `success: true`; a validation error comes back as status 200 with `error`. Design sending, sent and failed states in the same quiet style, and keep what was typed on failure.
   The backend accepts requests only from `https://www.abhishekraj.xyz`, `https://abhishek-rj.vercel.app` and `http://localhost:5173`. Run the dev server on port 5173, and add any new domain to that Worker's CORS list in `backend/src/index.ts`. The form therefore fails on Vercel preview links. Never test against the real endpoint; it sends an email.
-- **Commit graph.** `content/contributions-sample.json` is a snapshot. Read live data on the server from `https://github.com/users/abhishek-Rj/contributions`, the public page behind the profile graph, and cache it for 6 hours. It needs no token, unlike GitHub's GraphQL API, but its markup can change without notice. Fall back to the snapshot on failure. Compute the total, streak and busiest day from the data.
+- **Commit graph.** `content/contributions-sample.json` is a snapshot. Read live data on the server from `https://github.com/users/abhishek-Rj/contributions`, the public page behind the profile graph, and cache it for 6 hours. It needs no token, unlike GitHub's GraphQL API, but its markup can change without notice. If a build cannot reach it, use the snapshot; if a later refresh fails, keep the last good graph. Compute the total, streak and busiest day from the data.
 - **CV button.** Uses the Dropbox link in `content/site.json`.
 
 ## Rules
