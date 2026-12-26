@@ -109,6 +109,36 @@
     align-items:center;
     justify-content:center;
   }
+  .next {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    margin:26px 0 0;
+    padding:14px 18px;
+    border-radius:14px;
+    background:var(--soft);
+    font-size:15px;
+  }
+  .next:focus-visible {
+    border-radius:14px;
+  }
+  .next svg {
+    flex:none;
+    transform:rotate(45deg);
+    transition:transform .25s;
+  }
+  .next:hover,.next:hover strong {
+    color:var(--accent);
+  }
+  .next:hover svg {
+    transform:translateX(3px) rotate(45deg);
+  }
+  @media(prefers-reduced-motion:reduce) {
+    .next:hover svg {
+      transform:rotate(45deg);
+    }
+  }
   .steps {
     margin:12px 0 0;
     padding:0;

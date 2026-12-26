@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Arrow } from "@/components/Arrow";
 import { Drawing } from "@/components/drawings";
 import { type Media, projectPages, projects } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
@@ -23,7 +24,9 @@ async function getPage({ params }: Props) {
   const page = projectPages.get(slug);
   const project = projects.find((p) => p.slug === slug);
   if (!page || !project) notFound();
-  return { slug, page, background: project.background };
+  const withPage = projects.filter((p) => projectPages.has(p.slug));
+  const next = withPage[(withPage.indexOf(project) + 1) % withPage.length]; // the last leads back to the first
+  return { slug, page, background: project.background, next };
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {
@@ -32,7 +35,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 }
 
 export default async function ProjectPage(props: Props) {
-  const { slug, page, background } = await getPage(props);
+  const { slug, page, background, next } = await getPage(props);
   const { title, intro, hero, facts, numbers, showcase, notes, credit } = page;
   return (
     <main className={`proj ${slug}`}>
@@ -104,6 +107,12 @@ export default async function ProjectPage(props: Props) {
             </li>
           ))}
         </ol>
+        <Link className="next" href={`/projects/${next.slug}`}>
+          <span>
+            Move to <strong>{next.title}</strong>
+          </span>
+          <Arrow size={14} width={2.25} />
+        </Link>
         <p className="credit">
           <RichText text={credit} />
         </p>

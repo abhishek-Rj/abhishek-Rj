@@ -30,7 +30,8 @@ Where a design file and the built site differ on a shared piece, the built site 
 5. **Numbers.** Three small cards. Broom has none.
 6. **Showcase.** Two-column grid of 16px-cornered tiles with a title and one line. `wide` items fill the row. In Gnome Widgets, `wide` applies on phones only.
 7. **Notes.** Numbered rows with dashed lines.
-8. **Credit.** Last line of the page, naming the painter of the background. Keep it while the paintings are used.
+8. **Next project.** A full-width button, "Move to" and the name. Follows the order of `projects.json`, skips projects without a page, and goes from the last to the first.
+9. **Credit.** Last line of the page, naming the painter of the background. Keep it while the paintings are used.
 
 Sections are 52px apart. Phone rules start at 600px, with smaller terminal text at 440px and 400px.
 
@@ -57,6 +58,7 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 ## Decided by Abhishek
 
 - **Cards open these pages**, on home and all projects, and the hover pill says "view project". The live site and GitHub links are on the page itself. Devmint and Retro Arcade have no page, so their cards are not links.
+- **Each page ends with a button to the next project.** Not in the design files.
 - **The painting credit is the last line**, and says it is about the background. The design files show it under the hero.
 - **Web World has voice chat.** The design files still list it as coming next.
 
