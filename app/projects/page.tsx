@@ -9,7 +9,6 @@ import { RichText } from "@/lib/rich-text";
 
 export const metadata: Metadata = pageMetadata({
   path: "/projects",
-  title: "All projects",
   description: `${projects.map((p) => p.title).join(", ")}.`,
 });
 

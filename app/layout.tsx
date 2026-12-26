@@ -11,7 +11,8 @@ const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono"
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: site.name, template: `%s | ${site.name}` },
+  // The owner wants the same tab title on every page, so pages do not set one.
+  title: site.name,
   description: site.description,
 };
 

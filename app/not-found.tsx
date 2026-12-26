@@ -1,8 +1,4 @@
-import type { Metadata } from "next";
 import Link from "next/link";
-import { site } from "@/lib/content";
-
-export const metadata: Metadata = { title: { absolute: `Page not found | ${site.name}` } };
 
 /** "404" in the squares of the commit graph. */
 const DIGITS = {

@@ -11,7 +11,6 @@ import { RichText } from "@/lib/rich-text";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",
-  title: "About",
   description: "Hey, I'm Abhishek, a software engineer who builds backend systems, then breaks them to see how they work.",
 });
 
