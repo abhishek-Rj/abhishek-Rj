@@ -55,10 +55,9 @@ function Header() {
 }
 
 function Summary() {
-  const { headline, paragraphs } = site.home;
+  const { paragraphs } = site.home;
   return (
     <section className="col summary">
-      <p className="headline">{headline}</p>
       {paragraphs.map((text) => {
         // The paragraph holding the [label](#dialog) link opens the dialog.
         const dialog = text.match(/^(.*)\[(.+)\]\(#dialog\)(.*)$/);

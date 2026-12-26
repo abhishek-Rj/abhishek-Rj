@@ -175,14 +175,8 @@
   z-index:4;
   margin-top:16px;
 }
-.headline {
-  margin:0;
-  color:var(--ink);
-  font-size:20px;
-  line-height:1.4;
-  letter-spacing:-0.012em;
-  font-weight:600;
-  text-wrap:balance;
+.summary .para:first-child {
+  margin-top:0;
 }
 .dlg-title {
   color:var(--ink);
