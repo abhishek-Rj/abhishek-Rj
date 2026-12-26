@@ -157,7 +157,6 @@
   position:absolute;
   bottom:42px;
   left:50%;
-  transform:translateX(-50%);
   color:var(--ink);
   font-size:12px;
   line-height:1;
@@ -353,18 +352,74 @@ textarea.fld {
   font-size:15px;
 }
 
-/* Experiment: each profile icon leans its own way and straightens when picked. */
+/* Profile icons. Each leans its own way. The picked one springs up and
+   straightens, and the others make room. Only the tile moves, never the link
+   around it, so the pointer cannot lose it halfway. */
+.social {
+  --spring:linear(0,0.084,0.283,0.525,0.758,0.949,1.081,1.155,1.179,1.167,1.132,1.089,1.047,1.012,0.987,0.973,0.968,0.97,0.976,0.983,0.991,0.997,1.002,1.005,1.006,1.005,1);
+  --settle:linear(0,0.038,0.13,0.252,0.384,0.514,0.633,0.736,0.823,0.892,0.945,0.983,1.009,1.026,1.035,1.038,1.038,1.035,1.03,1.025,1.02,1.016,1.011,1.008,1.005,1.003,1);
+}
+.social a {
+  --x:0px;
+  --y:0px;
+  --size:1;
+  transition:z-index 0s .16s!important;
+}
+.social a:is(:hover,:focus-visible) {
+  --y:-6px;
+  --size:1.3;
+  --tilt:0deg!important;
+  z-index:3;
+  transform:none;
+  transition-delay:0s!important;
+}
 .social b {
-  rotate:var(--tilt);
-  transition:rotate .28s cubic-bezier(.3,1.4,.5,1);
+  transform:translate(var(--x),var(--y)) rotate(var(--tilt)) scale(var(--size));
+  transition:transform .6s var(--settle),border-radius .3s,border-color .45s;
+}
+.social a:is(:hover,:focus-visible) b {
+  border-radius:13px;
+  transition:transform .75s var(--spring),border-radius .3s,border-color .45s;
 }
 .social a:nth-child(1) { --tilt:-8deg; }
 .social a:nth-child(2) { --tilt:5deg; }
 .social a:nth-child(3) { --tilt:-4deg; }
 .social a:nth-child(4) { --tilt:9deg; }
 .social a:nth-child(5) { --tilt:-6deg; }
-.social a:is(:hover,:focus-visible) b {
-  rotate:0deg;
+.social a:is(:hover,:focus-visible)+a {
+  --x:5px;
+  --size:1.08;
+}
+.social a:has(+a:is(:hover,:focus-visible)) {
+  --x:-5px;
+  --size:1.08;
+}
+.social a:is(:hover,:focus-visible)+a+a {
+  --x:2px;
+}
+.social a:has(+a+a:is(:hover,:focus-visible)) {
+  --x:-2px;
+}
+.social a:active {
+  --size:1.12;
+}
+.social span {
+  transform:translate(-50%,6px) scale(.8);
+  transition:opacity .15s,transform .6s var(--settle)!important;
+}
+.social a:is(:hover,:focus-visible) span {
+  transform:translate(-50%,-11px);
+  transition:opacity .2s,transform .75s var(--spring)!important;
+}
+@media(prefers-reduced-motion:reduce) {
+  .social a {
+    --x:0px!important;
+    --y:0px!important;
+    --size:1!important;
+  }
+  .social a:is(:hover,:focus-visible) span {
+    transform:translate(-50%,0);
+  }
 }
 
 /* Page not found: the graph panel with larger squares. */
