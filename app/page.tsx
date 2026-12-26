@@ -47,7 +47,7 @@ function Header() {
         </div>
         <nav aria-label="Profiles" className="social">
           {profiles.map((name) => (
-            <a key={name} className="s" href={site.links[name]} aria-label={name}>
+            <a key={name} className="s" href={site.links[name]} aria-label={name === "Resume" ? "Resume CV" : name}>
               <span aria-hidden="true">{name}</span>
               <IconTile set="social" name={name} />
             </a>
