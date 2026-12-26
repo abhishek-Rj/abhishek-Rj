@@ -44,12 +44,12 @@ The graph greens are GitHub's exact values. Do not adjust them to match the acce
 
 **Theme button** (footer, right). The new theme spreads in a soft-edged circle from the click point over 1.1s, using the View Transitions API with an animated mask. Without that API, or with reduced motion, the theme just switches. Colour transitions are turned off during the spread (`.swap`), or the two fight.
 
-**Thumbnails.** A painting crop behind, blurred by 6px (sharp in `design/`; blurred on request), a screen in front, lowered and running off the bottom edge. On hover the screen slides down 8px and a small pill ("visit site", "view on github") fades in at the top. Nothing else moves.
+**Thumbnails.** A painting crop behind, blurred by 6px (sharp in `design/`; blurred on request), a screen in front, lowered and running off the bottom edge. On hover the screen slides down 8px and a small pill ("view project") fades in at the top. Nothing else moves.
 
 - Dark mode: black and white crops, darkened to 62% brightness (`design/` has 78%; made darker on request). Crop dark, textured parts of the painting: only the top strip and sides show around the screen, so pale paper there looks wrong.
 - Light mode: colour crops at 50% opacity, 85% saturation and 80% brightness on white (`design/` has 42% opacity and full brightness; made darker on request). They must stay faint so the project leads.
 - Gnome Widgets has no screen. The widgets float directly on the painting as dark glass.
-- Devmint, Broom and Retro Arcade have no link, so they get no pill and no hover.
+- Every card opens its project page. Devmint and Retro Arcade have none, so they get no link, pill or hover.
 
 **Stack tiles** (projects page). 28px logos in place of names; the name appears above on hover. JavaScript is yellow on black, on purpose.
 

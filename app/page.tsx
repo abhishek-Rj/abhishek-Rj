@@ -100,10 +100,10 @@ function FeaturedProjects() {
       </div>
       <div className="strip">
         {featuredProjects.map((project) => (
-          <a key={project.slug} className="lift" href={project.href ?? undefined}>
+          <Link key={project.slug} className="lift" href={project.href ?? "/projects"}>
             <Thumbnail project={project} duo />
             <h3 className="item-title">{project.title}</h3>
-          </a>
+          </Link>
         ))}
       </div>
     </section>

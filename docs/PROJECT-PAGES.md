@@ -41,7 +41,7 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 | `vawd-image` | Upload, index, search | The results and the listed numbers are illustrations |
 | `russhx` | Walkthrough video, search, help | Real app screens, made-up servers on addresses reserved for documentation |
 | `collabnote` | Shared document with four moving cursors | The only thing that moves by itself; it must stop with reduced motion |
-| `web-world` | Town video, clinic, fountain | Voice, video chat and meetings are "coming next", not finished |
+| `web-world` | Town video, clinic, fountain | Voice chat works; video chat and meetings are "coming next" |
 | `procwatch` | Three terminals | Keep output inside `.raw`, so it is not lowercased |
 | `broom` | Valley video and four stills | No link or repo. Shortest page, on purpose |
 
@@ -53,10 +53,10 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 - Never use a real Russhx recording or screenshot: they show real server addresses.
 - No page may scroll sideways, down to 360px.
 
-## Ask Abhishek first
+## Decided by Abhishek
 
-- **Do the cards open these pages?** Today they go straight to the live site or GitHub. The new pages carry those links, so opening the page from the card, on home and all projects, is the suggested change. It also decides what the hover pill says, and whether Broom's card becomes a link.
-- **Web World's stack.** `projects.json` lists Mediasoup and says people can "talk", but voice chat is still being built and is not in the public repo.
+- **Cards open these pages**, on home and all projects, and the hover pill says "view project". The live site and GitHub links are on the page itself. Devmint and Retro Arcade have no page, so their cards are not links.
+- **Web World has voice chat.** The design files still list it as coming next.
 
 ## Done means
 

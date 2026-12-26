@@ -74,9 +74,9 @@ function Card({ project }: { project: Project }) {
     </>
   );
   return project.href ? (
-    <a className="in lift" href={project.href}>
+    <Link className="in lift" href={project.href}>
       {content}
-    </a>
+    </Link>
   ) : (
     <div className="in">{content}</div>
   );

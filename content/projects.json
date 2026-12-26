@@ -3,8 +3,8 @@
     "slug": "gnome-widgets",
     "title": "Gnome Widgets",
     "description": "Clock, calendar, contribution graph and photo widgets that live on the GNOME desktop.",
-    "href": "https://github.com/abhishek-Rj/gnome-widgets",
-    "hoverLabel": "View on GitHub",
+    "href": "/projects/gnome-widgets",
+    "hoverLabel": "View project",
     "categories": [
       "linux"
     ],
@@ -31,8 +31,8 @@
     "slug": "vawd-image",
     "title": "VAWD Image",
     "description": "Search images by what they look like, not by their tags.",
-    "href": "https://vawd.abhishekraj.xyz",
-    "hoverLabel": "Visit site",
+    "href": "/projects/vawd-image",
+    "hoverLabel": "View project",
     "categories": [
       "web"
     ],
@@ -58,8 +58,8 @@
     "slug": "russhx",
     "title": "Russhx",
     "description": "A keyboard-first SSH server manager for the terminal.",
-    "href": "https://github.com/abhishek-Rj/russhx",
-    "hoverLabel": "View on GitHub",
+    "href": "/projects/russhx",
+    "hoverLabel": "View project",
     "categories": [
       "linux"
     ],
@@ -82,8 +82,8 @@
     "slug": "collabnote",
     "title": "CollabNote",
     "description": "Write documents together in real time, with workspaces and permissions for each person.",
-    "href": "https://github.com/abhishek-Rj/collabnote",
-    "hoverLabel": "View on GitHub",
+    "href": "/projects/collabnote",
+    "hoverLabel": "View project",
     "categories": [
       "web"
     ],
@@ -109,8 +109,8 @@
     "slug": "web-world",
     "title": "Web World",
     "description": "A 2D pixel world to walk around, meet people and talk.",
-    "href": "https://webworld.abhishekraj.xyz",
-    "hoverLabel": "Visit site",
+    "href": "/projects/web-world",
+    "hoverLabel": "View project",
     "categories": [
       "web"
     ],
@@ -134,8 +134,8 @@
     "slug": "procwatch",
     "title": "ProcWatch",
     "description": "A Linux process monitor that warns when memory jumps.",
-    "href": "https://github.com/abhishek-Rj/ProcWatch",
-    "hoverLabel": "View on GitHub",
+    "href": "/projects/procwatch",
+    "hoverLabel": "View project",
     "categories": [
       "linux"
     ],
@@ -180,8 +180,8 @@
     "slug": "broom",
     "title": "Broom",
     "description": "A 3D racing game, made to try out Unreal.",
-    "href": null,
-    "hoverLabel": null,
+    "href": "/projects/broom",
+    "hoverLabel": "View project",
     "categories": [
       "games"
     ],
