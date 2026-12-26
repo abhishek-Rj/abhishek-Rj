@@ -422,17 +422,19 @@ textarea.fld {
   }
 }
 
-/* Page not found: the graph panel with larger squares. */
+/* Page not found: the graph panel, with squares the size of the home graph.
+   Empty ones are a neutral gray, because GitHub's lean blue. */
 .lost-text {
   margin-top:8px;
 }
 .lost {
+  --g0:#ececee;
   margin-top:28px;
   padding:18px;
 }
+.v2[data-theme="dark"] .lost {
+  --g0:#1e1e20;
+}
 .lost .cells {
   grid-template-rows:repeat(9,auto);
-}
-.lost .cell {
-  border-radius:3px;
 }

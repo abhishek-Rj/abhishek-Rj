@@ -89,7 +89,7 @@ Filtered views resize the small cards so no row has a gap. On phones it is one c
 
 ## Page not found
 
-Not in `design/`; added on request. The usual page header, one sentence with two links, and "404" drawn in the commit graph's squares. It does not move.
+Not in `design/`; added on request. The usual page header, one sentence with two links, and "404" drawn in the commit graph's squares, the same size as on the home page (53 columns, 26 on phones). Its empty squares are a neutral gray instead of GitHub's blue-gray. It does not move.
 
 ## Project detail pages
 
