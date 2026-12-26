@@ -46,7 +46,7 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 | `web-world` | Town video, clinic, fountain | Voice chat works; video chat and meetings are "coming next" |
 | `procwatch` | Three terminals | Keep output inside `.raw`, so it is not lowercased |
 | `broom` | Valley video and four stills | No link or repo. Shortest page, on purpose |
-| `retro-arcade` | Alien Wars video, Pong video, three aliens, pause screen | Two repos, one per game. Alien Wars is real footage with a painting and glow added; Pong is redrawn from a real recording that cut off the bottom paddle. The design shows an older next project button |
+| `retro-arcade` | Alien Wars, Pong, three aliens, pause screen | Two repos, one per game. Pictures only; the videos were too long. Alien Wars is a real frame with a painting and glow added; Pong is redrawn from a real recording that cut off the bottom paddle. The design shows an older next project button |
 
 ## Rules that are easy to miss
 
@@ -61,6 +61,7 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 - **Cards open these pages**, on home and all projects, and the hover pill says "view project". The live site and GitHub links are on the page itself. Devmint has no page, so its card is not a link.
 - **A floating button leads to the next project.** Not in the design files.
 - **The painting credit is the last line of text**, and says it is about the background. The design files show it under the hero.
+- **Retro Arcade shows pictures, not videos.** The design had two videos; its copy here was changed to match.
 - **Web World has voice chat.** The design files still list it as coming next.
 
 ## Done means

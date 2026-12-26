@@ -577,12 +577,11 @@
           "text": "The ship fires by itself. You steer, and every hit is a point.",
           "wide": true,
           "media": {
-            "type": "video",
-            "src": "/images/project-pages/retro-arcade/alien-wars.mp4",
-            "poster": "/images/project-pages/retro-arcade/alien-wars-poster.webp",
+            "type": "image",
+            "src": "/images/project-pages/retro-arcade/alien-wars.webp",
             "width": 1280,
             "height": 800,
-            "label": "A game of Alien Wars, from the first wave to game over"
+            "alt": "Alien Wars at a score of 27, with a ship firing up at pink aliens"
           }
         },
         {
@@ -590,12 +589,11 @@
           "text": "The top and bottom paddles slide together, so you play both sides.",
           "wide": true,
           "media": {
-            "type": "video",
-            "src": "/images/project-pages/retro-arcade/pong.mp4",
-            "poster": "/images/project-pages/retro-arcade/pong-poster.webp",
+            "type": "image",
+            "src": "/images/project-pages/retro-arcade/pong.webp",
             "width": 1280,
             "height": 800,
-            "label": "A game of Pong with a red ball and two white paddles"
+            "alt": "Pong, with a red ball between two white paddles"
           }
         },
         {
