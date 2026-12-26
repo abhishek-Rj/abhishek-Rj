@@ -42,7 +42,7 @@ The graph greens are GitHub's exact values. Do not adjust them to match the acce
 
 **Thumbnails.** A painting crop behind, a screen in front, lowered and running off the bottom edge. On hover the screen slides down 8px and a small pill ("visit site", "view on github") fades in at the top. Nothing else moves.
 
-- Dark mode: black and white crops, darkened to 62% brightness (`design/` has 78%; made darker on request).
+- Dark mode: black and white crops, darkened to 62% brightness (`design/` has 78%; made darker on request). Crop dark, textured parts of the painting: only the top strip and sides show around the screen, so pale paper there looks wrong.
 - Light mode: colour crops at 50% opacity, 85% saturation and 80% brightness on white (`design/` has 42% opacity and full brightness; made darker on request). They must stay faint so the project leads.
 - Gnome Widgets has no screen. The widgets float directly on the painting as dark glass.
 - Devmint, Broom and Retro Arcade have no link, so they get no pill and no hover.
