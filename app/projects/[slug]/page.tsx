@@ -107,16 +107,17 @@ export default async function ProjectPage(props: Props) {
             </li>
           ))}
         </ol>
-        <Link className="next" href={`/projects/${next.slug}`}>
-          <span>
-            Move to <strong>{next.title}</strong>
-          </span>
-          <Arrow size={14} width={2.25} />
-        </Link>
         <p className="credit">
           <RichText text={credit} />
         </p>
       </section>
+      <Link className="next" href={`/projects/${next.slug}`}>
+        <span>
+          View next project
+          <strong>{next.title}</strong>
+        </span>
+        <Arrow size={16} width={2} />
+      </Link>
     </main>
   );
 }

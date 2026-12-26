@@ -109,26 +109,42 @@
     align-items:center;
     justify-content:center;
   }
+  /* Floats at the bottom of the window, then settles above the footer. */
   .next {
+    position:sticky;
+    bottom:20px;
+    z-index:5;
+    box-sizing:border-box;
+    width:fit-content;
+    max-width:calc(100% - 48px);
+    margin:36px auto 0;
+    padding:8px 16px 9px 18px;
     display:flex;
     align-items:center;
-    justify-content:space-between;
-    gap:16px;
-    margin:26px 0 0;
-    padding:14px 18px;
+    gap:18px;
+    border:1px solid var(--line);
     border-radius:14px;
-    background:var(--soft);
-    font-size:15px;
+    background:var(--bg);
+    box-shadow:0 8px 24px rgba(0,0,0,.12);
+    color:var(--mute);
+    font-size:12px;
+    line-height:1.5;
   }
   .next:focus-visible {
     border-radius:14px;
   }
+  .next strong {
+    display:block;
+    font-size:15px;
+    line-height:1.4;
+  }
   .next svg {
     flex:none;
+    color:var(--ink);
     transform:rotate(45deg);
-    transition:transform .25s;
+    transition:transform .25s,color .45s;
   }
-  .next:hover,.next:hover strong {
+  .next:hover strong,.next:hover svg {
     color:var(--accent);
   }
   .next:hover svg {
@@ -194,6 +210,14 @@
 }
 .v2:not([data-theme="dark"]) .desk {
   background:#fff;
+}
+
+/* Keeps what the keyboard reaches clear of the floating button. */
+html:has(.proj) {
+  scroll-padding-bottom:96px;
+}
+.v2[data-theme="dark"] .next {
+  box-shadow:0 8px 24px rgba(0,0,0,.5);
 }
 
 /* Every page but Gnome Widgets, which shows its widgets without a frame. */

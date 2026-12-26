@@ -48,7 +48,7 @@ export interface ProjectPage {
   numbers: [value: string, label: string][];
   showcase: { title: string; items: { title: string; text: string; wide: boolean; media: Media }[] };
   notes: { title: string; items: [title: string, text: string][] };
-  /** Who painted the background. Last on the page, so it does not read as who made the project. */
+  /** Who painted the background. The last line of text, so it does not read as who made the project. */
   credit: string;
 }
 
