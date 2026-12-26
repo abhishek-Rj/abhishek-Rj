@@ -865,16 +865,19 @@ html:has(.proj) {
   --w-blue:#0868e8;
   --w-past:rgba(8,104,232,.38);
   --w-onblue:#fff;
+  /* Shrunk with scale, not zoom: iPhones keep zoomed text at 9px or more, so
+     the letters outgrow the widgets. Both sit centred in a flex box. */
   .set .drawing {
     position:relative;
-    zoom:.74;
+    flex:none;
+    transform:scale(.74);
     width:720px;
     display:flex;
     flex-wrap:wrap;
     gap:16px;
   }
   .tile .w {
-    zoom:.78;
+    transform:scale(.78);
   }
   .w {
     position:relative;
@@ -1085,15 +1088,15 @@ html:has(.proj) {
   }
   @media(max-width:600px) {
     .set .drawing {
-      zoom:.55;
+      transform:scale(.55);
     }
   }
   @media(max-width:440px) {
     .set .drawing {
-      zoom:.41;
+      transform:scale(.41);
     }
     .tile .w {
-      zoom:.7;
+      transform:scale(.7);
     }
   }
   @media(prefers-reduced-motion:reduce) {
