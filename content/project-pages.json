@@ -545,5 +545,93 @@
       ]
     },
     "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+  },
+  "retro-arcade": {
+    "title": "Retro Arcade",
+    "intro": "Two small arcade games, **Pong and Alien Wars**, rebuilt from scratch.",
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "/images/project-pages/retro-arcade/home.webp",
+        "width": 1280,
+        "height": 800,
+        "alt": "Alien Wars, with a ship firing at falling aliens, and a Pong window in front of it"
+      }
+    },
+    "facts": [
+      ["What", "Keep the ball in play, or keep the aliens off your ship."],
+      ["How to play", "Left and right arrow keys. Escape pauses Pong."],
+      ["Built with", "C++ and SFML"],
+      ["Code", "[Pong](https://github.com/abhishek-Rj/Ping-Pong) and [Alien Wars](https://github.com/abhishek-Rj/ShootingGame)"]
+    ],
+    "numbers": [
+      ["2", "games"],
+      ["3", "kinds of alien"],
+      ["60", "frames a second"]
+    ],
+    "showcase": {
+      "title": "The games",
+      "items": [
+        {
+          "title": "Alien Wars",
+          "text": "The ship fires by itself. You steer, and every hit is a point.",
+          "wide": true,
+          "media": {
+            "type": "video",
+            "src": "/images/project-pages/retro-arcade/alien-wars.mp4",
+            "poster": "/images/project-pages/retro-arcade/alien-wars-poster.webp",
+            "width": 1280,
+            "height": 800,
+            "label": "A game of Alien Wars, from the first wave to game over"
+          }
+        },
+        {
+          "title": "Pong",
+          "text": "The top and bottom paddles slide together, so you play both sides.",
+          "wide": true,
+          "media": {
+            "type": "video",
+            "src": "/images/project-pages/retro-arcade/pong.mp4",
+            "poster": "/images/project-pages/retro-arcade/pong-poster.webp",
+            "width": 1280,
+            "height": 800,
+            "label": "A game of Pong with a red ball and two white paddles"
+          }
+        },
+        {
+          "title": "Three aliens",
+          "text": "One is picked at random each time you start.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/retro-arcade/aliens.webp",
+            "width": 900,
+            "height": 600,
+            "alt": "A green, a pink and an orange pixel alien"
+          }
+        },
+        {
+          "title": "Paused",
+          "text": "Escape stops Pong, and starts a new game after a miss.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/retro-arcade/paused.webp",
+            "width": 900,
+            "height": 600,
+            "alt": "The word paused in pixel letters"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How they work",
+      "items": [
+        ["The ball cannot get stuck", "A bounce sets which way it goes, instead of flipping it."],
+        ["The aliens keep coming", "Every frame has a 2 in 100 chance of adding one."],
+        ["One mistake ends it", "Miss the ball, or let an alien touch the ship, and the game is over."]
+      ]
+    },
+    "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
   }
 }

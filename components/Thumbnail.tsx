@@ -41,7 +41,6 @@ function Screen({ project: { slug, thumbnail } }: { project: Project }) {
   if (thumbnail.type === "image") return <Image src={thumbnail.src} alt={thumbnail.alt} width={1280} height={800} />;
   if (slug === "procwatch") return <ProcWatchScreen />;
   if (slug === "devmint") return <DevmintScreen />;
-  if (slug === "retro-arcade") return <ArcadeScreen />;
   throw new Error(`No thumbnail drawing for ${slug}`);
 }
 
@@ -75,19 +74,6 @@ function DevmintScreen() {
       <rect x="56" y="152" width="62" height="20" rx="7" fill="#3eb489" />
       <circle cx="234" cy="128" r="32" fill="#3eb489" opacity=".28" />
       <circle cx="234" cy="128" r="17" fill="#3eb489" />
-    </svg>
-  );
-}
-
-function ArcadeScreen() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" style={{ background: "#101112" }}>
-      <path d="M160 16v168" stroke="#ffffff" strokeOpacity=".35" strokeWidth="4" strokeDasharray="10 10" />
-      <g fill="#f2f2f3">
-        <rect x="34" y="62" width="9" height="46" />
-        <rect x="277" y="98" width="9" height="46" />
-        <rect x="206" y="84" width="10" height="10" />
-      </g>
     </svg>
   );
 }

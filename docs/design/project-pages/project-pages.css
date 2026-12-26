@@ -173,6 +173,16 @@
 @media(max-width:400px){.ws li:not(.wide) .term{padding:8px;font-size:6.8px}
 .shot .term{padding:9px 10px;font-size:6.8px;line-height:1.4}}
 
+/* retro-arcade: .next and .credit are already in the site */
+.tile>video{background:#08090b}
+.next{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:26px 0 0;padding:14px 18px;border-radius:14px;background:var(--soft);color:inherit;font-size:15px;text-decoration:none}
+.next svg{flex:none;transform:rotate(45deg);transition:transform .25s}
+.next:hover,.next:hover strong{color:var(--accent)}
+.next:hover svg{transform:translateX(3px) rotate(45deg)}
+@media(prefers-reduced-motion:reduce){.next:hover svg{transform:rotate(45deg)}}
+.credit{margin:20px 0 0;color:var(--mute);font-size:15px}
+/* end retro-arcade */
+
 /* gnome-widgets: the same base rules, plus the live-drawn widgets */
 .v2{--tile:#e6e6e9;--w-face:#f8f8f8;--w-frame:#fff;--w-ring:rgba(255,255,255,.7);--w-shadow:0 8px 24px rgba(0,0,0,.16),0 1px 2px rgba(0,0,0,.12);--w-ink:#17181a;--w-ink2:#5f6368;--w-off:rgba(23,24,26,.22);--w-red:#b8211b;--w-g0:rgba(23,24,26,.08);--w-g1:#b4efbf;--w-g2:#62d57d;--w-g3:#2da44e;--w-g4:#14773a;--w-blue:#0868e8;--w-past:rgba(8,104,232,.38);--w-onblue:#fff}
 .v2[data-theme="dark"]{--tile:#2c2c2f;--w-face:#1b1d1f;--w-frame:#1b1d1f;--w-ring:rgba(255,255,255,.1);--w-shadow:0 8px 24px rgba(0,0,0,.4),0 1px 2px rgba(0,0,0,.5);--w-ink:#f2f4f2;--w-ink2:#b4bbb6;--w-off:rgba(242,244,242,.26);--w-red:#ff9288;--w-g0:rgba(255,255,255,.1);--w-g1:#1e5e34;--w-g2:#2b8a46;--w-g3:#43b862;--w-g4:#7be495;--w-blue:#409cff;--w-past:rgba(64,156,255,.42);--w-onblue:#0b0d0f}

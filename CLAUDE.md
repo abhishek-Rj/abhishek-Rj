@@ -17,7 +17,7 @@ The design is finished and approved. The job is to build it faithfully, not to r
 2. `docs/screenshots/`: what each page should look like at 1280px (light and dark) and 500px. Like `docs/references/`, it is gitignored because the repo is public, so it exists only on Abhishek's machine.
 3. `docs/DESIGN.md`: the rules and reasons behind the design. Read it before building any UI.
 4. `docs/design/styles.css`: the same CSS as the pages, readable and grouped by page.
-   For the seven project pages, `docs/PROJECT-PAGES.md` is the spec and `docs/design/project-pages/` the design. Where they differ from the built site on a shared piece, the site wins.
+   For the eight project pages, `docs/PROJECT-PAGES.md` is the spec and `docs/design/project-pages/` the design. Where they differ from the built site on a shared piece, the site wins.
 5. `docs/REFERENCES.md`: where ideas and images came from. Inspiration and credits only; when a reference and `docs/design/` disagree, `docs/design/` wins.
 
 | Need | Where |

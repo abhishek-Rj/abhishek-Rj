@@ -52,7 +52,7 @@ export interface ProjectPage {
   credit: string;
 }
 
-/** Keyed by slug. Devmint and Retro Arcade have no page. */
+/** Keyed by slug. Devmint has no page. */
 export const projectPages = new Map(Object.entries(projectPagesJson as unknown as Record<string, ProjectPage>));
 
 export interface IconEntry {

@@ -49,7 +49,7 @@ The graph greens are GitHub's exact values. Do not adjust them to match the acce
 - Dark mode: black and white crops, darkened to 62% brightness (`design/` has 78%; made darker on request). Crop dark, textured parts of the painting: only the top strip and sides show around the screen, so pale paper there looks wrong.
 - Light mode: colour crops at 50% opacity, 85% saturation and 80% brightness on white (`design/` has 42% opacity and full brightness; made darker on request). They must stay faint so the project leads.
 - Gnome Widgets has no screen. The widgets float directly on the painting as dark glass.
-- Every card opens its project page. Devmint and Retro Arcade have none, so they get no link, pill or hover.
+- Every card opens its project page. Devmint has none, so it gets no link, pill or hover.
 
 **Stack tiles** (projects page). 28px logos in place of names; the name appears above on hover. JavaScript is yellow on black, on purpose.
 
@@ -93,7 +93,7 @@ Not in `design/`; added on request. The usual page header, one sentence with two
 
 ## Project detail pages
 
-Seven pages with one shared layout; see `PROJECT-PAGES.md`. Devmint and Retro Arcade have none. Changes from the design: the ring in the GIF player also waits for a hover, and the numbers on the VAWD Image page are the body colour, because the muted grey was too faint on its tile.
+Eight pages with one shared layout; see `PROJECT-PAGES.md`. Devmint has none. Changes from the design: the ring in the GIF player also waits for a hover, and the numbers on the VAWD Image page are the body colour, because the muted grey was too faint on its tile.
 
 `design/collabnote-cursors.html` and `design/detail-pages/` hold the material the pages were made from.
 
@@ -102,5 +102,5 @@ Seven pages with one shared layout; see `PROJECT-PAGES.md`. Devmint and Retro Ar
 - Get Lawrence Yang's permission to use the paintings. Three are signed; the snowmen painting carries no signature, so confirm it is his too.
 - The resume and this design disagree on Topprix's dates, and the resume leaves out Wiranium.
 - The ClickHouse row says "in review". Change it when the pull request is merged.
-- Devmint and Retro Arcade thumbnails are drawings. Real screenshots would be better.
+- The Devmint thumbnail is a drawing. A real screenshot would be better.
 - The Russhx screenshot is a redraw with made-up servers. Never replace it with a real one that shows server addresses.

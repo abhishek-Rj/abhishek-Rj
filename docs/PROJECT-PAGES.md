@@ -15,10 +15,10 @@ Where a design file and the built site differ on a shared piece, the built site 
 
 ## Build
 
-- Route: `/projects/[slug]`, one static page for each key in `project-pages.json`. Any other slug is a 404. Devmint and Retro Arcade have no page.
+- Route: `/projects/[slug]`, one static page for each key in `project-pages.json`. Any other slug is a 404. Devmint has no page.
 - One shared page component that reads the JSON. Only items with `"type": "drawing"` need their own markup; copy it from the design file.
 - Server components throughout. The only client code is the theme button and the floating next project button. CollabNote's cursors are pure CSS.
-- Tab title stays "Abhishek Raj". Description: the page's intro as plain text. Add canonical URLs and all seven pages to the sitemap.
+- Tab title stays "Abhishek Raj". Description: the page's intro as plain text. Add canonical URLs and all eight pages to the sitemap.
 - "Go back" links to `/projects`.
 
 ## Layout, top to bottom
@@ -46,6 +46,7 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 | `web-world` | Town video, clinic, fountain | Voice chat works; video chat and meetings are "coming next" |
 | `procwatch` | Three terminals | Keep output inside `.raw`, so it is not lowercased |
 | `broom` | Valley video and four stills | No link or repo. Shortest page, on purpose |
+| `retro-arcade` | Alien Wars video, Pong video, three aliens, pause screen | Two repos, one per game. Alien Wars is real footage with a painting and glow added; Pong is redrawn from a real recording that cut off the bottom paddle. The design shows an older next project button |
 
 ## Rules that are easy to miss
 
@@ -57,7 +58,7 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 
 ## Decided by Abhishek
 
-- **Cards open these pages**, on home and all projects, and the hover pill says "view project". The live site and GitHub links are on the page itself. Devmint and Retro Arcade have no page, so their cards are not links.
+- **Cards open these pages**, on home and all projects, and the hover pill says "view project". The live site and GitHub links are on the page itself. Devmint has no page, so its card is not a link.
 - **A floating button leads to the next project.** Not in the design files.
 - **The painting credit is the last line of text**, and says it is about the background. The design files show it under the hero.
 - **Web World has voice chat.** The design files still list it as coming next.
@@ -65,6 +66,6 @@ Sections are 52px apart. Phone rules start at 600px, with smaller terminal text 
 ## Done means
 
 1. Build, type check and lint pass.
-2. All seven pages were compared with their screenshots at 1280px in both themes and at 500px.
+2. All eight pages were compared with their screenshots at 1280px in both themes and at 500px.
 3. Tried in a real browser: each video plays, theme spread, "go back", every link, keyboard focus, and CollabNote with reduced motion on.
 4. Anything not checked is named in the summary.

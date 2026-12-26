@@ -385,6 +385,13 @@ html:has(.proj) {
 }
 
 
+/* Retro Arcade */
+.proj.retro-arcade {
+  .tile>video {
+    background:#08090b;
+  }
+}
+
 /* ProcWatch */
 .proj.procwatch {
   .shot .term {

@@ -205,15 +205,16 @@
     "slug": "retro-arcade",
     "title": "Retro Arcade",
     "description": "Pong and Alien Wars, rebuilt from scratch.",
-    "href": null,
-    "hoverLabel": null,
+    "href": "/projects/retro-arcade",
+    "hoverLabel": "View project",
     "categories": [
       "games"
     ],
     "size": "third",
     "thumbnail": {
-      "type": "drawing",
-      "note": "inline markup in docs/design/projects.html"
+      "type": "image",
+      "src": "/images/projects/retro-arcade.webp",
+      "alt": "Alien Wars, with a ship firing at two pink aliens, beside Pong, with a red ball between two white paddles"
     },
     "background": {
       "dark": "/images/thumb-bg/dark/retro-arcade.webp",
