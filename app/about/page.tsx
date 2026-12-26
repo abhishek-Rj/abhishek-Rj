@@ -10,7 +10,7 @@ import { RichText } from "@/lib/rich-text";
 
 export const metadata: Metadata = { title: "About" };
 
-const { paragraphs, tools, experience, openSource, achievements, paintings } = site.about;
+const { paragraphs, tools, experience, openSource, achievements, painting } = site.about;
 
 export default function About() {
   return (
@@ -56,7 +56,7 @@ export default function About() {
           ))}
         </GlideList>
       </Section>
-      <Paintings />
+      <Painting />
     </main>
   );
 }
@@ -215,30 +215,15 @@ function ClickHouseLogo() {
   );
 }
 
-/** Where each print lies in the pile, in the order of content/site.json. */
-const pile = [
-  { width: 600, height: 812, style: { left: "3%", top: "5%", width: "33%", "--r": "-6deg", zIndex: 1 } },
-  { width: 900, height: 643, style: { left: "27%", top: "1%", width: "47%", "--r": "2.5deg", zIndex: 2 } },
-  { width: 640, height: 640, style: { left: "64%", top: "14%", width: "33%", "--r": "6deg", zIndex: 3 } },
-  { width: 900, height: 620, style: { left: "25%", top: "47%", width: "48%", "--r": "-3deg", zIndex: 4 } },
-] as const;
-
-function Paintings() {
+function Painting() {
   return (
     <section className="col" style={{ marginTop: 56 }}>
-      <ul className="pile" aria-label={`Paintings by ${paintings.credit}`}>
-        {paintings.images.map(({ src, alt }, i) => (
-          <li key={src} tabIndex={0} style={pile[i].style as CSSProperties}>
-            <Image src={src} alt={alt} width={pile[i].width} height={pile[i].height} />
-          </li>
-        ))}
-      </ul>
-      <p className="credit">
-        Paintings by{" "}
-        <a className="t" href={paintings.href}>
-          {paintings.credit}
-        </a>
-      </p>
+      <figure className="painting">
+        <Image src={painting.src} alt={painting.alt} width={painting.width} height={painting.height} />
+        <figcaption>
+          <strong>{painting.title}</strong> by {painting.by}
+        </figcaption>
+      </figure>
     </section>
   );
 }

@@ -62,14 +62,10 @@
       { "strong": "Top 1.5%", "text": "Naukri Campus Young Turks", "year": 2026 },
       { "strong": "Quarterfinalist", "text": "Smart India Hackathon", "year": 2024 }
     ],
-    "paintings": {
-      "credit": "Lawrence Yang", "href": "https://blowatlife.blogspot.com",
-      "images": [
-        { "src": "/images/paintings/tree.webp", "alt": "A green and yellow watercolour tree with tiny white figures in its branches" },
-        { "src": "/images/paintings/snowmen.webp", "alt": "Two snowmen having a snowball fight under a dark blue sky" },
-        { "src": "/images/paintings/chick.webp", "alt": "A round yellow chick inside a bubble on a stem, in teal water" },
-        { "src": "/images/paintings/sea-creatures.webp", "alt": "A knot of blue sea creatures drifting past small floating figures" }
-      ]
+    "painting": {
+      "title": "Aurora Borealis", "by": "Frederic Edwin Church",
+      "src": "/images/aurora-church-1865.webp", "width": 1280, "height": 865,
+      "alt": "Oil painting of the northern lights in green and red arcs over a dark Arctic headland, with a small ship held in the ice below"
     }
   }
 }

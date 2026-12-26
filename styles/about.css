@@ -119,37 +119,6 @@ li:hover .go2,li:focus-within .go2 {
   border:3px solid #fff;
   border-radius:12px;
 }
-.pile {
-  position:relative;
-  aspect-ratio:592/404;
-  margin:0;
-  padding:0;
-  list-style:none;
-}
-.pile li {
-  position:absolute;
-  transform:rotate(var(--r));
-  transition:transform .4s cubic-bezier(.22,1,.36,1)!important;
-}
-.pile img {
-  box-sizing:border-box;
-  display:block;
-  width:100%;
-  height:auto;
-  border:5px solid #fff;
-  border-radius:14px;
-  box-shadow:0 0 0 1px rgba(0,0,0,.08),0 10px 26px -8px rgba(0,0,0,.4);
-}
-.pile li:hover,.pile li:focus {
-  z-index:9!important;
-  outline:none;
-  transform:rotate(0) scale(1.08);
-}
-.pile li:focus-visible img {
-  outline:2px solid var(--accent);
-  outline-offset:2px;
-}
-@media(prefers-reduced-motion:reduce){.pile li{transition:none!important}}
 /* :where keeps this weaker than classes such as .aur and .accent. */
 :where(.v2) strong {
   color:var(--ink);
@@ -301,8 +270,17 @@ li:hover .go2,li:focus-within .go2 {
   color:var(--mute);
   font-size:14px;
 }
-.credit {
-  margin:14px 0 0;
+.painting {
+  margin:0;
+}
+.painting img {
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:18px;
+}
+.painting figcaption {
+  margin-top:12px;
   color:var(--mute);
   font-size:15px;
 }

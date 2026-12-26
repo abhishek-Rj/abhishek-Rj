@@ -66,7 +66,7 @@ The serious page: no northern lights line here.
 - **Summary.** Three project links open small pop-ups on hover: widgets and game shots fan out, the SSH manager shows one screenshot. Hidden on phones.
 - **Tools.** Logo tiles in a double-bordered tray, in three groups with dividers.
 - **Experience, open source, achievements.** One highlight glides from row to row and resizes to fit, trailing the pointer slightly so it feels magnetic. It appears in place on entry and fades on leave; it does not slide in from another row. This matters a lot to Abhishek, so match the timing in `styles.css` (`.glow`).
-- **Paintings.** Four overlapping prints. The hovered one straightens and comes forward. Always credited to Lawrence Yang with a link.
+- **Painting.** Church's "Aurora Borealis" closes the page: one image at full column width, 18px corners, with the caption "Aurora Borealis by Frederic Edwin Church" underneath. It does not move or react to hover.
 - Education is one sentence in the summary, not a section.
 
 ## All projects

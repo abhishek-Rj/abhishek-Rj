@@ -88,12 +88,6 @@ li:hover .go2,li:focus-within .go2{width:20px;opacity:1}
 .pop:hover .fan img,.pop:focus-visible .fan img{transform:rotate(var(--r))}
 .fan .gl{filter:none;background:rgba(17,17,19,.6)}
 .shots img{box-sizing:border-box;border:3px solid #fff;border-radius:12px}
-.pile{position:relative;aspect-ratio:592/404;margin:0;padding:0;list-style:none}
-.pile li{position:absolute;transform:rotate(var(--r));transition:transform .4s cubic-bezier(.22,1,.36,1)!important}
-.pile img{box-sizing:border-box;display:block;width:100%;height:auto;border:5px solid #fff;border-radius:14px;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 10px 26px -8px rgba(0,0,0,.4)}
-.pile li:hover,.pile li:focus{z-index:9!important;outline:none;transform:rotate(0) scale(1.08)}
-.pile li:focus-visible img{outline:2px solid var(--accent);outline-offset:2px}
-@media(prefers-reduced-motion:reduce){.pile li{transition:none!important}}
 .v2 strong{color:var(--ink);font-weight:600}
 .k{position:relative;display:block;width:32px;height:32px}
 .k b{box-sizing:border-box;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:9px}
@@ -164,13 +158,10 @@ li:hover .go2,li:focus-within .go2{width:20px;opacity:1}
 </section>
 
 <section style="max-width: 640px; margin: 56px auto 0; padding: 0 24px">
-<ul class="pile" aria-label="Paintings by Lawrence Yang">
-<li tabindex="0" style="left: 3%; top: 5%; width: 33%; --r: -6deg; z-index: 1"><img src="../public/images/paintings/tree.webp" alt="A green and yellow watercolour tree with tiny white figures in its branches"></li>
-<li tabindex="0" style="left: 27%; top: 1%; width: 47%; --r: 2.5deg; z-index: 2"><img src="../public/images/paintings/snowmen.webp" alt="Two snowmen having a snowball fight under a dark blue sky"></li>
-<li tabindex="0" style="left: 64%; top: 14%; width: 33%; --r: 6deg; z-index: 3"><img src="../public/images/paintings/chick.webp" alt="A round yellow chick inside a bubble on a stem, in teal water"></li>
-<li tabindex="0" style="left: 25%; top: 47%; width: 48%; --r: -3deg; z-index: 4"><img src="../public/images/paintings/sea-creatures.webp" alt="A knot of blue sea creatures drifting past small floating figures"></li>
-</ul>
-<p style="margin: 14px 0 0; color: var(--mute); font-size: 15px">Paintings by <a class="t" href="https://blowatlife.blogspot.com">Lawrence Yang</a></p>
+<figure style="margin: 0">
+<img src="../public/images/aurora-church-1865.webp" alt="Oil painting of the northern lights in green and red arcs over a dark Arctic headland, with a small ship held in the ice below" width="1280" height="865" style="display: block; width: 100%; height: auto; border-radius: 18px">
+<figcaption style="margin-top: 12px; color: var(--mute); font-size: 15px"><strong>Aurora Borealis</strong> by Frederic Edwin Church</figcaption>
+</figure>
 </section>
 <footer style="max-width: 640px; margin: 56px auto 0; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; color: var(--mute); font-size: 14px">
 <span>© 2026 Abhishek Raj</span>

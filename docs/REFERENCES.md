@@ -19,11 +19,11 @@ Other people's sites are here for ideas. Do not copy their text, images or code.
 
 | Work | Original | Used for |
 | --- | --- | --- |
-| "Aurora Borealis", Frederic Edwin Church, 1865 | `references/images/aurora-borealis-frederic-church.jpg` | Home page sky |
-| Chick in a bubble, Lawrence Yang | `references/images/lawrence-yang-chick.jpg` | Photo booth widget, about page, Russhx, ProcWatch and Broom (light) backgrounds |
-| Sea creatures, Lawrence Yang | `references/images/lawrence-yang-sea-creatures.jpg` | About page, Gnome Widgets, Web World and Retro Arcade backgrounds |
-| Tree, Lawrence Yang | `references/images/lawrence-yang-tree.jpg` | About page, VAWD Image, Devmint and CollabNote (light) backgrounds |
-| Snowmen, unsigned, credited to Lawrence Yang | `references/images/snowmen.jpg` | About page, CollabNote and Broom (dark) backgrounds |
+| "Aurora Borealis", Frederic Edwin Church, 1865 | `references/images/aurora-borealis-frederic-church.jpg` | Home page sky, about page |
+| Chick in a bubble, Lawrence Yang | `references/images/lawrence-yang-chick.jpg` | Photo booth widget, Russhx, ProcWatch and Broom (light) backgrounds |
+| Sea creatures, Lawrence Yang | `references/images/lawrence-yang-sea-creatures.jpg` | Gnome Widgets, Web World and Retro Arcade backgrounds |
+| Tree, Lawrence Yang | `references/images/lawrence-yang-tree.jpg` | VAWD Image, Devmint and CollabNote (light) backgrounds |
+| Snowmen, unsigned, credited to Lawrence Yang | `references/images/snowmen.jpg` | CollabNote and Broom (dark) backgrounds |
 
 Lawrence Yang: [blowatlife.blogspot.com](https://blowatlife.blogspot.com).
 
