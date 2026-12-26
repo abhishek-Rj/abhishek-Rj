@@ -47,6 +47,12 @@
   -webkit-background-clip:text;
   background-clip:text;
 }
+.aur:hover {
+  filter:brightness(.72);
+}
+.v2[data-theme="dark"] .aur:hover {
+  filter:brightness(1.25);
+}
 @keyframes aur{to{background-position:116px 0,-84px 0,0 0}}
 @media(prefers-reduced-motion:reduce){.aur{animation:none}}
 .dlg {
@@ -241,6 +247,9 @@ textarea.fld {
   font-size:15px;
   text-decoration:underline dotted 1.5px;
   text-underline-offset:5px;
+}
+.all-link:hover,.all-link:focus-visible {
+  text-decoration-style:solid;
 }
 .strip {
   margin-top:8px;

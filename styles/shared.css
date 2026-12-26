@@ -59,9 +59,16 @@ a {
 }
 .v2 .accent {
   color:var(--accent);
+  transition:color .2s;
 }
-.v2 .t:hover {
+.v2 .t:hover,.v2 .t:focus-visible {
+  text-decoration-style:solid;
   text-decoration-color:var(--accent);
+}
+/* Towards the ink: darker in light mode, lighter in dark mode. */
+.v2 .accent:hover,.v2 a.accent:focus-visible {
+  color:color-mix(in srgb,var(--accent) 60%,var(--ink));
+  text-decoration-color:currentColor;
 }
 .v2 .i:hover,.v2 .b:hover {
   color:var(--accent)!important;
