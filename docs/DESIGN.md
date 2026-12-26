@@ -42,7 +42,7 @@ The graph greens are GitHub's exact values. Do not adjust them to match the acce
 
 ## Shared pieces
 
-**Theme button** (footer, right). The new theme spreads in a soft-edged circle from the click point over 1.1s, using the View Transitions API with an animated mask. Without that API, or with reduced motion, the theme just switches. Colour transitions are turned off during the spread (`.swap`), or the two fight.
+**Theme button** (footer, right). The new theme spreads in a soft-edged circle from the click point over 1.1s, using the View Transitions API with an animated mask. Animate the mask's size and position, not a custom property in its gradient: Firefox does not animate that on view transitions, and the theme just snaps. Without that API, or with reduced motion, the theme just switches. Colour transitions are turned off during the spread (`.swap`), or the two fight.
 
 **Thumbnails.** A painting crop behind, blurred by 6px (sharp in `design/`; blurred on request), a screen in front, lowered and running off the bottom edge. On hover the screen slides down 8px and a small pill ("view project") fades in at the top. Nothing else moves.
 

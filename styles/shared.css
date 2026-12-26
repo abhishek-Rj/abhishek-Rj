@@ -237,19 +237,25 @@ a {
 .v2.swap,.v2.swap * {
   transition:none!important;
 }
-@property --spread {
-  syntax:"<length>";
-  inherits:false;
-  initial-value:0px;
+/* The mask is a soft circle that grows in size. Animating a custom property
+   inside the gradient works in Chrome, but Firefox jumps from start to end. */
+@keyframes spread {
+  from {
+    mask-size:0 0;
+    mask-position:var(--spread-x) var(--spread-y);
+  }
+  to {
+    mask-size:calc(var(--spread-to)*2) calc(var(--spread-to)*2);
+    mask-position:calc(var(--spread-x) - var(--spread-to)) calc(var(--spread-y) - var(--spread-to));
+  }
 }
-@keyframes spread{from{--spread:0px}to{--spread:var(--spread-to)}}
 ::view-transition-old(root),::view-transition-new(root) {
   animation:none;
   mix-blend-mode:normal;
 }
 ::view-transition-new(root) {
   animation:spread 1.1s cubic-bezier(.45,.05,.35,1) both;
-  mask-image:radial-gradient(circle at var(--spread-x) var(--spread-y),#000 calc(var(--spread)*.74),transparent var(--spread));
+  mask:radial-gradient(circle closest-side,#000 74%,transparent) no-repeat;
 }
 @media(max-width:600px){.old,.dots{display:none!important}}
 @media(prefers-reduced-motion:reduce){.v2,.v2 *{transition:none!important}.s:hover,:is(a,.play).lift:hover,:is(a,.play):hover>.th .sh,:is(a,.play):hover>.th .wd,:is(a,.play):hover>.th .pill{transform:none}:is(a,.play):hover>.th .pill{transform:translate(-50%,0)}}
