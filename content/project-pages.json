@@ -7,8 +7,7 @@
         "type": "drawing",
         "label": "The widgets on a desktop",
         "note": "inline markup in the design file"
-      },
-      "caption": "Paintings by [Lawrence Yang](https://blowatlife.blogspot.com)"
+      }
     },
     "facts": [
       ["What", "A clock, calendar, contribution graph, GIF player, photo booth and screen time, all in one extension."],
@@ -94,7 +93,8 @@
         ["They follow your theme", "Light and dark switch live with GNOME."],
         ["Blur is optional", "Cards are solid by default, and turn see-through with Blur my Shell."]
       ]
-    }
+    },
+    "credit": "Background and photo booth from paintings by [Lawrence Yang](https://blowatlife.blogspot.com)"
   },
   "vawd-image": {
     "title": "VAWD Image",
@@ -106,8 +106,7 @@
         "width": 1280,
         "height": 800,
         "alt": "VAWD Image home page, with the headline Search images by what they look like"
-      },
-      "caption": "Paintings by [Lawrence Yang](https://blowatlife.blogspot.com)"
+      }
     },
     "facts": [
       ["What", "Upload your images, then find them again by describing what is in them."],
@@ -163,7 +162,8 @@
         ["A Go gateway", "Checks who you are, stores the images and passes on the work."],
         ["A Python model service", "Runs CLIP. Kafka sits in front of it, so a rush of uploads waits its turn."]
       ]
-    }
+    },
+    "credit": "Background and example pictures from paintings by [Lawrence Yang](https://blowatlife.blogspot.com)"
   },
   "russhx": {
     "title": "Russhx",
@@ -176,7 +176,7 @@
         "height": 892,
         "alt": "Russhx dashboard with groups, a list of four servers and the details of the selected one"
       },
-      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com). The servers are made up."
+      "caption": "The servers are made up."
     },
     "facts": [
       ["What", "Keeps addresses, users, ports, keys, notes and tags in one place, and connects from there."],
@@ -239,7 +239,8 @@
         ["Built like the tools I like", "Fast and keyboard-first, in the spirit of lazygit and k9s."],
         ["Keys only, for now", "Signing in with a password is not built yet."]
       ]
-    }
+    },
+    "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
   },
   "collabnote": {
     "title": "CollabNote",
@@ -251,8 +252,7 @@
         "width": 1850,
         "height": 927,
         "alt": "CollabNote landing page, with the headline Write together. In sync."
-      },
-      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+      }
     },
     "facts": [
       ["What", "Shared documents, with a workspace, invite links and permissions for each person."],
@@ -307,7 +307,8 @@
         ["Only the changes travel", "Small binary messages, not the whole document each time."],
         ["Links can be taken back", "Every invite has its own code and its own permission."]
       ]
-    }
+    },
+    "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
   },
   "web-world": {
     "title": "Web World",
@@ -319,8 +320,7 @@
         "width": 1280,
         "height": 800,
         "alt": "Web World landing page with a neon title and a start game button"
-      },
-      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+      }
     },
     "facts": [
       ["What", "Make a room, pick a character, explore the town and talk to each other."],
@@ -384,7 +384,8 @@
         ["Make a room, or join one", "Rooms are private. You need the code to get in."],
         ["Move together", "Everyone in a room shares the same map, live."]
       ]
-    }
+    },
+    "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
   },
   "procwatch": {
     "title": "ProcWatch",
@@ -394,8 +395,7 @@
         "type": "drawing",
         "label": "ProcWatch output: memory rises from 48.2 to 67.8 megabytes and a warning appears",
         "note": "inline markup in the design file"
-      },
-      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+      }
     },
     "facts": [
       ["What", "Checks memory, threads, open files and state, once a second."],
@@ -450,7 +450,8 @@
         ["It does not fall over", "Missing processes, denied permissions and broken data are handled without a crash."],
         ["Stop it any time", "Ctrl+C still prints the summary."]
       ]
-    }
+    },
+    "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
   },
   "broom": {
     "title": "Broom",
@@ -462,8 +463,7 @@
         "width": 1120,
         "height": 700,
         "alt": "A car on a snow field, with giant tusks and broken rock behind it"
-      },
-      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+      }
     },
     "facts": [
       ["What", "A car, a frozen valley and a lot of very large bones."],
@@ -543,6 +543,7 @@
         ["The maps", "Textures and maps made in Blender."],
         ["The driving", "Unreal Blueprints together with C++."]
       ]
-    }
+    },
+    "credit": "Background from a painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
   }
 }

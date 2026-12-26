@@ -43,11 +43,13 @@ export type Media =
 export interface ProjectPage {
   title: string;
   intro: string;
-  hero: { media: Media; caption: string };
+  hero: { media: Media; caption?: string };
   facts: [label: string, text: string][];
   numbers: [value: string, label: string][];
   showcase: { title: string; items: { title: string; text: string; wide: boolean; media: Media }[] };
   notes: { title: string; items: [title: string, text: string][] };
+  /** Who painted the background. Last on the page, so it does not read as who made the project. */
+  credit: string;
 }
 
 /** Keyed by slug. Devmint and Retro Arcade have no page. */

@@ -33,7 +33,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
 
 export default async function ProjectPage(props: Props) {
   const { slug, page, background } = await getPage(props);
-  const { title, intro, hero, facts, numbers, showcase, notes } = page;
+  const { title, intro, hero, facts, numbers, showcase, notes, credit } = page;
   return (
     <main className={`proj ${slug}`}>
       <div className="col split page-head">
@@ -55,9 +55,7 @@ export default async function ProjectPage(props: Props) {
             </div>
           </div>
         </div>
-        <p className="by">
-          <RichText text={hero.caption} />
-        </p>
+        {hero.caption && <p className="by">{hero.caption}</p>}
         <dl className="facts">
           {facts.map(([label, text]) => (
             <div key={label}>
@@ -106,6 +104,9 @@ export default async function ProjectPage(props: Props) {
             </li>
           ))}
         </ol>
+        <p className="credit">
+          <RichText text={credit} />
+        </p>
       </section>
     </main>
   );
