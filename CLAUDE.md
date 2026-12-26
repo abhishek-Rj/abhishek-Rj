@@ -34,7 +34,7 @@ The design is finished and approved. The job is to build it faithfully, not to r
 - Routes: `/`, `/about`, `/projects`, `/projects/[slug]`. Permanently redirect the old `/experience` to `/about`.
 - Fonts: Geist and Geist Mono through `next/font`, as variable fonts. The design uses in-between weights (450, 650).
 - Styling: keep the CSS variables and port `docs/design/styles.css`. CSS Modules or Tailwind are both fine for the rest, as long as the computed result matches.
-- Render on the server by default. Only these need client code: theme button, message dialog, project strip arrows, commit graph, hover glide, project filter.
+- Render on the server by default. Only these need client code: theme button, message dialog, project strip arrows, commit graph, hover glide, project filter, next project button.
 - The browser tab says only "Abhishek Raj" on every page, by request. Give every page a description, canonical URL and Open Graph image; add a sitemap.
 - Theme: follow the system setting on a first visit, remember the visitor's choice, and set `data-theme` before first paint so there is no flash. The design files do not do this.
 

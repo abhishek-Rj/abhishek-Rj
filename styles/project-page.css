@@ -133,6 +133,17 @@
   .next:focus-visible {
     border-radius:14px;
   }
+  /* Hidden until the visitor scrolls; always there without JavaScript. */
+  @media(scripting:enabled) {
+    .next {
+      transition:opacity .25s,transform .25s,visibility .25s,background-color .45s,border-color .45s;
+    }
+    .next:not(.on,:focus-visible) {
+      visibility:hidden;
+      opacity:0;
+      transform:translateY(8px);
+    }
+  }
   .next strong {
     display:block;
     font-size:15px;

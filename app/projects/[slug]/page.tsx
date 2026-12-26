@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Arrow } from "@/components/Arrow";
+import { NextProject } from "@/components/NextProject";
 import { Drawing } from "@/components/drawings";
 import { type Media, projectPages, projects } from "@/lib/content";
 import { pageMetadata } from "@/lib/metadata";
@@ -111,13 +111,7 @@ export default async function ProjectPage(props: Props) {
           <RichText text={credit} />
         </p>
       </section>
-      <Link className="next" href={`/projects/${next.slug}`}>
-        <span>
-          View next project
-          <strong>{next.title}</strong>
-        </span>
-        <Arrow size={16} width={2} />
-      </Link>
+      <NextProject href={`/projects/${next.slug}`} title={next.title} />
     </main>
   );
 }

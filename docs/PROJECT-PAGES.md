@@ -17,7 +17,7 @@ Where a design file and the built site differ on a shared piece, the built site 
 
 - Route: `/projects/[slug]`, one static page for each key in `project-pages.json`. Any other slug is a 404. Devmint and Retro Arcade have no page.
 - One shared page component that reads the JSON. Only items with `"type": "drawing"` need their own markup; copy it from the design file.
-- Server components throughout. The only client code already exists (theme button). CollabNote's cursors are pure CSS.
+- Server components throughout. The only client code is the theme button and the floating next project button. CollabNote's cursors are pure CSS.
 - Tab title stays "Abhishek Raj". Description: the page's intro as plain text. Add canonical URLs and all seven pages to the sitemap.
 - "Go back" links to `/projects`.
 
@@ -31,7 +31,7 @@ Where a design file and the built site differ on a shared piece, the built site 
 6. **Showcase.** Two-column grid of 16px-cornered tiles with a title and one line. `wide` items fill the row. In Gnome Widgets, `wide` applies on phones only.
 7. **Notes.** Numbered rows with dashed lines.
 8. **Credit.** The last line of text, naming the painter of the background. Keep it while the paintings are used.
-9. **Next project.** A small floating card, "view next project" and the name. It stays at the bottom of the window while reading and settles above the footer. Follows the order of `projects.json`, skips projects without a page, and goes from the last to the first.
+9. **Next project.** A small floating card, "view next project" and the name. It appears after 200px of scrolling, stays at the bottom of the window while reading and settles above the footer. Follows the order of `projects.json`, skips projects without a page, and goes from the last to the first.
 
 Sections are 52px apart. Phone rules start at 600px, with smaller terminal text at 440px and 400px.
 
