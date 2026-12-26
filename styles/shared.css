@@ -57,6 +57,9 @@ a {
   text-underline-offset:4px;
   transition:text-decoration-color .2s;
 }
+.v2 .accent {
+  color:var(--accent);
+}
 .v2 .t:hover {
   text-decoration-color:var(--accent);
 }

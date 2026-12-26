@@ -163,9 +163,6 @@ li:hover .go2,li:focus-within .go2 {
 .page-head+.col .para:first-child {
   margin-top:8px;
 }
-.accent {
-  color:var(--accent);
-}
 .pop .one {
   display:block;
   width:100%;

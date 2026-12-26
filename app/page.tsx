@@ -11,7 +11,7 @@ import { featuredProjects, site } from "@/lib/content";
 import { getContributions, summarise } from "@/lib/contributions";
 import { longDate } from "@/lib/dates";
 import { pageMetadata } from "@/lib/metadata";
-import { RichText } from "@/lib/rich-text";
+import { RichText, TextLink } from "@/lib/rich-text";
 
 export const metadata: Metadata = pageMetadata({ path: "/", description: site.description });
 
@@ -71,7 +71,14 @@ function Summary() {
         }
         return (
           <p key={text} className="para">
-            <RichText text={text} render={{ "northern lights": (t) => <strong className="aur">{t}</strong> }} />
+            <RichText text={text} render={{
+                "northern lights": (t) => <strong className="aur">{t}</strong>,
+                "/about": (t) => (
+                  <TextLink className="t accent" href="/about">
+                    {t}
+                  </TextLink>
+                ),
+              }} />
           </p>
         );
       })}
