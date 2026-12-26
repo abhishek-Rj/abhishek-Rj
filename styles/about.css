@@ -296,8 +296,10 @@ li:hover .go2,li:focus-within .go2 {
   flex:0 1 auto;
   max-width:calc(100% - 48px);
 }
-.wins .when {
+.year {
   margin-left:auto;
+  color:var(--mute);
+  font-size:14px;
 }
 .credit {
   margin:14px 0 0;
