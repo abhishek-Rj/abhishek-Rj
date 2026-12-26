@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Portfolio version 2 design</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@400..500&display=swap">
+<style>
+body{margin:0}
+.v2{--bg:#fdfdfd;--ink:#141414;--body:#47474b;--mute:#6e6e73;--line:#e4e4e6;--soft:#f3f3f4;--g0:#eff2f5;--g1:#aceebb;--g2:#4ac26b;--g3:#2da44e;--g4:#116329;--gb:#1f23280d;--accent:#1b7a4b}
+.v2[data-theme="dark"]{--bg:#111112;--ink:#f2f2f3;--body:#b9b9be;--mute:#8e8e94;--line:#2b2b2e;--soft:#1b1b1d;--g0:#151b23;--g1:#033a16;--g2:#196c2e;--g3:#2ea043;--g4:#56d364;--gb:#0104090d;--accent:#4fc98c}
+.v2,.v2 *{transition:background-color .45s ease,color .45s ease,border-color .45s ease}
+a{color:inherit;text-decoration:none}
+.v2,.v2 button,.v2 ::placeholder{text-transform:lowercase}.v2 .t,.v2 .raw{text-transform:none}
+.v2 .t{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:4px;transition:text-decoration-color .2s}
+.v2 .t:hover{text-decoration-color:var(--accent)}
+.v2 .i:hover,.v2 .b:hover{color:var(--accent)!important}
+.v2 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.v2 input::placeholder,.v2 textarea::placeholder{color:var(--mute);opacity:1}
+.strip{padding-inline:max(24px,calc(50vw - 320px));scroll-padding-inline:max(24px,calc(50vw - 320px));scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.s{transition:transform .28s cubic-bezier(.3,1.4,.5,1)!important}.s:hover,.s:focus-visible{transform:translateY(-3px) scale(1.18);z-index:2}
+.s span{opacity:0;transition:opacity .2s!important}.s:hover span,.s:focus-visible span{opacity:1}
+.lift{transition:transform .35s cubic-bezier(.22,1,.36,1),background-color .45s!important}:is(a,.play).lift:hover{transform:translateY(-2px)}
+.th{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:11px;background:#1a1a1c}
+.bd{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}.bn{filter:brightness(.78)}
+.cl{opacity:.42;filter:saturate(.85)}.v2:not([data-theme="dark"]) .th{background:#fff}.v2:not([data-theme="dark"]) .bn,.v2[data-theme="dark"] .cl{display:none}
+.v2:not([data-theme="dark"]) .sh{box-shadow:0 0 0 1px rgba(0,0,0,.1),0 8px 22px rgba(0,0,0,.18)}.v2:not([data-theme="dark"]) .wd .gl{background:rgba(17,17,19,.72)}
+.sh{position:absolute;left:7.5%;right:7.5%;top:17%;aspect-ratio:16/10;overflow:hidden;border-radius:9px 9px 0 0;box-shadow:0 0 0 1px rgba(0,0,0,.22),0 8px 22px rgba(0,0,0,.3)}
+.sh>img,.sh>svg{display:block;width:100%;height:100%;object-fit:cover}
+.wd{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4%;padding:14px 8% 0}
+.sh,.wd{transition:transform .35s cubic-bezier(.22,1,.36,1)!important}
+:is(a,.play):hover>.th .sh,:is(a,.play):focus-visible>.th .sh{transform:translateY(8px)}:is(a,.play):hover>.th .wd,:is(a,.play):focus-visible>.th .wd{transform:translateY(6px)}
+.gl{display:block;flex:168 1 0;min-width:0;width:0;height:auto;border-radius:13.1%;-webkit-backdrop-filter:blur(8px) saturate(1.2);backdrop-filter:blur(8px) saturate(1.2);box-shadow:0 6px 16px rgba(0,0,0,.28)}
+.duo .wd{padding-inline:12%;gap:5%}
+.gl.wide{flex-grow:352;border-radius:6.25%/13.1%}
+.pill{position:absolute;top:7px;left:50%;height:23px;padding:0 9px 0 11px;display:flex;align-items:center;gap:5px;border-radius:12px;background:rgba(250,250,250,.94);color:#141414;font-size:12px;line-height:1;font-weight:500;white-space:nowrap;opacity:0;transform:translate(-50%,-3px);transition:opacity .22s,transform .35s cubic-bezier(.22,1,.36,1)!important}
+:is(a,.play):hover>.th .pill,:is(a,.play):focus-visible>.th .pill{opacity:1;transform:translate(-50%,0)}
+@media(hover:none){.pill{display:none}}
+.go .ar{opacity:0;transform:translate(-5px,5px);transition:opacity .2s,transform .25s!important}.go:hover .ar,.go:focus-visible .ar{opacity:1;transform:none}
+.v2.swap,.v2.swap *{transition:none!important}
+.v2{isolation:isolate}
+.sky{position:absolute;z-index:-1;top:0;left:0;right:0;height:220px;pointer-events:none;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+.sky img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;opacity:.34;filter:brightness(1.75) saturate(1.7)}
+.v2[data-theme="dark"] .sky img{opacity:.4;filter:saturate(1.25)}
+.top{position:relative;z-index:5;padding:28px 0 32px}
+@supports(animation-timeline:scroll()){.top{position:sticky;top:0}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--bg) 70%,transparent);opacity:0;animation:solid linear both;animation-timeline:scroll();animation-range:0 140px}
+@keyframes solid{to{opacity:1}}}
+.aur{display:inline-block;font-weight:600;white-space:nowrap;color:transparent;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='58' height='28' viewBox='0 0 58 28' preserveAspectRatio='none' fill='%23216773'%3E%3Cpath d='M0.0 15.5L2.9 16.9L5.8 18.1L8.7 19.1L11.6 19.8L14.5 20.0L17.4 19.8L20.3 19.1L23.2 18.1L26.1 16.9L29.0 15.5L31.9 14.1L34.8 12.9L37.7 11.9L40.6 11.2L43.5 11.0L46.4 11.2L49.3 11.9L52.2 12.9L55.1 14.1L58.0 15.5L58 28L0 28Z' fill-opacity='0.35'/%3E%3Cpath d='M0.0 17.0L2.9 18.4L5.8 19.6L8.7 20.6L11.6 21.3L14.5 21.5L17.4 21.3L20.3 20.6L23.2 19.6L26.1 18.4L29.0 17.0L31.9 15.6L34.8 14.4L37.7 13.4L40.6 12.7L43.5 12.5L46.4 12.7L49.3 13.4L52.2 14.4L55.1 15.6L58.0 17.0L58 28L0 28Z' fill-opacity='0.5'/%3E%3Cpath d='M0.0 18.5L2.9 19.9L5.8 21.1L8.7 22.1L11.6 22.8L14.5 23.0L17.4 22.8L20.3 22.1L23.2 21.1L26.1 19.9L29.0 18.5L31.9 17.1L34.8 15.9L37.7 14.9L40.6 14.2L43.5 14.0L46.4 14.2L49.3 14.9L52.2 15.9L55.1 17.1L58.0 18.5L58 28L0 28Z' fill-opacity='0.7'/%3E%3C/svg%3E") 0 0/58px 100% repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='28' viewBox='0 0 84 28' preserveAspectRatio='none' fill='%232a6f3f'%3E%3Cpath d='M0.0 14.0L4.2 13.2L8.4 12.0L12.6 10.5L16.8 8.9L21.0 7.4L25.2 6.1L29.4 5.1L33.6 4.6L37.8 4.5L42.0 5.0L46.2 5.8L50.4 7.0L54.6 8.5L58.8 10.1L63.0 11.6L67.2 12.9L71.4 13.9L75.6 14.4L79.8 14.5L84.0 14.0L84 28L0 28Z' fill-opacity='0.35'/%3E%3Cpath d='M0.0 15.5L4.2 14.7L8.4 13.5L12.6 12.0L16.8 10.4L21.0 8.9L25.2 7.6L29.4 6.6L33.6 6.1L37.8 6.0L42.0 6.5L46.2 7.3L50.4 8.5L54.6 10.0L58.8 11.6L63.0 13.1L67.2 14.4L71.4 15.4L75.6 15.9L79.8 16.0L84.0 15.5L84 28L0 28Z' fill-opacity='0.5'/%3E%3Cpath d='M0.0 17.0L4.2 16.2L8.4 15.0L12.6 13.5L16.8 11.9L21.0 10.4L25.2 9.1L29.4 8.1L33.6 7.6L37.8 7.5L42.0 8.0L46.2 8.8L50.4 10.0L54.6 11.5L58.8 13.1L63.0 14.6L67.2 15.9L71.4 16.9L75.6 17.4L79.8 17.5L84.0 17.0L84 28L0 28Z' fill-opacity='0.7'/%3E%3C/svg%3E") 0 0/84px 100% repeat-x,#507222;-webkit-background-clip:text;background-clip:text;animation:aur 6s linear infinite}
+.v2[data-theme="dark"] .aur{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='58' height='28' viewBox='0 0 58 28' preserveAspectRatio='none' fill='%233e9fae'%3E%3Cpath d='M0.0 15.5L2.9 16.9L5.8 18.1L8.7 19.1L11.6 19.8L14.5 20.0L17.4 19.8L20.3 19.1L23.2 18.1L26.1 16.9L29.0 15.5L31.9 14.1L34.8 12.9L37.7 11.9L40.6 11.2L43.5 11.0L46.4 11.2L49.3 11.9L52.2 12.9L55.1 14.1L58.0 15.5L58 28L0 28Z' fill-opacity='0.35'/%3E%3Cpath d='M0.0 17.0L2.9 18.4L5.8 19.6L8.7 20.6L11.6 21.3L14.5 21.5L17.4 21.3L20.3 20.6L23.2 19.6L26.1 18.4L29.0 17.0L31.9 15.6L34.8 14.4L37.7 13.4L40.6 12.7L43.5 12.5L46.4 12.7L49.3 13.4L52.2 14.4L55.1 15.6L58.0 17.0L58 28L0 28Z' fill-opacity='0.5'/%3E%3Cpath d='M0.0 18.5L2.9 19.9L5.8 21.1L8.7 22.1L11.6 22.8L14.5 23.0L17.4 22.8L20.3 22.1L23.2 21.1L26.1 19.9L29.0 18.5L31.9 17.1L34.8 15.9L37.7 14.9L40.6 14.2L43.5 14.0L46.4 14.2L49.3 14.9L52.2 15.9L55.1 17.1L58.0 18.5L58 28L0 28Z' fill-opacity='0.7'/%3E%3C/svg%3E") 0 0/58px 100% repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='28' viewBox='0 0 84 28' preserveAspectRatio='none' fill='%234bbb82'%3E%3Cpath d='M0.0 14.0L4.2 13.2L8.4 12.0L12.6 10.5L16.8 8.9L21.0 7.4L25.2 6.1L29.4 5.1L33.6 4.6L37.8 4.5L42.0 5.0L46.2 5.8L50.4 7.0L54.6 8.5L58.8 10.1L63.0 11.6L67.2 12.9L71.4 13.9L75.6 14.4L79.8 14.5L84.0 14.0L84 28L0 28Z' fill-opacity='0.35'/%3E%3Cpath d='M0.0 15.5L4.2 14.7L8.4 13.5L12.6 12.0L16.8 10.4L21.0 8.9L25.2 7.6L29.4 6.6L33.6 6.1L37.8 6.0L42.0 6.5L46.2 7.3L50.4 8.5L54.6 10.0L58.8 11.6L63.0 13.1L67.2 14.4L71.4 15.4L75.6 15.9L79.8 16.0L84.0 15.5L84 28L0 28Z' fill-opacity='0.5'/%3E%3Cpath d='M0.0 17.0L4.2 16.2L8.4 15.0L12.6 13.5L16.8 11.9L21.0 10.4L25.2 9.1L29.4 8.1L33.6 7.6L37.8 7.5L42.0 8.0L46.2 8.8L50.4 10.0L54.6 11.5L58.8 13.1L63.0 14.6L67.2 15.9L71.4 16.9L75.6 17.4L79.8 17.5L84.0 17.0L84 28L0 28Z' fill-opacity='0.7'/%3E%3C/svg%3E") 0 0/84px 100% repeat-x,#bfde8e;-webkit-background-clip:text;background-clip:text}
+@keyframes aur{to{background-position:116px 0,-84px 0,0 0}}
+@media(prefers-reduced-motion:reduce){.aur{animation:none}}
+.dlg{--field:var(--bg);--off:inset(9px calc(100% - var(--from) - var(--bw) - 8px) calc(100% - 51px) calc(var(--from) - 8px) round 10px);position:absolute;box-sizing:border-box;width:min(340px,calc(100vw - 24px));padding:16px;border:1px solid var(--line);border-radius:20px;background:var(--bg);box-shadow:0 18px 44px -14px rgba(0,0,0,.28),0 3px 10px rgba(0,0,0,.06);visibility:hidden;opacity:0;clip-path:var(--off);outline:none}
+.v2[data-theme="dark"] .dlg{--field:#121213;background:#1b1b1d;border-color:#333337;box-shadow:0 20px 50px -12px rgba(0,0,0,.75)}
+.v2 .dlg{transition:clip-path .28s cubic-bezier(.4,0,.2,1),opacity .12s .16s,visibility 0s .28s,background-color .45s,border-color .45s}
+.v2 .dlg[data-open="yes"]{visibility:visible;opacity:1;clip-path:inset(-70px round 20px);transition:clip-path .46s cubic-bezier(.22,1,.36,1),opacity .1s,visibility 0s,background-color .45s,border-color .45s}
+.flds{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.v2 .flds{opacity:0;transform:translateY(-6px);transition:opacity .12s,transform .28s}
+.v2 .dlg[data-open="yes"] .flds{opacity:1;transform:none;transition:opacity .3s .1s,transform .46s .06s cubic-bezier(.22,1,.36,1)}
+.v2 .dlg:focus-visible{outline:none;border-radius:20px}.v2 .flds :focus-visible{outline-offset:0;border-radius:11px}
+@media(prefers-reduced-motion:reduce){.v2 .dlg,.v2 .dlg[data-open="yes"],.v2 .flds,.v2 .dlg[data-open="yes"] .flds{transition:none}}
+@property --spread{syntax:"<length>";inherits:false;initial-value:0px}
+@keyframes spread{from{--spread:0px}to{--spread:var(--spread-to)}}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:spread 1.1s cubic-bezier(.45,.05,.35,1) both;mask-image:radial-gradient(circle at var(--spread-x) var(--spread-y),#000 calc(var(--spread)*.74),transparent var(--spread))}
+.cell{transition:background-color .15s!important}
+@media(max-width:600px){.old,.dots{display:none!important}}
+@media(prefers-reduced-motion:reduce){.v2,.v2 *{transition:none!important}.s:hover,:is(a,.play).lift:hover,:is(a,.play):hover>.th .sh,:is(a,.play):hover>.th .wd,:is(a,.play):hover>.th .pill{transform:none}:is(a,.play):hover>.th .pill{transform:translate(-50%,0)}}
+</style>
+</head>
+<body>
+<template id="page">
+<div class="v2" data-theme="{{theme}}" style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 32px 0 40px; background: var(--bg); color: var(--body); font: 450 16px/1.65 'Geist', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip">
+
+<div class="sky" aria-hidden="true"><img src="../public/images/aurora-church-1865.webp" alt=""></div>
+<header class="top">
+<div style="max-width: 640px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="../public/images/profile.jpg" alt="" style="box-sizing: border-box; display: block; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 12px; object-fit: cover">
+<div style="line-height: 1.35">
+<h1 style="margin: 0; color: var(--ink); font-size: 17px; line-height: 1.35; font-weight: 650">Abhishek Raj</h1>
+<div style="color: var(--body); font-size: 14px">Software engineer</div>
+</div>
+</div>
+<nav aria-label="Profiles" style="display: flex; align-items: center">
+<a class="s" href="https://github.com/abhishek-Rj" aria-label="GitHub" style="position: relative; width: 36px; height: 44px; margin-left: -7px; display: flex; align-items: center; justify-content: center"><span aria-hidden="true" style="position: absolute; bottom: 42px; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: 12px; line-height: 1; font-weight: 500; white-space: nowrap">GitHub</span><b style="box-sizing: border-box; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg); border-radius: 10px; background: #24292f; color: #ffffff; font-size: 12px; font-weight: 600"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></b></a>
+<a class="s" href="https://www.linkedin.com/in/abhishek-rj0/" aria-label="LinkedIn" style="position: relative; width: 36px; height: 44px; margin-left: -7px; display: flex; align-items: center; justify-content: center"><span aria-hidden="true" style="position: absolute; bottom: 42px; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: 12px; line-height: 1; font-weight: 500; white-space: nowrap">LinkedIn</span><b style="box-sizing: border-box; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg); border-radius: 10px; background: #0a66c2; color: #ffffff; font-size: 12px; font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></b></a>
+<a class="s" href="https://x.com/abhishekRj_" aria-label="X" style="position: relative; width: 36px; height: 44px; margin-left: -7px; display: flex; align-items: center; justify-content: center"><span aria-hidden="true" style="position: absolute; bottom: 42px; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: 12px; line-height: 1; font-weight: 500; white-space: nowrap">X</span><b style="box-sizing: border-box; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg); border-radius: 10px; background: var(--ink); color: var(--bg); font-size: 12px; font-weight: 600"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg></b></a>
+<a class="s" href="https://leetcode.com/u/tyrantt/" aria-label="LeetCode" style="position: relative; width: 36px; height: 44px; margin-left: -7px; display: flex; align-items: center; justify-content: center"><span aria-hidden="true" style="position: absolute; bottom: 42px; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: 12px; line-height: 1; font-weight: 500; white-space: nowrap">LeetCode</span><b style="box-sizing: border-box; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg); border-radius: 10px; background: #ffa116; color: #141414; font-size: 12px; font-weight: 600"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"></path></svg></b></a>
+<a class="s" href="https://abhishekraj.xyz/" aria-label="Resume" style="position: relative; width: 36px; height: 44px; margin-left: -7px; display: flex; align-items: center; justify-content: center"><span aria-hidden="true" style="position: absolute; bottom: 42px; left: 50%; transform: translateX(-50%); color: var(--ink); font-size: 12px; line-height: 1; font-weight: 500; white-space: nowrap">Resume</span><b style="box-sizing: border-box; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 2px solid var(--bg); border-radius: 10px; background: #1b7a4b; color: #ffffff; font-size: 12px; font-weight: 600">CV</b></a>
+</nav>
+</div>
+</header>
+
+<section style="position: relative; z-index: 4; max-width: 640px; margin: 16px auto 0; padding: 0 24px">
+<p style="margin: 0; color: var(--ink); font-size: 20px; line-height: 1.4; letter-spacing: -0.012em; font-weight: 600; text-wrap: balance">I build backend systems, then break them to see how they work.</p>
+<p style="margin: 16px 0 0; text-wrap: pretty">Hey, I'm Abhishek. I love the <strong class="aur">northern lights</strong> and <strong style="color: var(--ink); font-weight: 600">computers</strong>. I'm into <strong style="color: var(--ink); font-weight: 600">backend</strong>, <strong style="color: var(--ink); font-weight: 600">distributed architecture</strong> and <strong style="color: var(--ink); font-weight: 600">AI/ML</strong>, and always learning more. I really love taking things apart and molding them into the way I want them to work.</p>
+<p style="margin: 16px 0 0; text-wrap: pretty">Lately I've been moving from web development into <strong style="color: var(--ink); font-weight: 600">networking</strong> and <strong style="color: var(--ink); font-weight: 600">systems programming</strong>, mostly in Rust and C++. And did I mention, I use Arch, btw? There's more <a class="t" href="about.html">about me</a> too.</p>
+<p style="margin: 16px 0 0">I'm open to new opportunities. <a class="t" href="https://cal.com/abhishek-raj-fpn29v/30min">Book 30 minutes</a> or <button type="button" class="t" aria-haspopup="dialog" aria-expanded="{{formOpen}}" onClick="{{toggleForm}}" style="padding: 0; border: 0; background: none; font: inherit; font-weight: 600; color: var(--ink); cursor: pointer">send a message</button>.</p>
+<div class="dlg" role="dialog" aria-label="Send a message" tabindex="-1" data-open="{{formState}}" style="left: {{dlgX}}px; top: {{dlgY}}px; --from: {{dlgFrom}}px; --bw: {{dlgBtn}}px">
+<div style="display: flex; align-items: center; justify-content: space-between"><span aria-hidden="true" style="color: var(--ink); font-weight: 600">send a message</span><button type="button" class="b" aria-label="Close" onClick="{{closeForm}}" style="width: 44px; height: 44px; margin: -9px -13px -9px 0; padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--mute); cursor: pointer"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.250" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div class="flds">
+<input type="email" autocomplete="email" aria-label="Email address" placeholder="name@example.com" style="box-sizing: border-box; display: block; width: 100%; border: 1px solid var(--line); border-radius: 11px; background: var(--field); color: var(--ink); font: inherit; font-size: 16px; height: 44px; padding: 0 13px">
+<textarea rows="4" aria-label="Message" placeholder="Leave a message..." style="box-sizing: border-box; display: block; width: 100%; border: 1px solid var(--line); border-radius: 11px; background: var(--field); color: var(--ink); font: inherit; font-size: 16px; padding: 10px 13px; line-height: 1.5; resize: none"></textarea>
+<button type="button" style="width: 100%; height: 44px; border: 0; border-radius: 11px; background: var(--ink); color: var(--bg); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Send</button>
+</div>
+</div>
+</section>
+
+<section style="margin-top: 52px">
+<div style="max-width: 640px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between">
+<h2 style="margin: 0; color: var(--mute); font-size: 16px; font-weight: 450">Featured projects</h2>
+<div style="display: flex; align-items: center"><button type="button" class="b" aria-label="Previous projects" onClick="{{prev}}" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--mute); cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="b" aria-label="Next projects" onClick="{{next}}" style="width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--mute); cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></button><a class="b" href="projects.html" style="height: 44px; margin-left: 8px; display: flex; align-items: center; color: var(--mute); font-size: 15px; text-decoration: underline dotted 1.5px; text-underline-offset: 5px">All projects</a></div>
+</div>
+<div class="strip" style="margin-top: 8px; padding-bottom: 8px; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x proximity">
+<a class="lift" href="https://github.com/abhishek-Rj/gnome-widgets" style="box-sizing: border-box; flex: 0 0 min(290px, 78vw); padding: 14px; scroll-snap-align: start; background: var(--soft); border-radius: 20px">
+<div class="th duo"><img class="bd bn" src="../public/images/thumb-bg/dark/gnome-widgets.webp" alt=""><img class="bd cl" src="../public/images/thumb-bg/light/gnome-widgets.webp" alt=""><div class="wd" role="img" aria-label="Calendar and clock widgets"><img class="gl" src="../public/images/widgets/calendar.webp" alt=""><img class="gl" src="../public/images/widgets/clock.webp" alt=""></div><span class="pill" aria-hidden="true">View on GitHub<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></div>
+<h3 style="margin: 12px 2px 0; color: var(--ink); font-size: 15px; line-height: 1.4; font-weight: 600">Gnome Widgets</h3>
+</a>
+<a class="lift" href="https://vawd.abhishekraj.xyz" style="box-sizing: border-box; flex: 0 0 min(290px, 78vw); padding: 14px; scroll-snap-align: start; background: var(--soft); border-radius: 20px">
+<div class="th"><img class="bd bn" src="../public/images/thumb-bg/dark/vawd-image.webp" alt=""><img class="bd cl" src="../public/images/thumb-bg/light/vawd-image.webp" alt=""><div class="sh"><img src="../public/images/projects/vawd-image.webp" alt="VAWD Image home page" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><span class="pill" aria-hidden="true">Visit site<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></div>
+<h3 style="margin: 12px 2px 0; color: var(--ink); font-size: 15px; line-height: 1.4; font-weight: 600">VAWD Image</h3>
+</a>
+<a class="lift" href="https://webworld.abhishekraj.xyz" style="box-sizing: border-box; flex: 0 0 min(290px, 78vw); padding: 14px; scroll-snap-align: start; background: var(--soft); border-radius: 20px">
+<div class="th"><img class="bd bn" src="../public/images/thumb-bg/dark/web-world.webp" alt=""><img class="bd cl" src="../public/images/thumb-bg/light/web-world.webp" alt=""><div class="sh"><img src="../public/images/projects/web-world.webp" alt="Web World start screen" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><span class="pill" aria-hidden="true">Visit site<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></div>
+<h3 style="margin: 12px 2px 0; color: var(--ink); font-size: 15px; line-height: 1.4; font-weight: 600">Web World</h3>
+</a>
+<a class="lift" href="https://github.com/abhishek-Rj/russhx" style="box-sizing: border-box; flex: 0 0 min(290px, 78vw); padding: 14px; scroll-snap-align: start; background: var(--soft); border-radius: 20px">
+<div class="th"><img class="bd bn" src="../public/images/thumb-bg/dark/russhx.webp" alt=""><img class="bd cl" src="../public/images/thumb-bg/light/russhx.webp" alt=""><div class="sh"><img src="../public/images/projects/russhx.webp" alt="Russhx terminal dashboard listing servers and details" style="display: block; width: 100%; height: 100%; object-fit: cover"></div><span class="pill" aria-hidden="true">View on GitHub<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></div>
+<h3 style="margin: 12px 2px 0; color: var(--ink); font-size: 15px; line-height: 1.4; font-weight: 600">Russhx</h3>
+</a>
+<a class="lift" href="https://github.com/abhishek-Rj/ProcWatch" style="box-sizing: border-box; flex: 0 0 min(290px, 78vw); padding: 14px; scroll-snap-align: start; background: var(--soft); border-radius: 20px">
+<div class="th"><img class="bd bn" src="../public/images/thumb-bg/dark/procwatch.webp" alt=""><img class="bd cl" src="../public/images/thumb-bg/light/procwatch.webp" alt=""><div class="sh"><div class="raw" role="img" aria-label="ProcWatch in a terminal, warning that memory rose by 40.7%" style="box-sizing: border-box; width: 100%; height: 100%; padding: 12px 14px; background: #16191b; color: #9aa5a0; font: 400 11px/1.55 'Geist Mono', monospace; white-space: pre; overflow: hidden"><span style="color: #eef2f0">$ ./procwatch --pid 1234</span>
+Time       RSS (MB)  Threads
+22:10:01       48.2       12
+22:10:03       51.4       13
+22:10:04       67.8       18
+<span style="color: #f0b45a">WARNING: Memory usage
+increased by 40.7%</span></div></div><span class="pill" aria-hidden="true">View on GitHub<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></div>
+<h3 style="margin: 12px 2px 0; color: var(--ink); font-size: 15px; line-height: 1.4; font-weight: 600">ProcWatch</h3>
+</a>
+
+</div>
+</section>
+
+<section style="max-width: 640px; margin: 52px auto 0; padding: 0 24px">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<h2 style="margin: 0; color: var(--mute); font-size: 16px; font-weight: 450">Writing</h2>
+<a class="b" href="https://medium.com/@abhishekr2077" style="height: 44px; display: flex; align-items: center; color: var(--mute); font-size: 15px">Medium</a>
+</div>
+<a class="go" href="https://medium.com/@abhishekr2077/understanding-qemu-architecture-kvm-integration-and-how-it-differs-from-traditional-hypervisors-08b9bc369530" style="margin-top: 8px; padding: 8px 0; display: flex; align-items: flex-start; gap: 16px; color: var(--ink)">
+<svg aria-hidden="true" width="56" height="40" viewBox="0 0 56 40" style="flex: none; display: block; border-radius: 8px; background: #24292f"><g fill="none" stroke="#ffffff" stroke-width="1.5"><rect x="12" y="7" width="14" height="10" rx="2"></rect><rect x="30" y="7" width="14" height="10" rx="2"></rect></g><rect x="12" y="21" width="32" height="5" rx="1.500" fill="#4fc98c"></rect><rect x="12" y="29" width="32" height="5" rx="1.500" fill="#8e8e94"></rect></svg>
+<div style="flex: 1 1 0; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px">
+<h3 style="flex: 0 1 auto; max-width: 428px; margin: 0; font-size: 15px; line-height: 1.45; font-weight: 600; text-wrap: pretty">Understanding QEMU: Architecture, KVM Integration, and How It Differs from Traditional Hypervisors<svg class="ar" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" style="display: inline-block; margin-left: 6px"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3>
+<span class="dots" aria-hidden="true" style="flex: 1 1 12px; border-bottom: 1px dashed var(--line)"></span>
+<span style="color: var(--mute); font-size: 14px">10 March 2026</span>
+</div>
+</div>
+</a>
+<sc-if value="{{morePosts}}" hint-placeholder-val="{{ false }}">
+<sc-for list="{{posts}}" as="p" hint-placeholder-count="3">
+<div style="padding: 8px 0; display: flex; align-items: center; gap: 16px"><span aria-hidden="true" style="box-sizing: border-box; flex: none; width: 56px; height: 40px; border: 1px dashed var(--mute); border-radius: 8px"></span><span style="color: var(--ink); font-weight: 600">{{p.title}}</span><span class="dots" aria-hidden="true" style="flex: 1 1 12px; border-bottom: 1px dashed var(--line)"></span><span style="flex: none; margin-left: auto; color: var(--mute); font-size: 14px">{{p.date}}</span></div>
+</sc-for>
+</sc-if>
+</section>
+
+<section style="max-width: 640px; margin: 52px auto 0; padding: 0 24px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<h2 style="margin: 0; color: var(--mute); font-size: 16px; font-weight: 450">{{graphTitle}}</h2>
+<button type="button" class="b" onClick="{{toggleDraw}}" style="height: 44px; padding: 0; border: 0; background: none; color: var(--mute); font: inherit; font-size: 15px; cursor: pointer">{{drawLabel}}</button>
+</div>
+<div style="margin-top: 8px; padding: 18px 18px 14px; border: 1px solid var(--line); border-radius: 18px">
+<div aria-hidden="true" style="height: 22px; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 3px; color: var(--mute); font-size: 13px; line-height: 1.2">
+<sc-for list="{{months}}" as="m" hint-placeholder-count="53"><span class="{{m.k}}" style="white-space: nowrap; overflow: visible; visibility: {{monthVis}}">{{m.t}}</span></sc-for>
+</div>
+<div role="img" aria-label="GitHub contribution graph: 708 contributions in the last year" onPointerDown="{{down}}" onPointerMove="{{move}}" onPointerUp="{{up}}" onPointerLeave="{{leave}}" style="display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, auto); grid-auto-columns: minmax(0, 1fr); gap: 3px; cursor: {{cursor}}; touch-action: {{touch}}; user-select: none">
+<sc-for list="{{cells}}" as="c" hint-placeholder-count="371"><div class="{{c.k}}" data-i="{{c.i}}" style="aspect-ratio: 1; border-radius: 2px; box-shadow: inset 0 0 0 .5px var(--gb); background: {{c.bg}}"></div></sc-for>
+</div>
+<p aria-live="polite" style="margin: 14px 0 0; min-height: 26px; font-size: 15px">{{status}}</p>
+</div>
+</section>
+
+<footer style="max-width: 640px; margin: 56px auto 0; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; color: var(--mute); font-size: 14px">
+<span>© 2026 Abhishek Raj</span>
+<button type="button" class="b" aria-label="{{themeLabel}}" onClick="{{toggleTheme}}" style="width: 44px; height: 44px; margin-right: -12px; padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--mute); cursor: pointer"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{themeIcon}}"></path></svg></button>
+</footer>
+</div>
+</template>
+<div id="root"></div>
+<script>
+// Small helper that lets this design file run on its own. Not needed in the real site.
+const vals = {}, handlers = new WeakMap(), last = new WeakMap();
+let page;
+class DCLogic {
+  constructor(props) { this.props = props; this.state = {}; }
+  setState(u) { this.state = { ...this.state, ...(typeof u === 'function' ? u(this.state) : u) }; draw(); }
+}
+const EVENTS = { onclick: 'click', onpointerdown: 'pointerdown', onpointermove: 'pointermove', onpointerup: 'pointerup', onpointerleave: 'pointerleave', onpointerover: 'pointerover', onfocus: 'focusin', onblur: 'focusout' };
+const look = (path, scope) => path.trim().split('.').reduce((o, k) => o?.[k], scope);
+const fill = (s, scope) => s.replace(/\{\{(.*?)\}\}/g, (_, p) => look(p, scope) ?? '');
+function build(node, scope, out) {
+  if (node.nodeType === 3) { const t = fill(node.data, scope), prev = out.lastChild; if (prev?.nodeType === 3) prev.data += t; else out.append(t); return; }
+  if (node.nodeType !== 1) return;
+  const tag = node.localName, key = (a) => node.getAttribute(a).replace(/[{}]/g, '');
+  if (tag === 'sc-if') { if (look(key('value'), scope)) node.childNodes.forEach((c) => build(c, scope, out)); return; }
+  if (tag === 'sc-for') { for (const it of look(key('list'), scope)) node.childNodes.forEach((c) => build(c, { ...scope, [node.getAttribute('as')]: it }, out)); return; }
+  const el = document.createElementNS(node.namespaceURI, tag), on = {};
+  for (const a of node.attributes) { if (EVENTS[a.name]) on[EVENTS[a.name]] = a.value.replace(/[{}\s]/g, ''); else el.setAttribute(a.name, fill(a.value, scope)); }
+  handlers.set(el, on);
+  node.childNodes.forEach((c) => build(c, scope, el));
+  out.append(el);
+}
+function wire(el) {
+  if (el.nodeType !== 1) return;
+  last.set(el, Object.fromEntries([...el.attributes].map((a) => [a.name, a.value])));
+  const on = handlers.get(el) || {};
+  for (const ev in on) el.addEventListener(ev, (e) => vals[on[ev]]?.(e));
+  el.childNodes.forEach(wire);
+}
+function patch(a, b) {
+  if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.replaceWith(b); wire(b); return; }
+  if (a.nodeType === 3) { if (a.data !== b.data) a.data = b.data; return; }
+  const was = last.get(a);
+  for (const { name, value } of b.attributes) if (was[name] !== value) { a.setAttribute(name, value); was[name] = value; }
+  const x = [...a.childNodes], y = [...b.childNodes];
+  y.forEach((n, i) => { if (x[i]) patch(x[i], n); else { a.append(n); wire(n); } });
+  x.slice(y.length).forEach((n) => n.remove());
+}
+function draw() {
+  Object.assign(vals, page.renderVals());
+  const next = document.createElement('div');
+  document.getElementById('page').content.childNodes.forEach((n) => build(n, vals, next));
+  const root = document.getElementById('root');
+  if (!root.firstChild) { root.append(...next.childNodes); root.childNodes.forEach(wire); } else { last.set(root, {}); patch(root, next); }
+}
+function start(C) {
+  // The theme is kept in the address (?theme=dark) so it follows you between the design pages.
+  const theme = new URLSearchParams(location.search).get('theme') || 'light';
+  page = new C({ theme }); draw();
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href$=".html"]'); if (!a) return;
+    e.preventDefault(); location.href = a.getAttribute('href') + '?theme=' + document.querySelector('.v2').dataset.theme;
+  });
+}
+
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { theme: null, form: false, dlg: { x: 24, y: 0, from: 17, btn: 120 }, draw: false, ink: {}, hover: null };
+this.painting = false;
+this.counts = '0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,2,0,2,0,0,4,8,0,1,1,3,0,0,0,3,1,0,0,0,0,2,0,0,0,0,0,0,1,4,7,4,2,6,10,3,3,7,1,4,2,4,2,1,1,4,0,0,4,1,1,0,1,2,0,0,3,2,2,1,2,1,0,0,1,0,1,2,1,1,0,0,0,0,0,0,1,0,0,0,11,5,0,1,3,0,4,2,1,3,11,4,3,4,0,0,18,4,0,0,0,0,1,0,1,1,8,4,3,0,1,5,1,0,3,0,0,3,1,1,1,2,2,5,0,2,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,2,0,1,4,4,3,0,1,2,2,0,1,1,2,0,0,3,1,0,1,0,1,1,0,0,0,3,2,4,0,1,1,2,0,2,1,0,2,1,2,2,0,1,0,0,3,1,2,2,2,1,1,2,1,1,0,0,4,1,1,0,1,7,3,1,5,3,4,2,8,2,3,3,3,3,3,4,5,1,8,3,3,10,5,1,2,5,3,2,1,3,2,0,4,1,11,3,7,1,9,4,4,6,4,0,3,1,1,1,4,1,3,3,0,7,2,3,0,5,7,1,5,13,5,13,3,2,3,3,2,5,0,1,0,0,27,24,30,23,15,3,1,0'.split(',').map(Number);
+this.levels = '00000000000000000000000000000011100100100000000000000000000000000100000101001201110001100001000000111111211111111111001110110011111100101111000000100021011011112111003100001011211011101001111111010000000001000000001000001000001010111101110111001101011000111011101101111010011111111110011101111111121111111112112111111111011211121111011111111011101111212111111010044442110';
+this.start = Date.UTC(2025, 11, 21);
+}
+day(i) { return new Date(this.start + i * 86400000); }
+hit(e) {
+const el = e.target.ownerDocument.elementFromPoint(e.clientX, e.clientY);
+const i = el && el.getAttribute('data-i');
+return i === null || i === undefined || i === false ? null : Number(i);
+}
+spread(e, theme) {
+const btn = e.currentTarget, root = btn.closest('.v2'), doc = btn.ownerDocument, html = doc.documentElement;
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (this.spreading) return;
+if (calm || !doc.startViewTransition) return this.setState({ theme });
+const b = btn.getBoundingClientRect(), key = !e.clientX && !e.clientY;
+const x = key ? b.x + b.width / 2 : e.clientX, y = key ? b.y + b.height / 2 : e.clientY;
+const reach = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+html.style.setProperty('--spread-x', x + 'px');
+html.style.setProperty('--spread-y', y + 'px');
+html.style.setProperty('--spread-to', reach * 1.35 + 'px');
+this.spreading = true;
+root.classList.add('swap');
+const done = () => { this.spreading = false; root.classList.remove('swap'); };
+doc.startViewTransition(() => { root.setAttribute('data-theme', theme); this.setState({ theme }); }).finished.then(done, done);
+}
+open(e) {
+const btn = e.currentTarget, sec = btn.closest('section'), doc = btn.ownerDocument, box = sec.querySelector('.dlg');
+const w = box.offsetWidth, left = sec.getBoundingClientRect().left, vw = doc.documentElement.clientWidth;
+const x = Math.max(12 - left, Math.min(btn.offsetLeft - 17, vw - 12 - w - left));
+this.btn = btn;
+this.away = (ev) => { if (!box.contains(ev.target) && !btn.contains(ev.target)) this.shut(false); };
+this.esc = (ev) => { if (ev.key === 'Escape') this.shut(true); };
+doc.addEventListener('pointerdown', this.away);
+doc.addEventListener('keydown', this.esc);
+this.setState({ form: true, dlg: { x, y: btn.offsetTop - 17, from: btn.offsetLeft - x, btn: btn.offsetWidth } });
+const touch = matchMedia('(pointer: coarse)').matches;
+setTimeout(() => { if (this.state.form) (touch ? box : box.querySelector('input')).focus({ preventScroll: true }); }, 80);
+}
+shut(back) {
+const btn = this.btn;
+if (btn) {
+btn.ownerDocument.removeEventListener('pointerdown', this.away);
+btn.ownerDocument.removeEventListener('keydown', this.esc);
+if (back) btn.focus({ preventScroll: true });
+}
+this.setState({ form: false });
+}
+componentWillUnmount() { if (this.btn) { this.btn.ownerDocument.removeEventListener('pointerdown', this.away); this.btn.ownerDocument.removeEventListener('keydown', this.esc); } }
+slide(e, dir) {
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+e.currentTarget.closest('section').querySelector('.strip').scrollBy({ left: dir * 304, behavior: calm ? 'auto' : 'smooth' });
+}
+paint(i) { if (i !== null) this.setState((s) => ({ ink: { ...s.ink, [i]: this.erase ? 0 : 4 } })); }
+renderVals() {
+const s = this.state, theme = s.theme ?? this.props.theme ?? 'light';
+const mix = [0, 1, 2, 3, 4].map((n) => 'var(--g' + n + ')');
+const old = (w) => w < 27 ? 'old' : 'new';
+const cells = this.counts.map((n, i) => ({ i, k: 'cell ' + old(Math.floor(i / 7)), bg: mix[s.draw ? (s.ink[i] ?? 0) : Number(this.levels[i])] }));
+const names = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+let last = 11;
+const months = Array.from({ length: 53 }, (_, w) => {
+const m = this.day(w * 7).getUTCMonth(), t = m !== last ? names[m] : '';
+last = m;
+return { k: old(w), t };
+});
+let status = '708 contributions in the last year. Longest streak: 31 days. Busiest day: 30.';
+if (s.draw) status = Object.keys(s.ink).length ? 'Nice. Drag over a filled square to erase it.' : 'Same 371 squares, your turn. Drag to draw.';
+else if (s.hover !== null) {
+const n = this.counts[s.hover], d = this.day(s.hover);
+status = (n ? n : 'No') + (n === 1 ? ' contribution' : ' contributions') + ' on ' + d.getUTCDate() + ' ' + names[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+}
+return {
+theme, cells, months, status,
+themeLabel: theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode',
+themeIcon: theme === 'dark' ? 'M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z' : 'M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v2M12 20v2M4.930 4.930l1.410 1.410M17.660 17.660l1.410 1.410M2 12h2M20 12h2M6.340 17.660l-1.410 1.410M19.070 4.930l-1.410 1.410',
+prev: (e) => this.slide(e, -1), next: (e) => this.slide(e, 1),
+toggleTheme: (e) => this.spread(e, theme === 'dark' ? 'light' : 'dark'),
+formOpen: s.form ? 'true' : 'false', formState: s.form ? 'yes' : 'no',
+dlgX: s.dlg.x, dlgY: s.dlg.y, dlgFrom: s.dlg.from, dlgBtn: s.dlg.btn,
+toggleForm: (e) => (s.form ? this.shut(true) : this.open(e)), closeForm: () => this.shut(true),
+graphTitle: s.draw ? 'Draw something' : 'Commit history',
+drawLabel: s.draw ? 'Back to commits' : 'Draw on it',
+toggleDraw: () => this.setState({ draw: !s.draw, ink: {}, hover: null }),
+monthVis: s.draw ? 'hidden' : 'visible', cursor: s.draw ? 'crosshair' : 'default', touch: s.draw ? 'none' : 'auto',
+down: (e) => { const i = this.hit(e); if (!s.draw) return this.setState({ hover: i }); this.painting = true; this.erase = !!s.ink[i]; this.paint(i); },
+move: (e) => { const i = this.hit(e); if (s.draw) { if (this.painting) this.paint(i); } else if (i !== s.hover && i !== null) this.setState({ hover: i }); },
+up: () => { this.painting = false; },
+leave: () => { this.painting = false; if (s.hover !== null) this.setState({ hover: null }); },
+morePosts: this.props.writing === 'Growing list',
+posts: [1, 2, 3].map(() => ({ title: '[YOUR NEXT POST]', date: '[DATE]' }))
+};
+}
+}
+start(Component);
+</script>
+</body>
+</html>

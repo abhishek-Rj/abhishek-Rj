@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CollabNote moving cursors, for its detail page</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@400..600&display=swap">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111112}.stage{position:relative;width:min(960px,92vw);aspect-ratio:16/10;overflow:hidden;border-radius:14px}
+.doc{position:absolute;inset:0;container-type:inline-size;overflow:hidden;background:#f3f3f1;color:#1a1a1a;font-family:'Geist',system-ui,sans-serif;user-select:none}
+.db{position:absolute;inset:0 0 auto;height:5.6cqw;padding:0 2.4cqw;display:flex;align-items:center;gap:1.1cqw;background:#121212;color:#f3f3f1;font:500 1.75cqw/1 'Geist Mono',monospace;letter-spacing:.04em}
+.db b{box-sizing:border-box;width:2.3cqw;height:2.3cqw;border:.65cqw solid #f3f3f1;background:#f97316}
+.db span{margin-left:auto;display:flex;align-items:center;gap:1cqw}.db u{width:1.2cqw;height:1.2cqw;background:#19c08a}
+.dl{position:absolute;left:9cqw;font-size:2.55cqw;line-height:4.4cqw;white-space:nowrap}
+.dl.h{font-size:4.1cqw;line-height:5.4cqw;font-weight:650;letter-spacing:-.02em}
+.ty{position:relative;display:inline-block;--p:100%}
+.tx{display:inline-block;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ty s{position:absolute;top:12%;bottom:12%;left:var(--p);width:.35cqw}
+.ty mark{position:absolute;inset:4% auto 4% -.3cqw;width:calc(var(--p) + .6cqw);background:#f5a30b;opacity:.38}
+.cu{position:absolute;z-index:2;top:0;left:0;display:flex;font:600 1.75cqw/1 'Geist Mono',monospace;letter-spacing:.01em;text-transform:uppercase}
+.ty .cu{top:62%;left:var(--p)}
+.cu svg{flex:none;width:2.7cqw;height:2.7cqw;overflow:visible}
+.cu em{margin:1.5cqw 0 0 -.1cqw;padding:.75cqw 1cqw;background:var(--c);color:#111;font-style:normal;box-shadow:0 0 3.4cqw color-mix(in srgb,var(--c) 60%,transparent)}
+.tk{display:flex;align-items:center;gap:1.4cqw}
+.tk i{position:relative;box-sizing:border-box;width:2.7cqw;height:2.7cqw;border:.3cqw solid #1a1a1a;overflow:hidden}
+.tk svg{position:absolute;inset:-.3cqw;background:#19c08a}
+.cu.ak{transform:translate(1cqw,0)}.cu.de{transform:translate(1.4cqw,7.6cqw)}
+@property --p{syntax:"<percentage>";inherits:true;initial-value:100%}
+@media(prefers-reduced-motion:no-preference){
+.akt{animation:akt 15s infinite}.elt{animation:elt 15s infinite}.sat{animation:sat 15s infinite}
+.cu.ak{animation:ak 15s infinite}.cu.el{animation:el 15s infinite}.cu.sa{animation:sa 15s infinite}.cu.de{animation:de 15s infinite}
+.elt mark{animation:mk 15s infinite}.t1 svg{animation:t1 15s infinite}.t2 svg{animation:t2 15s infinite}
+.akt s,.sat s{animation:bl 1s steps(1) infinite}}
+@keyframes bl{50%{opacity:0}}
+@keyframes akt{0%,24%{--p:0%;animation-timing-function:steps(11)}36%,91%{--p:100%;animation-timing-function:steps(11)}95%,100%{--p:0%}}
+@keyframes sat{0%,8%{--p:0%;animation-timing-function:steps(44)}46%,90%{--p:100%;animation-timing-function:steps(22)}96%,100%{--p:0%}}
+@keyframes elt{0%,18%{--p:0%;animation-timing-function:cubic-bezier(.4,0,.3,1)}30%,97%{--p:100%}100%{--p:0%}}
+@keyframes mk{0%,90%{opacity:.38}95%,100%{opacity:0}}
+@keyframes ak{0%{transform:translate(38cqw,20cqw)}9%{transform:translate(30cqw,3cqw)}21%,38%{transform:translate(0,0)}52%{transform:translate(17cqw,-1cqw)}66%{transform:translate(24cqw,19cqw)}80%{transform:translate(20cqw,24cqw)}100%{transform:translate(38cqw,20cqw)}}
+@keyframes el{0%{transform:translate(26cqw,-7cqw)}14%,34%{transform:translate(0,0)}48%{transform:translate(9cqw,14cqw)}62%{transform:translate(12.5cqw,-6cqw)}80%{transform:translate(12cqw,-7cqw)}97%{transform:translate(-3cqw,-8cqw)}100%{transform:translate(26cqw,-7cqw)}}
+@keyframes sa{0%,48%{transform:translate(0,0)}62%{transform:translate(-14cqw,8cqw)}76%{transform:translate(2cqw,5cqw)}86%,100%{transform:translate(0,0)}}
+@keyframes de{0%{transform:translate(50cqw,8cqw)}14%,20%{transform:translate(1.4cqw,2.4cqw)}36%{transform:translate(25cqw,5cqw)}54%,60%{transform:translate(1.4cqw,8.2cqw)}76%{transform:translate(20cqw,9cqw)}100%{transform:translate(50cqw,8cqw)}}
+@keyframes t1{0%,17%{transform:scale(0)}19%,93%{transform:none}96%,100%{transform:scale(0)}}
+@keyframes t2{0%,57%{transform:scale(0)}59%,93%{transform:none}96%,100%{transform:scale(0)}}
+</style>
+</head>
+<body><div class="stage"><div class="doc raw" role="img" aria-label="A shared document in CollabNote, with four people typing, highlighting and ticking off tasks at once">
+<div class="db"><b></b>COLLABNOTE<span><u></u>4 ONLINE</span></div>
+<div class="dl h" style="top: 10.500cqw">Launch plan<span class="ty akt"><span class="tx">&nbsp;for Friday</span><s style="background: #f97316"></s><span class="cu ak" style="--c: #f97316"><svg viewBox="0 0 14 14"><path d="M1 1l11.500 4.600-5 1.900-1.900 5z" fill="#f97316" stroke="#f3f3f1" stroke-width=".8"></path></svg><em>akki — writing</em></span></span></div>
+<div class="dl" style="top: 18.500cqw">Everyone edits one page, <span class="ty elt"><mark></mark><span style="position: relative">all at the same time</span><span class="cu el" style="--c: #f5a30b"><svg viewBox="0 0 14 14"><path d="M1 1l11.500 4.600-5 1.900-1.900 5z" fill="#f5a30b" stroke="#f3f3f1" stroke-width=".8"></path></svg><em>elena — revising</em></span></span>.</div>
+<div class="dl" style="top: 24.300cqw"><span class="ty sat"><span class="tx">No locks and no lost work. Edits just merge.</span><s style="background: #f062a8"></s><span class="cu sa" style="--c: #f062a8"><svg viewBox="0 0 14 14"><path d="M1 1l11.500 4.600-5 1.900-1.900 5z" fill="#f062a8" stroke="#f3f3f1" stroke-width=".8"></path></svg><em>sarah — typing</em></span></span></div>
+<div class="dl" style="top: 32.500cqw"><span class="tk t1"><i><svg viewBox="0 0 10 10"><path d="M2 5.300l2.200 2.200L8.200 3" fill="none" stroke="#111" stroke-width="1.600"></path></svg></i>Invite the team</span></div>
+<div class="dl" style="top: 38.300cqw"><span class="tk t2"><i><svg viewBox="0 0 10 10"><path d="M2 5.300l2.200 2.200L8.200 3" fill="none" stroke="#111" stroke-width="1.600"></path></svg></i>Share the draft</span></div>
+<div class="dl" style="top: 32.500cqw"><span class="cu de" style="--c: #19c08a"><svg viewBox="0 0 14 14"><path d="M1 1l11.500 4.600-5 1.900-1.900 5z" fill="#19c08a" stroke="#f3f3f1" stroke-width=".8"></path></svg><em>devin — in sync</em></span></div>
+</div></div></body>
+</html>

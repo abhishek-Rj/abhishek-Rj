@@ -1,0 +1,254 @@
+{
+  "tools": [
+    {
+      "name": "Rust",
+      "background": "#2b2320",
+      "color": "#f0a27a",
+      "file": "icons/tools/rust.svg"
+    },
+    {
+      "name": "C++",
+      "background": "#00599c",
+      "color": "#ffffff",
+      "file": "icons/tools/cpp.svg"
+    },
+    {
+      "name": "Go",
+      "background": "#00add8",
+      "color": "#0b2a33",
+      "file": "icons/tools/go.svg"
+    },
+    {
+      "name": "TypeScript",
+      "background": "#3178c6",
+      "color": "#ffffff",
+      "file": "icons/tools/typescript.svg"
+    },
+    {
+      "name": "Node.js",
+      "background": "#215732",
+      "color": "#8cc84b",
+      "file": "icons/tools/nodejs.svg"
+    },
+    {
+      "name": "Next.js",
+      "background": "#000000",
+      "color": "#ffffff",
+      "file": "icons/tools/nextjs.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "background": "#336791",
+      "color": "#ffffff",
+      "file": "icons/tools/postgresql.svg"
+    },
+    {
+      "name": "Redis",
+      "background": "#d8322a",
+      "color": "#ffffff",
+      "file": "icons/tools/redis.svg"
+    },
+    {
+      "name": "Kafka",
+      "background": "#231f20",
+      "color": "#ffffff",
+      "file": "icons/tools/kafka.svg"
+    },
+    {
+      "name": "Docker",
+      "background": "#1d63ed",
+      "color": "#ffffff",
+      "file": "icons/tools/docker.svg"
+    },
+    {
+      "name": "Kubernetes",
+      "background": "#326ce5",
+      "color": "#ffffff",
+      "file": "icons/tools/kubernetes.svg"
+    },
+    {
+      "name": "AWS",
+      "background": "#232f3e",
+      "color": "#ff9900",
+      "file": "icons/tools/aws.svg"
+    },
+    {
+      "name": "Terraform",
+      "background": "#6b40c8",
+      "color": "#ffffff",
+      "file": "icons/tools/terraform.svg"
+    },
+    {
+      "name": "Cloudflare",
+      "background": "#f38020",
+      "color": "#2b1503",
+      "file": "icons/tools/cloudflare.svg"
+    },
+    {
+      "name": "Arch Linux",
+      "background": "#12303f",
+      "color": "#3fb2ee",
+      "file": "icons/tools/arch-linux.svg"
+    }
+  ],
+  "stack": [
+    {
+      "name": "GJS",
+      "background": "#0d0d0d",
+      "color": "#f7df1e",
+      "file": "icons/stack/gjs.svg"
+    },
+    {
+      "name": "GNOME Shell",
+      "background": "#3a6fb5",
+      "color": "#ffffff",
+      "file": "icons/stack/gnome-shell.svg"
+    },
+    {
+      "name": "Next.js",
+      "background": "#000000",
+      "color": "#ffffff",
+      "file": "icons/stack/nextjs.svg"
+    },
+    {
+      "name": "Go",
+      "background": "#00add8",
+      "color": "#0b2a33",
+      "file": "icons/stack/go.svg"
+    },
+    {
+      "name": "Python",
+      "background": "#2f618f",
+      "color": "#ffd94a",
+      "file": "icons/stack/python.svg"
+    },
+    {
+      "name": "Kafka",
+      "background": "#231f20",
+      "color": "#ffffff",
+      "file": "icons/stack/kafka.svg"
+    },
+    {
+      "name": "Pinecone",
+      "background": "#17375f",
+      "color": "#ffffff",
+      "file": "icons/stack/pinecone.svg"
+    },
+    {
+      "name": "Rust",
+      "background": "#2b2320",
+      "color": "#f0a27a",
+      "file": "icons/stack/rust.svg"
+    },
+    {
+      "name": "SQLite",
+      "background": "#0f4c75",
+      "color": "#8fd3f4",
+      "file": "icons/stack/sqlite.svg"
+    },
+    {
+      "name": "PostgreSQL",
+      "background": "#336791",
+      "color": "#ffffff",
+      "file": "icons/stack/postgresql.svg"
+    },
+    {
+      "name": "CRDT",
+      "background": "#3b3d44",
+      "color": "#ffffff",
+      "file": "icons/stack/crdt.svg"
+    },
+    {
+      "name": "WebSockets",
+      "background": "#4a3f8f",
+      "color": "#ffffff",
+      "file": "icons/stack/websockets.svg"
+    },
+    {
+      "name": "Phaser",
+      "background": "#d9ecf5",
+      "color": "#ffffff",
+      "file": "public/images/logos/phaser.png"
+    },
+    {
+      "name": "Mediasoup",
+      "background": "#ffffff",
+      "color": "#ffffff",
+      "file": "icons/stack/mediasoup.svg"
+    },
+    {
+      "name": "C++",
+      "background": "#00599c",
+      "color": "#ffffff",
+      "file": "icons/stack/cpp.svg"
+    },
+    {
+      "name": "CMake",
+      "background": "#2f3a40",
+      "color": "#8fd16f",
+      "file": "icons/stack/cmake.svg"
+    },
+    {
+      "name": "Frontend",
+      "background": "#3b3d44",
+      "color": "#ffffff",
+      "file": "icons/stack/frontend.svg"
+    },
+    {
+      "name": "UI/UX",
+      "background": "#3b3d44",
+      "color": "#ffffff",
+      "file": "icons/stack/ui-ux.svg"
+    },
+    {
+      "name": "Unreal Engine",
+      "background": "#111214",
+      "color": "#ffffff",
+      "file": "icons/stack/unreal-engine.svg"
+    },
+    {
+      "name": "Blender",
+      "background": "#e87d0d",
+      "color": "#ffffff",
+      "file": "icons/stack/blender.svg"
+    },
+    {
+      "name": "SFML",
+      "background": "#3f7d1f",
+      "color": "#ffffff",
+      "file": "icons/stack/sfml.svg"
+    }
+  ],
+  "social": [
+    {
+      "name": "GitHub",
+      "background": "#24292f",
+      "color": "#ffffff",
+      "file": "icons/social/github.svg"
+    },
+    {
+      "name": "LinkedIn",
+      "background": "#0a66c2",
+      "color": "#ffffff",
+      "file": "icons/social/linkedin.svg"
+    },
+    {
+      "name": "X",
+      "background": "var(--ink)",
+      "color": "var(--bg)",
+      "file": "icons/social/x.svg"
+    },
+    {
+      "name": "LeetCode",
+      "background": "#ffa116",
+      "color": "#141414",
+      "file": "icons/social/leetcode.svg"
+    },
+    {
+      "name": "Resume",
+      "background": "#1b7a4b",
+      "color": "#ffffff",
+      "text": "CV"
+    }
+  ]
+}

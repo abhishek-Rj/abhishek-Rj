@@ -1,0 +1,75 @@
+{
+  "name": "Abhishek Raj",
+  "role": "Software engineer",
+  "links": {
+    "GitHub": "https://github.com/abhishek-Rj",
+    "LinkedIn": "https://www.linkedin.com/in/abhishek-rj0/",
+    "X": "https://x.com/abhishekRj_",
+    "LeetCode": "https://leetcode.com/u/tyrantt/",
+    "Medium": "https://medium.com/@abhishekr2077",
+    "Booking": "https://cal.com/abhishek-raj-fpn29v/30min",
+    "Resume": "https://www.dropbox.com/scl/fi/8jmn02fplc36hqtzkecia/base.pdf?rlkey=4in5s4cec4pgi6hlp7g9gtqjz&st=fx1tjbh3&dl=0"
+  },
+  "home": {
+    "headline": "I build backend systems, then break them to see how they work.",
+    "paragraphs": [
+      "Hey, I'm Abhishek. I love the **northern lights** and **computers**. I'm into **backend**, **distributed architecture** and **AI/ML**, and always learning more. I really love taking things apart and molding them into the way I want them to work.",
+      "Lately I've been moving from web development into **networking** and **systems programming**, mostly in Rust and C++. And did I mention, I use Arch, btw? There's more [about me](/about) too.",
+      "I'm open to new opportunities. [Book 30 minutes](https://cal.com/abhishek-raj-fpn29v/30min) or [send a message](#dialog)."
+    ],
+    "featuredProjects": ["gnome-widgets", "vawd-image", "web-world", "russhx", "procwatch"],
+    "writing": [
+      {
+        "title": "Understanding QEMU: Architecture, KVM Integration, and How It Differs from Traditional Hypervisors",
+        "date": "2026-03-10",
+        "href": "https://medium.com/@abhishekr2077/understanding-qemu-architecture-kvm-integration-and-how-it-differs-from-traditional-hypervisors-08b9bc369530"
+      }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "Hey, I'm Abhishek, a **software engineer** who builds backend systems, then breaks them to see how they work. I finished my B.E. in **computer science and technology** at **Chandigarh University** in 2026.",
+      "These days I'm at [AfterQuery](https://experts.afterquery.com), building the environments that AI agents get tested in. Before that I was founding engineer at [Wiranium](https://wiranium.com) and freelanced on [Topprix](https://topprix.re).",
+      "Most of my work has been **backend services, databases, containers** and **LLM tooling**. Now I'm moving into systems and network programming, mostly in Rust and C++.",
+      "For fun I've made [desktop widgets](https://github.com/abhishek-Rj/gnome-widgets) for GNOME, a [pixel world](https://webworld.abhishekraj.xyz) you can meet people in, and an [SSH manager](https://github.com/abhishek-Rj/russhx) that lives in the terminal. And yes, I use Arch."
+    ],
+    "tools": [
+      ["Rust", "C++", "Go", "TypeScript"],
+      ["Node.js", "Next.js", "PostgreSQL", "Redis", "Kafka"],
+      ["Docker", "Kubernetes", "AWS", "Terraform", "Cloudflare", "Arch Linux"]
+    ],
+    "experience": [
+      {
+        "company": "AfterQuery", "role": "Software engineer, contract", "dates": "September 2025 – present", "href": "https://experts.afterquery.com", "logo": "/images/logos/afterquery.png",
+        "text": "I build reproducible Linux environments and verifiable tasks that test how well AI agents reason and use tools, then trace the cause when a build or a run goes wrong."
+      },
+      {
+        "company": "Wiranium", "role": "Founding engineer", "dates": "January – November 2025", "href": "https://wiranium.com", "logo": "/images/logos/wiranium.png",
+        "text": "Built a Shopify plugin against return fraud: customer risk scores from Python and LLMs, a Remix and GraphQL front end on Postgres, and alerts that flag suspicious orders."
+      },
+      {
+        "company": "Topprix", "role": "Full stack developer, freelance", "dates": "January – September 2025", "href": "https://topprix.re", "logo": "/images/logos/topprix.png",
+        "text": "Built a coupon and flyer platform used by thousands of people across France, with several languages, search by location and hosting on AWS."
+      }
+    ],
+    "openSource": [
+      {
+        "project": "ClickHouse", "status": "Pull request, in review", "date": "December 2026", "href": "https://github.com/ClickHouse/ClickHouse/pull/140491",
+        "text": "Masks password prompts as you type, makes the installer confirm the password, and keeps stray keystrokes out of the shell. Written in C++."
+      }
+    ],
+    "achievements": [
+      { "strong": "Top 1.5%", "text": "Naukri Campus Young Turks", "year": 2026 },
+      { "strong": "Quarterfinalist", "text": "Smart India Hackathon", "year": 2024 }
+    ],
+    "paintings": {
+      "credit": "Lawrence Yang", "href": "https://blowatlife.blogspot.com",
+      "images": [
+        { "src": "/images/paintings/tree.webp", "alt": "A green and yellow watercolour tree with tiny white figures in its branches" },
+        { "src": "/images/paintings/snowmen.webp", "alt": "Two snowmen having a snowball fight under a dark blue sky" },
+        { "src": "/images/paintings/chick.webp", "alt": "A round yellow chick inside a bubble on a stem, in teal water" },
+        { "src": "/images/paintings/sea-creatures.webp", "alt": "A knot of blue sea creatures drifting past small floating figures" }
+      ]
+    }
+  }
+}

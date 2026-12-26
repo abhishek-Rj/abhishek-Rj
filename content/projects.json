@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "gnome-widgets",
+    "title": "Gnome Widgets",
+    "description": "Clock, calendar, contribution graph and photo widgets that live on the GNOME desktop.",
+    "href": "https://github.com/abhishek-Rj/gnome-widgets",
+    "hoverLabel": "View on GitHub",
+    "categories": [
+      "linux"
+    ],
+    "size": "full",
+    "thumbnail": {
+      "type": "widgets",
+      "srcs": [
+        "/images/widgets/calendar.webp",
+        "/images/widgets/clock.webp",
+        "/images/widgets/contribution-graph.webp",
+        "/images/widgets/photo-booth.webp"
+      ]
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/gnome-widgets.webp",
+      "light": "/images/thumb-bg/light/gnome-widgets.webp"
+    },
+    "stack": [
+      "GJS",
+      "GNOME Shell"
+    ]
+  },
+  {
+    "slug": "vawd-image",
+    "title": "VAWD Image",
+    "description": "Search images by what they look like, not by their tags.",
+    "href": "https://vawd.abhishekraj.xyz",
+    "hoverLabel": "Visit site",
+    "categories": [
+      "web"
+    ],
+    "size": "half",
+    "thumbnail": {
+      "type": "image",
+      "src": "/images/projects/vawd-image.webp",
+      "alt": "VAWD Image home page"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/vawd-image.webp",
+      "light": "/images/thumb-bg/light/vawd-image.webp"
+    },
+    "stack": [
+      "Next.js",
+      "Go",
+      "Python",
+      "Kafka",
+      "Pinecone"
+    ]
+  },
+  {
+    "slug": "russhx",
+    "title": "Russhx",
+    "description": "A keyboard-first SSH server manager for the terminal.",
+    "href": "https://github.com/abhishek-Rj/russhx",
+    "hoverLabel": "View on GitHub",
+    "categories": [
+      "linux"
+    ],
+    "size": "half",
+    "thumbnail": {
+      "type": "image",
+      "src": "/images/projects/russhx.webp",
+      "alt": "Russhx terminal dashboard listing servers"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/russhx.webp",
+      "light": "/images/thumb-bg/light/russhx.webp"
+    },
+    "stack": [
+      "Rust",
+      "SQLite"
+    ]
+  },
+  {
+    "slug": "collabnote",
+    "title": "CollabNote",
+    "description": "Write documents together in real time, with workspaces and permissions for each person.",
+    "href": "https://github.com/abhishek-Rj/collabnote",
+    "hoverLabel": "View on GitHub",
+    "categories": [
+      "web"
+    ],
+    "size": "full-side",
+    "thumbnail": {
+      "type": "image",
+      "src": "/images/projects/collabnote.webp",
+      "alt": "CollabNote landing page, with the headline Write together. In sync."
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/collabnote.webp",
+      "light": "/images/thumb-bg/light/collabnote.webp"
+    },
+    "stack": [
+      "Next.js",
+      "Go",
+      "PostgreSQL",
+      "CRDT",
+      "WebSockets"
+    ]
+  },
+  {
+    "slug": "web-world",
+    "title": "Web World",
+    "description": "A 2D pixel world to walk around, meet people and talk.",
+    "href": "https://webworld.abhishekraj.xyz",
+    "hoverLabel": "Visit site",
+    "categories": [
+      "web"
+    ],
+    "size": "half",
+    "thumbnail": {
+      "type": "image",
+      "src": "/images/projects/web-world.webp",
+      "alt": "Web World landing page with a neon title and a start game button"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/web-world.webp",
+      "light": "/images/thumb-bg/light/web-world.webp"
+    },
+    "stack": [
+      "Phaser",
+      "WebSockets",
+      "Mediasoup"
+    ]
+  },
+  {
+    "slug": "procwatch",
+    "title": "ProcWatch",
+    "description": "A Linux process monitor that warns when memory jumps.",
+    "href": "https://github.com/abhishek-Rj/ProcWatch",
+    "hoverLabel": "View on GitHub",
+    "categories": [
+      "linux"
+    ],
+    "size": "half",
+    "thumbnail": {
+      "type": "terminal",
+      "note": "inline markup in design/projects.html"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/procwatch.webp",
+      "light": "/images/thumb-bg/light/procwatch.webp"
+    },
+    "stack": [
+      "C++",
+      "CMake"
+    ]
+  },
+  {
+    "slug": "devmint",
+    "title": "Devmint",
+    "description": "Landing page for a freelance agency.",
+    "href": null,
+    "hoverLabel": null,
+    "categories": [
+      "web"
+    ],
+    "size": "third",
+    "thumbnail": {
+      "type": "drawing",
+      "note": "inline markup in design/projects.html"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/devmint.webp",
+      "light": "/images/thumb-bg/light/devmint.webp"
+    },
+    "stack": [
+      "Frontend",
+      "UI/UX"
+    ]
+  },
+  {
+    "slug": "broom",
+    "title": "Broom",
+    "description": "A 3D racing game, made to try out Unreal.",
+    "href": null,
+    "hoverLabel": null,
+    "categories": [
+      "games"
+    ],
+    "size": "third",
+    "thumbnail": {
+      "type": "image",
+      "src": "/images/projects/broom.webp",
+      "alt": "A car on the snow in Broom, under a dragon perched on giant tusks"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/broom.webp",
+      "light": "/images/thumb-bg/light/broom.webp"
+    },
+    "stack": [
+      "Unreal Engine",
+      "Blender",
+      "C++"
+    ]
+  },
+  {
+    "slug": "retro-arcade",
+    "title": "Retro Arcade",
+    "description": "Pong and Alien Wars, rebuilt from scratch.",
+    "href": null,
+    "hoverLabel": null,
+    "categories": [
+      "games"
+    ],
+    "size": "third",
+    "thumbnail": {
+      "type": "drawing",
+      "note": "inline markup in design/projects.html"
+    },
+    "background": {
+      "dark": "/images/thumb-bg/dark/retro-arcade.webp",
+      "light": "/images/thumb-bg/light/retro-arcade.webp"
+    },
+    "stack": [
+      "C++",
+      "SFML"
+    ]
+  }
+]
