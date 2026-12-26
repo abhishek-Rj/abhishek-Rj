@@ -34,6 +34,8 @@ The graph greens are GitHub's exact values. Do not adjust them to match the acce
 
 **Corners.** Cards and the dialog 20px, graph panel and tool tray 18px, inputs and thumbnails 11px, icon tiles 7 to 10px. Thumbnail screens are rounded only at the top, because they run off the bottom edge.
 
+**Lines in text.** Link underlines have the same colour as their text. The dashed lines between a title and its date are the body colour at 70%. Both are fainter in `design/`; strengthened on request.
+
 **Lowercase.** Everything shows in lowercase except bold underlined links and terminal output.
 
 ## Shared pieces

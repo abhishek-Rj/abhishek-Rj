@@ -52,7 +52,7 @@ a {
   color:var(--ink);
   font-weight:600;
   text-decoration:underline;
-  text-decoration-color:var(--line);
+  text-decoration-color:currentColor;
   text-decoration-thickness:2px;
   text-underline-offset:4px;
   transition:text-decoration-color .2s;
@@ -331,7 +331,7 @@ a {
 }
 .dots {
   flex:1 1 12px;
-  border-bottom:1px dashed var(--line);
+  border-bottom:1px dashed color-mix(in srgb,var(--body) 70%,var(--bg));
 }
 .item-title {
   margin:0;
