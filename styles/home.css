@@ -349,3 +349,17 @@ textarea.fld {
   min-height:26px;
   font-size:15px;
 }
+
+/* Experiment: each profile icon leans its own way and straightens when picked. */
+.social b {
+  rotate:var(--tilt);
+  transition:rotate .28s cubic-bezier(.3,1.4,.5,1);
+}
+.social a:nth-child(1) { --tilt:-8deg; }
+.social a:nth-child(2) { --tilt:5deg; }
+.social a:nth-child(3) { --tilt:-4deg; }
+.social a:nth-child(4) { --tilt:9deg; }
+.social a:nth-child(5) { --tilt:-6deg; }
+.social a:is(:hover,:focus-visible) b {
+  rotate:0deg;
+}
