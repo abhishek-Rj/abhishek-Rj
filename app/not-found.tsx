@@ -5,9 +5,11 @@ const DIGITS = {
   4: ["#...#", "#...#", "#...#", "#####", "....#", "....#", "....#"],
   0: [".###.", "#...#", "#...#", "#...#", "#...#", "#...#", ".###."],
 };
-const COLUMNS = 31;
+// As many columns as the home graph, so the squares are the same size.
+const COLUMNS = 53;
+const PHONE_COLUMNS = { first: 13, last: 38 };
 const ROWS = 9;
-const START = 6; // first column of the first digit
+const START = 17; // first column of the first digit
 const STEP = 7; // digit width and gap
 
 function level(column: number, row: number) {
@@ -17,6 +19,9 @@ function level(column: number, row: number) {
   if (digit?.[row - 1]?.[x % STEP] === "#") return mix % 4 === 0 ? 3 : 4;
   return mix === 0 ? 1 : 0;
 }
+
+// Phones keep the middle columns; .old hides the rest there.
+const place = (column: number) => (column < PHONE_COLUMNS.first || column > PHONE_COLUMNS.last ? "old" : "new");
 
 export default function NotFound() {
   return (
@@ -34,7 +39,7 @@ export default function NotFound() {
         <div className="graph lost" role="img" aria-label="404, drawn in the squares of a commit graph">
           <div className="cells">
             {Array.from({ length: COLUMNS * ROWS }, (_, i) => (
-              <div key={i} className="cell" style={{ background: `var(--g${level(Math.floor(i / ROWS), i % ROWS)})` }} />
+              <div key={i} className={`cell ${place(Math.floor(i / ROWS))}`} style={{ background: `var(--g${level(Math.floor(i / ROWS), i % ROWS)})` }} />
             ))}
           </div>
         </div>
