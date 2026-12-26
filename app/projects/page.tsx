@@ -3,7 +3,8 @@ import Link from "next/link";
 import { IconTile } from "@/components/Icon";
 import { ProjectFilter } from "@/components/ProjectFilter";
 import { Thumbnail } from "@/components/Thumbnail";
-import { type Category, type Project, projects } from "@/lib/content";
+import { type Category, type Project, projects, site } from "@/lib/content";
+import { RichText } from "@/lib/rich-text";
 
 export const metadata: Metadata = { title: "All projects" };
 
@@ -42,6 +43,9 @@ export default function Projects() {
             </li>
           ))}
         </ProjectFilter>
+        <p className="credit">
+          <RichText text={site.projects.credit} />
+        </p>
       </section>
     </main>
   );

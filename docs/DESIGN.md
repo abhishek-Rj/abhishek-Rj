@@ -81,7 +81,7 @@ A six-column bento grid with 12px gaps and a filter: all 9, web 4, linux 3, game
 | 4 | Web World, ProcWatch |
 | 5 | Devmint, Broom, Retro Arcade |
 
-Filtered views resize the small cards so no row has a gap. On phones it is one column. Broom sits low on purpose: Abhishek is not a game developer, it was an experiment.
+Filtered views resize the small cards so no row has a gap. On phones it is one column. A credit line under the grid names Lawrence Yang, whose paintings are behind the thumbnails; keep it as long as they are used. Broom sits low on purpose: Abhishek is not a game developer, it was an experiment.
 
 ## Later: project detail pages
 
