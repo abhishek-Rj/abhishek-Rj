@@ -116,11 +116,11 @@ a {
   object-fit:cover;
 }
 .bn {
-  filter:brightness(.78);
+  filter:brightness(.62);
 }
 .cl {
-  opacity:.42;
-  filter:saturate(.85);
+  opacity:.5;
+  filter:saturate(.85) brightness(.8);
 }
 .v2:not([data-theme="dark"]) .th {
   background:#fff;
