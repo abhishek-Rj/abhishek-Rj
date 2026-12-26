@@ -22,6 +22,11 @@ export function TextLink({ href, className = "t", children }: { href: string; cl
   );
 }
 
+/** The same text without the markup, for page descriptions. */
+export function plainText(text: string) {
+  return text.replace(/\*\*(.+?)\*\*/g, "$1").replace(/\[(.+?)\]\(.+?\)/g, "$1");
+}
+
 export function RichText({ text, render = {} }: RichTextProps) {
   return text.split(/(\*\*.+?\*\*|\[.+?\]\(.+?\))/).map((part, i) => {
     const bold = part.match(/^\*\*(.+)\*\*$/)?.[1];

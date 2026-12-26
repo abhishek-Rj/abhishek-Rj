@@ -17,19 +17,21 @@ The design is finished and approved. The job is to build it faithfully, not to r
 2. `docs/screenshots/`: what each page should look like at 1280px (light and dark) and 500px. Like `docs/references/`, it is gitignored because the repo is public, so it exists only on Abhishek's machine.
 3. `docs/DESIGN.md`: the rules and reasons behind the design. Read it before building any UI.
 4. `docs/design/styles.css`: the same CSS as the pages, readable and grouped by page.
+   For the seven project pages, `docs/PROJECT-PAGES.md` is the spec and `docs/design/project-pages/` the design. Where they differ from the built site on a shared piece, the site wins.
 5. `docs/REFERENCES.md`: where ideas and images came from. Inspiration and credits only; when a reference and `docs/design/` disagree, `docs/design/` wins.
 
 | Need | Where |
 | --- | --- |
 | All copy, links, jobs | `content/site.json` |
 | Projects, in display order | `content/projects.json` |
+| Text and media of the project pages | `content/project-pages.json` |
 | Icon files and their tile colours | `content/icons.json`, `icons/` |
 | Images, already optimised | `public/images/` |
 
 ## Build
 
 - Next.js App Router, TypeScript, latest stable release. Read the docs shipped in `node_modules/next/dist/docs/` before using an API from memory.
-- Routes: `/`, `/about`, `/projects`. Permanently redirect the old `/experience` to `/about`.
+- Routes: `/`, `/about`, `/projects`, `/projects/[slug]`. Permanently redirect the old `/experience` to `/about`.
 - Fonts: Geist and Geist Mono through `next/font`, as variable fonts. The design uses in-between weights (450, 650).
 - Styling: keep the CSS variables and port `docs/design/styles.css`. CSS Modules or Tailwind are both fine for the rest, as long as the computed result matches.
 - Render on the server by default. Only these need client code: theme button, message dialog, project strip arrows, commit graph, hover glide, project filter.
@@ -46,11 +48,11 @@ The design is finished and approved. The job is to build it faithfully, not to r
 ## Rules
 
 - All text displays in lowercase through CSS, except bold underlined links (`.t`) and terminal output (`.raw`). Keep normal capitals in the content itself.
-- Motion stays small. No autoplaying video, no entrance animations. The only thing that moves by itself is the wave inside "northern lights".
+- Motion stays small. No autoplaying video, no entrance animations. The only things that move by themselves are the wave inside "northern lights" and the cursors on the CollabNote page.
 - Respect `prefers-reduced-motion` everywhere, and keep everything reachable by keyboard with a visible focus ring.
 - Nothing may shift the layout when it opens, loads or is hovered. Give every image a size.
 - Do not invent copy, numbers, dates or links. Ask.
-- Do not redesign, add sections or build project detail pages unless asked. Material for those pages is saved for later; see "Later" in `docs/DESIGN.md`.
+- Do not redesign, add sections or add project pages unless asked.
 - Never commit `.env` files or tokens. Never push unless asked.
 
 ## Git

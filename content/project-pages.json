@@ -1,0 +1,548 @@
+{
+  "gnome-widgets": {
+    "title": "Gnome Widgets",
+    "intro": "A GNOME Shell extension that puts **six small widgets** straight on the desktop, in the style of macOS.",
+    "hero": {
+      "media": {
+        "type": "drawing",
+        "label": "The widgets on a desktop",
+        "note": "inline markup in the design file"
+      },
+      "caption": "Paintings by [Lawrence Yang](https://blowatlife.blogspot.com)"
+    },
+    "facts": [
+      ["What", "A clock, calendar, contribution graph, GIF player, photo booth and screen time, all in one extension."],
+      ["Where", "On the wallpaper, behind your windows, like desktop icons."],
+      ["Built with", "JavaScript and GNOME Shell"],
+      ["Status", "Early development, open source under MIT"],
+      ["Code", "[View on GitHub](https://github.com/abhishek-Rj/gnome-widgets)"]
+    ],
+    "numbers": [
+      ["6", "widgets"],
+      ["45–51", "GNOME Shell versions"],
+      ["0", "npm dependencies"]
+    ],
+    "showcase": {
+      "title": "The widgets",
+      "items": [
+        {
+          "title": "Clock",
+          "text": "Big digits, with a ring of ticks that fills up every minute.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "Clock widget",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Calendar",
+          "text": "The whole month at a glance, with today circled in red.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "Calendar widget",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Contribution graph",
+          "text": "Your GitHub activity. It only needs a username, no token.",
+          "wide": true,
+          "media": {
+            "type": "drawing",
+            "label": "Contribution graph widget",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "GIF player",
+          "text": "Loops a GIF from your computer, in a square or wide card.",
+          "wide": true,
+          "media": {
+            "type": "drawing",
+            "label": "GIF player widget",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Photo booth",
+          "text": "Goes through a folder of your photos, one every 15 seconds.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "Photo booth widget",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Screen time",
+          "text": "This week's daily average and a bar per day. Needs GNOME 48 or newer.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "Screen time widget",
+            "note": "inline markup in the design file"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How they behave",
+      "items": [
+        ["Drag them anywhere", "Each one remembers its place, and never lands on a desktop icon."],
+        ["They follow your theme", "Light and dark switch live with GNOME."],
+        ["Blur is optional", "Cards are solid by default, and turn see-through with Blur my Shell."]
+      ]
+    }
+  },
+  "vawd-image": {
+    "title": "VAWD Image",
+    "intro": "An image search engine that looks at **the pictures themselves**, not at their tags or file names.",
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "/images/project-pages/vawd-image/home.webp",
+        "width": 1280,
+        "height": 800,
+        "alt": "VAWD Image home page, with the headline Search images by what they look like"
+      },
+      "caption": "Paintings by [Lawrence Yang](https://blowatlife.blogspot.com)"
+    },
+    "facts": [
+      ["What", "Upload your images, then find them again by describing what is in them."],
+      ["How", "OpenAI's CLIP turns every image into numbers, and Pinecone finds the ones closest to your words."],
+      ["Built with", "Next.js, Go, Python, Kafka, Pinecone, PostgreSQL and S3"],
+      ["Live", "[Visit site](https://vawd.abhishekraj.xyz)"],
+      ["Code", "[View on GitHub](https://github.com/abhishek-Rj/vawd-image)"]
+    ],
+    "numbers": [
+      ["3", "services"],
+      ["512", "numbers per image"],
+      ["10", "closest matches per search"]
+    ],
+    "showcase": {
+      "title": "How a search works",
+      "items": [
+        {
+          "title": "Upload",
+          "text": "Images go to S3, and each one is queued for the model.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "Three pictures ready to upload",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Index",
+          "text": "CLIP writes down what it sees as 512 numbers.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "An image written out as a list of numbers",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Search",
+          "text": "Your words become numbers too, so the closest pictures come first. No tags needed.",
+          "wide": true,
+          "media": {
+            "type": "drawing",
+            "label": "A search for a snowball fight, with the matching painting highlighted",
+            "note": "inline markup in the design file"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How it fits together",
+      "items": [
+        ["A Next.js client", "Where you sign in, upload and search."],
+        ["A Go gateway", "Checks who you are, stores the images and passes on the work."],
+        ["A Python model service", "Runs CLIP. Kafka sits in front of it, so a rush of uploads waits its turn."]
+      ]
+    }
+  },
+  "russhx": {
+    "title": "Russhx",
+    "intro": "An **SSH server manager** that lives in the terminal and never needs the mouse.",
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "/images/project-pages/russhx/dashboard.webp",
+        "width": 1400,
+        "height": 892,
+        "alt": "Russhx dashboard with groups, a list of four servers and the details of the selected one"
+      },
+      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com). The servers are made up."
+    },
+    "facts": [
+      ["What", "Keeps addresses, users, ports, keys, notes and tags in one place, and connects from there."],
+      ["Where", "In a SQLite file on your own computer. Nothing goes to the cloud."],
+      ["Built with", "Rust, Ratatui and SQLite"],
+      ["Status", "v0.1.0, open source under MIT"],
+      ["Code", "[View on GitHub](https://github.com/abhishek-Rj/russhx)"]
+    ],
+    "numbers": [
+      ["3", "operating systems"],
+      ["1", "key to connect"],
+      ["0", "cloud sync"]
+    ],
+    "showcase": {
+      "title": "How you use it",
+      "items": [
+        {
+          "title": "Add a server, then connect",
+          "text": "Make a group, fill in the details, press enter and you are in.",
+          "wide": true,
+          "media": {
+            "type": "video",
+            "src": "/images/project-pages/russhx/walkthrough.mp4",
+            "poster": "/images/project-pages/russhx/walkthrough-poster.webp",
+            "width": 1280,
+            "height": 800,
+            "label": "Making a group, adding a server to it and connecting over SSH"
+          }
+        },
+        {
+          "title": "Search",
+          "text": "Press / to look through names, hosts, users, groups and tags.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/russhx/search.webp",
+            "width": 750,
+            "height": 438,
+            "alt": "Search box with the word nginx"
+          }
+        },
+        {
+          "title": "Help",
+          "text": "Press ? when you forget a key.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/russhx/help.webp",
+            "width": 760,
+            "height": 444,
+            "alt": "Help screen listing every shortcut"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How it behaves",
+      "items": [
+        ["It gets out of the way", "Press enter and it closes itself, then starts SSH in the same terminal."],
+        ["Built like the tools I like", "Fast and keyboard-first, in the spirit of lazygit and k9s."],
+        ["Keys only, for now", "Signing in with a password is not built yet."]
+      ]
+    }
+  },
+  "collabnote": {
+    "title": "CollabNote",
+    "intro": "A document editor where people **write together in real time**.",
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "/images/project-pages/collabnote/home.webp",
+        "width": 1850,
+        "height": 927,
+        "alt": "CollabNote landing page, with the headline Write together. In sync."
+      },
+      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+    },
+    "facts": [
+      ["What", "Shared documents, with a workspace, invite links and permissions for each person."],
+      ["How", "Yjs merges everyone's edits, and a Go server passes them along over WebSockets."],
+      ["Built with", "Next.js, Go, PostgreSQL, Yjs and Docker"],
+      ["Code", "[View on GitHub](https://github.com/abhishek-Rj/collabnote)"]
+    ],
+    "numbers": [
+      ["3", "permission levels"],
+      ["4s", "autosave delay"],
+      ["0", "locked documents"]
+    ],
+    "showcase": {
+      "title": "Writing together",
+      "items": [
+        {
+          "title": "One page, many cursors",
+          "text": "Everyone types, marks and ticks things off at once, and sees who is where.",
+          "wide": true,
+          "media": {
+            "type": "drawing",
+            "label": "A shared document in CollabNote, with four people typing, highlighting and ticking off tasks at once",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Permissions",
+          "text": "Share a link that lets people edit, or only read.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "Permission levels: owner, write and read",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Autosave",
+          "text": "Saves by itself 4 seconds after you stop typing.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "The save button going from save to saving to saved",
+            "note": "inline markup in the design file"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How it holds together",
+      "items": [
+        ["Edits merge", "It uses CRDTs, so two people can change the same line and nothing is lost."],
+        ["Only the changes travel", "Small binary messages, not the whole document each time."],
+        ["Links can be taken back", "Every invite has its own code and its own permission."]
+      ]
+    }
+  },
+  "web-world": {
+    "title": "Web World",
+    "intro": "A **2D pixel world** you can walk around with friends, right in the browser.",
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "/images/project-pages/web-world/home.webp",
+        "width": 1280,
+        "height": 800,
+        "alt": "Web World landing page with a neon title and a start game button"
+      },
+      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+    },
+    "facts": [
+      ["What", "Make a room, pick a character and explore the town together."],
+      ["How to join", "Send your friends the 6-digit room code."],
+      ["Built with", "Phaser, React, Socket.IO, Node.js and PostgreSQL"],
+      ["Coming next", "Voice and video chat, meetings in the cafeteria, and side missions"],
+      ["Live", "[Visit site](https://webworld.abhishekraj.xyz)"],
+      ["Code", "[View on GitHub](https://github.com/abhishek-Rj/web-world)"]
+    ],
+    "numbers": [
+      ["6", "digits to join a room"],
+      ["1", "town to explore"],
+      ["3", "features on the way"]
+    ],
+    "showcase": {
+      "title": "Around town",
+      "items": [
+        {
+          "title": "A walk through town",
+          "text": "Paths, houses and signs, seen from above.",
+          "wide": true,
+          "media": {
+            "type": "video",
+            "src": "/images/project-pages/web-world/walk.mp4",
+            "poster": "/images/project-pages/web-world/walk-poster.webp",
+            "width": 960,
+            "height": 600,
+            "label": "A short walk through the town"
+          }
+        },
+        {
+          "title": "The clinic",
+          "text": "Red roof, blue windows and a sign out front.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/webworld/clinic.webp",
+            "width": 340,
+            "height": 340,
+            "alt": "A pixel art clinic with a red roof"
+          }
+        },
+        {
+          "title": "The fountain",
+          "text": "A fenced park, good for meeting up.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/webworld/park.webp",
+            "width": 368,
+            "height": 368,
+            "alt": "A pixel art fountain between two trees"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How it works",
+      "items": [
+        ["Pick a character", "It is how everyone else in the room sees you."],
+        ["Make a room, or join one", "Rooms are private. You need the code to get in."],
+        ["Move together", "Everyone in a room shares the same map, live."]
+      ]
+    }
+  },
+  "procwatch": {
+    "title": "ProcWatch",
+    "intro": "A small Linux tool that **watches one process** and warns you when its memory jumps.",
+    "hero": {
+      "media": {
+        "type": "drawing",
+        "label": "ProcWatch output: memory rises from 48.2 to 67.8 megabytes and a warning appears",
+        "note": "inline markup in the design file"
+      },
+      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+    },
+    "facts": [
+      ["What", "Checks memory, threads, open files and state, once a second."],
+      ["How", "Reads them straight from Linux's /proc folder."],
+      ["Built with", "C++17 and CMake"],
+      ["Code", "[View on GitHub](https://github.com/abhishek-Rj/ProcWatch)"]
+    ],
+    "numbers": [
+      ["16", "tests"],
+      ["20%", "growth before it warns"],
+      ["1s", "between checks"]
+    ],
+    "showcase": {
+      "title": "What it prints",
+      "items": [
+        {
+          "title": "JSON for scripts",
+          "text": "One object per line, ready for jq.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "JSON output",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "When it dies",
+          "text": "It says so, and still gives you a summary.",
+          "wide": false,
+          "media": {
+            "type": "drawing",
+            "label": "A warning that the process ended",
+            "note": "inline markup in the design file"
+          }
+        },
+        {
+          "title": "Your own limits",
+          "text": "Set a ceiling in megabytes, a growth percentage, or both.",
+          "wide": true,
+          "media": {
+            "type": "drawing",
+            "label": "A command with custom limits",
+            "note": "inline markup in the design file"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How it behaves",
+      "items": [
+        ["It keeps time", "Checks stay on schedule, even when reading takes a while."],
+        ["It does not fall over", "Missing processes, denied permissions and broken data are handled without a crash."],
+        ["Stop it any time", "Ctrl+C still prints the summary."]
+      ]
+    }
+  },
+  "broom": {
+    "title": "Broom",
+    "intro": "A **3D racing game** in the snow, made to try out Unreal Engine.",
+    "hero": {
+      "media": {
+        "type": "image",
+        "src": "/images/project-pages/broom/car.webp",
+        "width": 1120,
+        "height": 700,
+        "alt": "A car on a snow field, with giant tusks and broken rock behind it"
+      },
+      "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
+    },
+    "facts": [
+      ["What", "A car, a frozen valley and a lot of very large bones."],
+      ["Why", "An experiment, to see what building a game in Unreal is like."],
+      ["Built with", "Unreal Engine, Blender and C++"]
+    ],
+    "numbers": [],
+    "showcase": {
+      "title": "Around the track",
+      "items": [
+        {
+          "title": "The valley",
+          "text": "A quick look around, recorded in the Unreal editor.",
+          "wide": true,
+          "media": {
+            "type": "video",
+            "src": "/images/project-pages/broom/valley.mp4",
+            "poster": "/images/project-pages/broom/valley-poster.webp",
+            "width": 960,
+            "height": 480,
+            "label": "A short flight over the track"
+          }
+        },
+        {
+          "title": "The dragon",
+          "text": "Perched on the rocks above the ice.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/broom/dragon.webp",
+            "width": 1120,
+            "height": 700,
+            "alt": "A black dragon perched on snowy rocks"
+          }
+        },
+        {
+          "title": "The skull",
+          "text": "At the far side of the frozen lake.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/broom/skull.webp",
+            "width": 1120,
+            "height": 700,
+            "alt": "A giant horned skull at the edge of a frozen lake"
+          }
+        },
+        {
+          "title": "The tusks",
+          "text": "They rise over a snowy ridge.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/broom/tusks.webp",
+            "width": 1120,
+            "height": 700,
+            "alt": "Giant tusks rising over a snowy ridge"
+          }
+        },
+        {
+          "title": "The ribs",
+          "text": "A skeleton arches over the ice.",
+          "wide": false,
+          "media": {
+            "type": "image",
+            "src": "/images/project-pages/broom/ribs.webp",
+            "width": 1120,
+            "height": 700,
+            "alt": "A path of ice under a giant skeleton"
+          }
+        }
+      ]
+    },
+    "notes": {
+      "title": "How it was made",
+      "items": [
+        ["The maps", "Textures and maps made in Blender."],
+        ["The driving", "Unreal Blueprints together with C++."]
+      ]
+    }
+  }
+}

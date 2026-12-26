@@ -91,13 +91,11 @@ Filtered views resize the small cards so no row has a gap. On phones it is one c
 
 Not in `design/`; added on request. The usual page header, one sentence with two links, and "404" drawn in the commit graph's squares. It does not move.
 
-## Later: project detail pages
+## Project detail pages
 
-Not designed yet. Saved for them:
+Seven pages with one shared layout; see `PROJECT-PAGES.md`. Devmint and Retro Arcade have none. Changes from the design: the ring in the GIF player also waits for a hover, and the numbers on the VAWD Image page are the body colour, because the muted grey was too faint on its tile.
 
-- `design/collabnote-cursors.html`: a shared document with four coloured cursors typing. The motion belongs here, not on the projects page.
-- `design/detail-pages/`: CollabNote landing page, Web World town, Broom clip and poster.
-- `references/recordings/04` and `05`: Web World gameplay and the original CollabNote cursors.
+`design/collabnote-cursors.html` and `design/detail-pages/` hold the material the pages were made from.
 
 ## To settle before launch
 

@@ -1,4 +1,5 @@
 import iconsJson from "@/content/icons.json";
+import projectPagesJson from "@/content/project-pages.json";
 import projectsJson from "@/content/projects.json";
 import siteJson from "@/content/site.json";
 
@@ -33,6 +34,24 @@ export const featuredProjects = site.home.featuredProjects.map((slug) => {
   if (!project) throw new Error(`Unknown featured project: ${slug}`);
   return project;
 });
+
+export type Media =
+  | { type: "drawing"; label: string }
+  | { type: "image"; src: string; width: number; height: number; alt: string }
+  | { type: "video"; src: string; poster: string; width: number; height: number; label: string };
+
+export interface ProjectPage {
+  title: string;
+  intro: string;
+  hero: { media: Media; caption: string };
+  facts: [label: string, text: string][];
+  numbers: [value: string, label: string][];
+  showcase: { title: string; items: { title: string; text: string; wide: boolean; media: Media }[] };
+  notes: { title: string; items: [title: string, text: string][] };
+}
+
+/** Keyed by slug. Devmint and Retro Arcade have no page. */
+export const projectPages = new Map(Object.entries(projectPagesJson as unknown as Record<string, ProjectPage>));
 
 export interface IconEntry {
   name: string;
