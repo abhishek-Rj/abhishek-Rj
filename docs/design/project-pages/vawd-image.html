@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VAWD Image | Portfolio version 2 design</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@400..600&display=swap">
+<style>
+
+body{margin:0}
+.v2{--bg:#fdfdfd;--ink:#141414;--body:#47474b;--mute:#6e6e73;--line:#e4e4e6;--soft:#f3f3f4;--g0:#eff2f5;--g1:#aceebb;--g2:#4ac26b;--g3:#2da44e;--g4:#116329;--gb:#1f23280d;--accent:#1b7a4b}
+.v2[data-theme="dark"]{--bg:#111112;--ink:#f2f2f3;--body:#b9b9be;--mute:#8e8e94;--line:#2b2b2e;--soft:#1b1b1d;--g0:#151b23;--g1:#033a16;--g2:#196c2e;--g3:#2ea043;--g4:#56d364;--gb:#0104090d;--accent:#4fc98c}
+.v2,.v2 *{transition:background-color .45s ease,color .45s ease,border-color .45s ease}
+a{color:inherit;text-decoration:none}
+.v2,.v2 button,.v2 ::placeholder{text-transform:lowercase}.v2 .t,.v2 .raw{text-transform:none}
+.v2 .t{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:4px;transition:text-decoration-color .2s}
+.v2 .t:hover{text-decoration-color:var(--accent)}
+.v2 .i:hover,.v2 .b:hover{color:var(--accent)!important}
+.v2 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.v2 input::placeholder,.v2 textarea::placeholder{color:var(--mute);opacity:1}
+.strip{padding-inline:max(24px,calc(50vw - 320px));scroll-padding-inline:max(24px,calc(50vw - 320px));scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.s{transition:transform .28s cubic-bezier(.3,1.4,.5,1)!important}.s:hover,.s:focus-visible{transform:translateY(-3px) scale(1.18);z-index:2}
+.s span{opacity:0;transition:opacity .2s!important}.s:hover span,.s:focus-visible span{opacity:1}
+.lift{transition:transform .35s cubic-bezier(.22,1,.36,1),background-color .45s!important}:is(a,.play).lift:hover{transform:translateY(-2px)}
+.th{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:11px;background:#1a1a1c}
+.bd{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
+.sh{position:absolute;left:7.5%;right:7.5%;top:17%;aspect-ratio:16/10;overflow:hidden;border-radius:9px 9px 0 0;box-shadow:0 0 0 1px rgba(0,0,0,.22),0 8px 22px rgba(0,0,0,.3)}
+.sh>img,.sh>svg{display:block;width:100%;height:100%;object-fit:cover}
+.wd{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:4%;padding:14px 8% 0}
+.sh,.wd{transition:transform .35s cubic-bezier(.22,1,.36,1)!important}
+:is(a,.play):hover>.th .sh,:is(a,.play):focus-visible>.th .sh{transform:translateY(8px)}:is(a,.play):hover>.th .wd,:is(a,.play):focus-visible>.th .wd{transform:translateY(6px)}
+.gl{display:block;flex:168 1 0;min-width:0;width:0;height:auto;border-radius:13.1%;-webkit-backdrop-filter:blur(8px) saturate(1.2);backdrop-filter:blur(8px) saturate(1.2);box-shadow:0 6px 16px rgba(0,0,0,.28)}
+.duo .wd{padding-inline:12%;gap:5%}
+.gl.wide{flex-grow:352;border-radius:6.25%/13.1%}
+.pill{position:absolute;top:7px;left:50%;height:23px;padding:0 9px 0 11px;display:flex;align-items:center;gap:5px;border-radius:12px;background:rgba(250,250,250,.94);color:#141414;font-size:12px;line-height:1;font-weight:500;white-space:nowrap;opacity:0;transform:translate(-50%,-3px);transition:opacity .22s,transform .35s cubic-bezier(.22,1,.36,1)!important}
+:is(a,.play):hover>.th .pill,:is(a,.play):focus-visible>.th .pill{opacity:1;transform:translate(-50%,0)}
+@media(hover:none){.pill{display:none}}
+.go .ar{opacity:0;transform:translate(-5px,5px);transition:opacity .2s,transform .25s!important}.go:hover .ar,.go:focus-visible .ar{opacity:1;transform:none}
+.v2.swap,.v2.swap *{transition:none!important}
+.v2{isolation:isolate}
+.sky{position:absolute;z-index:-1;top:0;left:0;right:0;height:220px;pointer-events:none;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+.sky img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;opacity:.34;filter:brightness(1.75) saturate(1.7)}
+.v2[data-theme="dark"] .sky img{opacity:.4;filter:saturate(1.25)}
+.top{position:relative;z-index:5;padding:28px 0 32px}
+@supports(animation-timeline:scroll()){.top{position:sticky;top:0}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(var(--bg) 70%,transparent);opacity:0;animation:solid linear both;animation-timeline:scroll();animation-range:0 140px}
+@keyframes solid{to{opacity:1}}}
+@property --spread{syntax:"<length>";inherits:false;initial-value:0px}
+@keyframes spread{from{--spread:0px}to{--spread:var(--spread-to)}}
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){animation:spread 1.1s cubic-bezier(.45,.05,.35,1) both;mask-image:radial-gradient(circle at var(--spread-x) var(--spread-y),#000 calc(var(--spread)*.74),transparent var(--spread))}
+.cell{transition:background-color .15s!important}
+@media(max-width:600px){.old,.dots{display:none!important}}
+@media(prefers-reduced-motion:reduce){.v2,.v2 *{transition:none!important}.s:hover,:is(a,.play).lift:hover,:is(a,.play):hover>.th .sh,:is(a,.play):hover>.th .wd,:is(a,.play):hover>.th .pill{transform:none}:is(a,.play):hover>.th .pill{transform:translate(-50%,0)}}
+.glide{position:relative;margin-inline:-12px}
+.glide ul{margin:0;padding:0;list-style:none}
+.glide li{position:relative;padding:var(--pad) 12px}
+.glow{position:absolute;top:0;left:0;right:0;height:0;border-radius:14px;background:var(--soft);opacity:0;pointer-events:none;transition:opacity .18s,transform .32s cubic-bezier(.22,1,.36,1),height .32s cubic-bezier(.22,1,.36,1),background-color .45s!important}
+.glow.jump{transition:opacity .18s,background-color .45s!important}
+.glide.on .glow{opacity:1}
+.row::after{content:"";position:absolute;inset:0;border-radius:14px}
+.v2 .row:focus-visible{outline:none}.row:focus-visible::after{outline:2px solid var(--accent);outline-offset:-2px}
+.go2{display:inline-flex;align-items:center;width:0;overflow:hidden;opacity:0;color:var(--ink);transition:opacity .18s,width .32s cubic-bezier(.22,1,.36,1)!important}
+.go2 svg{flex:none;margin-left:7px}
+li:hover .go2,li:focus-within .go2{width:20px;opacity:1}
+@media(hover:none){.go2{width:20px;opacity:1}}
+@media(prefers-reduced-motion:reduce){.glow,.go2{transition:none!important}}
+.pop{position:relative;display:inline-block}
+.pop span{position:absolute;bottom:calc(100% + 8px);left:50%;z-index:3;box-sizing:border-box;width:148px;padding:4px;border-radius:12px;background:var(--bg);box-shadow:0 0 0 1px var(--line),0 10px 24px -12px rgba(0,0,0,.35);opacity:0;transform:translate(-50%,10px) scale(.92);transform-origin:50% 100%;transition:opacity .18s,transform .32s cubic-bezier(.3,1.4,.5,1)!important;pointer-events:none}
+.pop:hover span,.pop:focus-visible span{opacity:1;transform:translate(-50%,0) rotate(-4deg)}
+.pop span.fan{width:264px;height:174px;padding:0;background:none;box-shadow:none;border-radius:0}
+.pop:hover span.fan,.pop:focus-visible span.fan{transform:translate(-50%,0)}
+.fan img{position:absolute;display:block;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.28));transform:translate(var(--x),var(--y)) scale(.7);transition:transform .42s cubic-bezier(.3,1.4,.5,1)!important}
+.pop:hover .fan img,.pop:focus-visible .fan img{transform:rotate(var(--r))}
+.fan .gl{filter:none;background:rgba(17,17,19,.6)}
+.shots img{box-sizing:border-box;border:3px solid #fff;border-radius:12px}
+.v2 strong{color:var(--ink);font-weight:600}
+.k{position:relative;display:block;width:32px;height:32px}
+.k b{box-sizing:border-box;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:9px}
+.k i{position:absolute;bottom:50px;left:50%;transform:translateX(-50%);color:var(--ink);font-size:12px;line-height:1;font-weight:500;font-style:normal;white-space:nowrap;opacity:0;transition:opacity .2s!important}
+.k:hover i{opacity:1}
+@media(max-width:600px){.bar{display:none!important}.tray{justify-content:flex-start!important;gap:10px!important}.when{flex-basis:100%}.pop span{display:none}}
+@media(prefers-reduced-motion:reduce){.fan img{transition:none!important}.pop:hover span{transform:translate(-50%,0)}}
+.v2{--tile:#e6e6e9;}
+.v2[data-theme="dark"]{--tile:#2c2c2f;}
+.hero{margin:20px 0 0;padding:4px;border:1px solid var(--line);border-radius:18px}
+.desk{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:13px;background:#1a1a1c;display:flex;align-items:center;justify-content:center}
+.v2:not([data-theme="dark"]) .desk{background:#fff}
+.desk .bn{filter:brightness(.78)}.desk .cl{opacity:.42;filter:saturate(.85)}.v2:not([data-theme="dark"]) .bn,.v2[data-theme="dark"] .cl{display:none}
+.facts{margin:26px 0 0;display:grid;grid-template-columns:124px 1fr;gap:9px 0;font-size:15px}
+.facts dt{color:var(--ink);font-weight:600}.facts dd{margin:0}
+.nums{margin:26px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.nums li{padding:12px 16px 13px;border-radius:14px;background:var(--soft);color:var(--mute);font-size:14px;line-height:1.45}
+.nums b{display:block;color:var(--ink);font-size:20px;line-height:1.5;font-weight:650;letter-spacing:-.012em}
+.ws{margin:14px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:26px 12px;font-size:15px;line-height:1.55}
+.tile{height:184px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--tile)}
+.ws h3{margin:11px 2px 0;color:var(--ink);font-size:15px;line-height:1.5;font-weight:600}.ws p{margin:1px 2px 0;text-wrap:pretty}
+.steps{margin:12px 0 0;padding:0;list-style:none;font-size:15px}
+.steps li{display:grid;grid-template-columns:36px 1fr;padding:12px 0;border-top:1px dashed var(--line)}.steps li:last-child{border-bottom:1px dashed var(--line)}
+.steps span{color:var(--mute);font-size:13px;line-height:25px}.steps strong{display:block}
+@media(max-width:600px){.facts{grid-template-columns:96px 1fr}.nums{gap:8px}.nums li{padding:10px 12px}.ws .wide{grid-column:span 2}.tile{height:176px}}
+@media(max-width:440px){.tile{height:160px}.nums li{font-size:13px}}
+.shot{position:absolute;left:7%;right:7%;top:14.5%;overflow:hidden;border-radius:11px 11px 0 0;box-shadow:0 0 0 1px rgba(0,0,0,.22),0 12px 32px rgba(0,0,0,.34)}
+.shot>img{display:block;width:100%;height:auto}
+.ws{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{position:relative;overflow:hidden}.tile::after{content:'';position:absolute;inset:0;z-index:3;border:1px solid var(--line);border-radius:inherit;pointer-events:none}.ws .wide{grid-column:span 2}.ws .wide .tile{height:auto;aspect-ratio:16/10}
+.tile>img,.tile>video{display:block;width:100%;height:100%;object-fit:cover}
+.term{box-sizing:border-box;width:100%;height:100%;padding:14px 16px;background:#16191b;color:#9aa5a0;font:400 11.5px/1.6 'Geist Mono',monospace;white-space:pre;overflow:hidden}
+.term b{color:#eef2f0;font-weight:400}.term i{color:#f0b35a;font-style:normal}
+.up{position:relative;width:200px;height:132px}.up img{position:absolute;width:112px;height:78px;object-fit:cover;border:3px solid #fff;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.vec{padding:0 22px;color:var(--mute);font:400 12px/1.75 'Geist Mono',monospace;text-align:center}.vec b{color:var(--ink);font-weight:500}.vec{white-space:nowrap}@media(max-width:600px){.vec{padding:0;font-size:10px}}@media(max-width:400px){.vec{font-size:7.5px}.up{zoom:.7}}
+.find{width:min(440px,86%)}.find .q{height:42px;padding:0 16px;display:flex;align-items:center;gap:10px;border-radius:12px;background:var(--bg);color:var(--ink);font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.find .r{margin-top:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.find img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;opacity:.38}.find img:first-child{opacity:1;outline:2px solid var(--accent);outline-offset:2px}
+.ws .wide .tile{aspect-ratio:auto;height:236px}
+</style>
+</head>
+<body>
+<template id="page">
+<div class="v2" data-theme="{{theme}}" style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 32px 0 40px; background: var(--bg); color: var(--body); font: 450 16px/1.65 'Geist', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: clip">
+<div style="max-width: 640px; margin: 0 auto; padding: 56px 24px 0; display: flex; align-items: center; justify-content: space-between">
+<h1 style="margin: 0; color: var(--ink); font-size: 20px; line-height: 1.4; letter-spacing: -0.012em; font-weight: 650">VAWD Image</h1>
+<a class="b" href="../projects.html" style="height: 44px; display: flex; align-items: center; color: var(--mute); font-size: 15px">Go back</a>
+</div>
+<section style="max-width: 640px; margin: 0 auto; padding: 0 24px">
+<p style="margin: 8px 0 0; text-wrap: pretty">An image search engine that looks at <strong>the pictures themselves</strong>, not at their tags or file names.</p>
+<div class="hero"><div class="desk"><img class="bd bn" src="../../../public/images/thumb-bg/dark/vawd-image.webp" alt=""><img class="bd cl" src="../../../public/images/thumb-bg/light/vawd-image.webp" alt=""><div class="shot raw"><img src="../../../public/images/project-pages/vawd-image/home.webp" alt="VAWD Image home page, with the headline Search images by what they look like"></div></div></div>
+<p style="margin: 10px 0 0; color: var(--mute); font-size: 14px; text-align: center">Paintings by <a class="t" href="https://blowatlife.blogspot.com">Lawrence Yang</a></p>
+<dl class="facts">
+<dt>What</dt><dd>Upload your images, then find them again by describing what is in them.</dd>
+<dt>How</dt><dd>OpenAI's CLIP turns every image into numbers, and Pinecone finds the ones closest to your words.</dd>
+<dt>Built with</dt><dd>Next.js, Go, Python, Kafka, Pinecone, PostgreSQL and S3</dd>
+<dt>Live</dt><dd><a class="t" href="https://vawd.abhishekraj.xyz">Visit site</a></dd>
+<dt>Code</dt><dd><a class="t" href="https://github.com/abhishek-Rj/vawd-image">View on GitHub</a></dd>
+</dl>
+<ul class="nums"><li><b>3</b>services</li><li><b>512</b>numbers per image</li><li><b>10</b>closest matches per search</li></ul>
+</section>
+<section style="max-width: 640px; margin: 52px auto 0; padding: 0 24px">
+<h2 style="margin: 0; color: var(--mute); font-size: 16px; line-height: 1.4; font-weight: 450">How a search works</h2>
+<ul class="ws">
+<li><div class="tile raw"><div class="up" role="img" aria-label="Three pictures ready to upload"><img src="../../../public/images/paintings/tree.webp" alt="" style="left: 0; top: 6px; transform: rotate(-7deg)"><img src="../../../public/images/paintings/sea-creatures.webp" alt="" style="right: 0; top: 0; transform: rotate(6deg)"><img src="../../../public/images/paintings/snowmen.webp" alt="" style="left: 44px; top: 48px; transform: rotate(-1deg)"></div></div><h3>Upload</h3><p>Images go to S3, and each one is queued for the model.</p></li>
+<li><div class="tile raw"><div class="vec" role="img" aria-label="An image written out as a list of numbers">[ <b>0.021</b>, -0.148, <b>0.093</b>, 0.310,<br>-0.057, <b>0.224</b>, 0.008, <b>-0.191</b>,<br>0.076, -0.033, <b>0.265</b>, 0.119,<br><b>-0.082</b>, 0.047, … 512 ]</div></div><h3>Index</h3><p>CLIP writes down what it sees as 512 numbers.</p></li>
+<li class="wide"><div class="tile raw"><div class="find" role="img" aria-label="A search for a snowball fight, with the matching painting highlighted"><div class="q"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14M16.500 16.500L21 21"></path></svg>two snowmen having a snowball fight</div><div class="r"><img src="../../../public/images/paintings/snowmen.webp" alt=""><img src="../../../public/images/paintings/tree.webp" alt=""><img src="../../../public/images/paintings/chick.webp" alt=""><img src="../../../public/images/paintings/sea-creatures.webp" alt=""></div></div></div><h3>Search</h3><p>Your words become numbers too, so the closest pictures come first. No tags needed.</p></li>
+</ul>
+</section>
+<section style="max-width: 640px; margin: 52px auto 0; padding: 0 24px">
+<h2 style="margin: 0; color: var(--mute); font-size: 16px; line-height: 1.4; font-weight: 450">How it fits together</h2>
+<ol class="steps">
+<li><span>01</span><div><strong>A Next.js client</strong>Where you sign in, upload and search.</div></li>
+<li><span>02</span><div><strong>A Go gateway</strong>Checks who you are, stores the images and passes on the work.</div></li>
+<li><span>03</span><div><strong>A Python model service</strong>Runs CLIP. Kafka sits in front of it, so a rush of uploads waits its turn.</div></li>
+</ol>
+</section>
+<footer style="max-width: 640px; margin: 56px auto 0; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; color: var(--mute); font-size: 14px">
+<span>© 2026 Abhishek Raj</span>
+<button type="button" class="b" aria-label="{{themeLabel}}" onClick="{{toggleTheme}}" style="width: 44px; height: 44px; margin-right: -12px; padding: 0; display: flex; align-items: center; justify-content: center; border: 0; background: none; color: var(--mute); cursor: pointer"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="{{themeIcon}}"></path></svg></button>
+</footer>
+</div>
+</template>
+<div id="root"></div>
+<script>
+// Small helper that lets this design file run on its own. Not needed in the real site.
+const vals = {}, handlers = new WeakMap(), last = new WeakMap();
+let page;
+class DCLogic {
+  constructor(props) { this.props = props; this.state = {}; }
+  setState(u) { this.state = { ...this.state, ...(typeof u === 'function' ? u(this.state) : u) }; draw(); }
+}
+const EVENTS = { onclick: 'click', onpointerdown: 'pointerdown', onpointermove: 'pointermove', onpointerup: 'pointerup', onpointerleave: 'pointerleave', onpointerover: 'pointerover', onfocus: 'focusin', onblur: 'focusout' };
+const look = (path, scope) => path.trim().split('.').reduce((o, k) => o?.[k], scope);
+const fill = (s, scope) => s.replace(/\{\{(.*?)\}\}/g, (_, p) => look(p, scope) ?? '');
+function build(node, scope, out) {
+  if (node.nodeType === 3) { const t = fill(node.data, scope), prev = out.lastChild; if (prev?.nodeType === 3) prev.data += t; else out.append(t); return; }
+  if (node.nodeType !== 1) return;
+  const tag = node.localName, key = (a) => node.getAttribute(a).replace(/[{}]/g, '');
+  if (tag === 'sc-if') { if (look(key('value'), scope)) node.childNodes.forEach((c) => build(c, scope, out)); return; }
+  if (tag === 'sc-for') { for (const it of look(key('list'), scope)) node.childNodes.forEach((c) => build(c, { ...scope, [node.getAttribute('as')]: it }, out)); return; }
+  const el = document.createElementNS(node.namespaceURI, tag), on = {};
+  for (const a of node.attributes) { if (EVENTS[a.name]) on[EVENTS[a.name]] = a.value.replace(/[{}\s]/g, ''); else el.setAttribute(a.name, fill(a.value, scope)); }
+  handlers.set(el, on);
+  node.childNodes.forEach((c) => build(c, scope, el));
+  out.append(el);
+}
+function wire(el) {
+  if (el.nodeType !== 1) return;
+  last.set(el, Object.fromEntries([...el.attributes].map((a) => [a.name, a.value])));
+  const on = handlers.get(el) || {};
+  for (const ev in on) el.addEventListener(ev, (e) => vals[on[ev]]?.(e));
+  el.childNodes.forEach(wire);
+}
+function patch(a, b) {
+  if (a.nodeType !== b.nodeType || a.nodeName !== b.nodeName) { a.replaceWith(b); wire(b); return; }
+  if (a.nodeType === 3) { if (a.data !== b.data) a.data = b.data; return; }
+  const was = last.get(a);
+  for (const { name, value } of b.attributes) if (was[name] !== value) { a.setAttribute(name, value); was[name] = value; }
+  const x = [...a.childNodes], y = [...b.childNodes];
+  y.forEach((n, i) => { if (x[i]) patch(x[i], n); else { a.append(n); wire(n); } });
+  x.slice(y.length).forEach((n) => n.remove());
+}
+function draw() {
+  Object.assign(vals, page.renderVals());
+  const next = document.createElement('div');
+  document.getElementById('page').content.childNodes.forEach((n) => build(n, vals, next));
+  const root = document.getElementById('root');
+  if (!root.firstChild) { root.append(...next.childNodes); root.childNodes.forEach(wire); } else { last.set(root, {}); patch(root, next); }
+}
+function start(C) {
+  // The theme is kept in the address (?theme=dark) so it follows you between the design pages.
+  const theme = new URLSearchParams(location.search).get('theme') || 'light';
+  page = new C({ theme }); draw();
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href$=".html"]'); if (!a) return;
+    e.preventDefault(); location.href = a.getAttribute('href') + '?theme=' + document.querySelector('.v2').dataset.theme;
+  });
+}
+
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { theme: null }; }
+spread(e, theme) {
+const btn = e.currentTarget, root = btn.closest('.v2'), doc = btn.ownerDocument, html = doc.documentElement;
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (this.spreading) return;
+if (calm || !doc.startViewTransition) return this.setState({ theme });
+const b = btn.getBoundingClientRect(), key = !e.clientX && !e.clientY;
+const x = key ? b.x + b.width / 2 : e.clientX, y = key ? b.y + b.height / 2 : e.clientY;
+const reach = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+html.style.setProperty('--spread-x', x + 'px');
+html.style.setProperty('--spread-y', y + 'px');
+html.style.setProperty('--spread-to', reach * 1.35 + 'px');
+this.spreading = true;
+root.classList.add('swap');
+const done = () => { this.spreading = false; root.classList.remove('swap'); };
+doc.startViewTransition(() => { root.setAttribute('data-theme', theme); this.setState({ theme }); }).finished.then(done, done);
+}
+renderVals() {
+const theme = this.state.theme ?? this.props.theme ?? 'light';
+return {
+theme,
+themeLabel: theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode',
+themeIcon: theme === 'dark' ? 'M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z' : 'M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v2M12 20v2M4.930 4.930l1.410 1.410M17.660 17.660l1.410 1.410M2 12h2M20 12h2M6.340 17.660l-1.410 1.410M19.070 4.930l-1.410 1.410',
+toggleTheme: (e) => this.spread(e, theme === 'dark' ? 'light' : 'dark')
+};
+}
+}
+start(Component);
+</script>
+</body>
+</html>
