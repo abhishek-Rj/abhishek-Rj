@@ -323,10 +323,10 @@
       "caption": "Painting by [Lawrence Yang](https://blowatlife.blogspot.com)"
     },
     "facts": [
-      ["What", "Make a room, pick a character and explore the town together."],
+      ["What", "Make a room, pick a character, explore the town and talk to each other."],
       ["How to join", "Send your friends the 6-digit room code."],
-      ["Built with", "Phaser, React, Socket.IO, Node.js and PostgreSQL"],
-      ["Coming next", "Voice and video chat, meetings in the cafeteria, and side missions"],
+      ["Built with", "Phaser, React, Socket.IO, Mediasoup, Node.js and PostgreSQL"],
+      ["Coming next", "Video chat, meetings in the cafeteria, and side missions"],
       ["Live", "[Visit site](https://webworld.abhishekraj.xyz)"],
       ["Code", "[View on GitHub](https://github.com/abhishek-Rj/web-world)"]
     ],
