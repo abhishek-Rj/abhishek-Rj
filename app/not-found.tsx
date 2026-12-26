@@ -1,4 +1,7 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = { title: "nothing's here!!" };
 
 /** "404" in the squares of the commit graph. */
 const DIGITS = {

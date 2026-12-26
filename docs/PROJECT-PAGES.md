@@ -18,7 +18,7 @@ Where a design file and the built site differ on a shared piece, the built site 
 - Route: `/projects/[slug]`, one static page for each key in `project-pages.json`. Any other slug is a 404. Devmint has no page.
 - One shared page component that reads the JSON. Only items with `"type": "drawing"` need their own markup; copy it from the design file.
 - Server components throughout. The only client code is the theme button and the floating next project button. CollabNote's cursors are pure CSS.
-- Tab title stays "Abhishek Raj". Description: the page's intro as plain text. Add canonical URLs and all eight pages to the sitemap.
+- Tab title is the same as on every other page. Description: the page's intro as plain text. Add canonical URLs and all eight pages to the sitemap.
 - "Go back" links to `/projects`.
 
 ## Layout, top to bottom
