@@ -53,7 +53,7 @@ The graph greens are GitHub's exact values. Do not adjust them to match the acce
 
 1. **Sky.** Church's "Aurora Borealis" as a faded banner behind the header: 220px tall, 34% opacity in light, 40% in dark, fading to nothing. Decorative.
 2. **Header.** Sticks to the top and gains a solid backing as you scroll. The five social tiles overlap slightly; the hovered one lifts, grows and shows its name.
-3. **Summary.** Personal and light. No employers here; that is what the about page is for. "northern lights" has slow waves of teal, green and lime moving inside the letters only, never outside them.
+3. **Summary.** Personal and light, with no headline above it (`design/` still shows one; removed on request). No employers here; that is what the about page is for. "northern lights" has slow waves of teal, green and lime moving inside the letters only, never outside them.
 4. **Message dialog.** Opens exactly over the words "send a message": its title lands on the clicked text and the card unfolds around it with `clip-path`. Nothing below moves. It closes back into the text with X, Escape or a click outside. On phones it shifts sideways to fit and does not focus the field, so the keyboard stays down.
 5. **Featured projects.** Title only, no description. Order: Gnome Widgets, VAWD Image, Web World, Russhx, ProcWatch. "all projects" has a dotted underline.
 6. **Writing.** Thumbnail, title, dashed leader, date. Built to grow to several posts.
