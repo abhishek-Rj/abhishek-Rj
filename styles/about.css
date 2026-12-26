@@ -150,7 +150,8 @@ li:hover .go2,li:focus-within .go2 {
   outline-offset:2px;
 }
 @media(prefers-reduced-motion:reduce){.pile li{transition:none!important}}
-.v2 strong {
+/* :where keeps this weaker than classes such as .aur and .accent. */
+:where(.v2) strong {
   color:var(--ink);
   font-weight:600;
 }
@@ -194,7 +195,7 @@ li:hover .go2,li:focus-within .go2 {
   margin-top:8px;
 }
 .accent {
-  color:var(--accent)!important;
+  color:var(--accent);
 }
 .pop .one {
   display:block;
