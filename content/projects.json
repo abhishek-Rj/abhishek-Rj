@@ -142,7 +142,7 @@
     "size": "half",
     "thumbnail": {
       "type": "terminal",
-      "note": "inline markup in design/projects.html"
+      "note": "inline markup in docs/design/projects.html"
     },
     "background": {
       "dark": "/images/thumb-bg/dark/procwatch.webp",
@@ -165,7 +165,7 @@
     "size": "third",
     "thumbnail": {
       "type": "drawing",
-      "note": "inline markup in design/projects.html"
+      "note": "inline markup in docs/design/projects.html"
     },
     "background": {
       "dark": "/images/thumb-bg/dark/devmint.webp",
@@ -213,7 +213,7 @@
     "size": "third",
     "thumbnail": {
       "type": "drawing",
-      "note": "inline markup in design/projects.html"
+      "note": "inline markup in docs/design/projects.html"
     },
     "background": {
       "dark": "/images/thumb-bg/dark/retro-arcade.webp",

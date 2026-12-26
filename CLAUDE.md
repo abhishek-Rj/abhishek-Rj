@@ -13,11 +13,11 @@ The design is finished and approved. The job is to build it faithfully, not to r
 
 ## Sources, in order of authority
 
-1. `design/home.html`, `about.html`, `projects.html`: the approved pages, working in a browser. Exact markup, spacing and behaviour. Add `?theme=dark` for dark mode. The script block marked "Small helper" only runs these files; do not port it. The `Component` class below it holds the real behaviour.
-2. `screenshots/`: what each page should look like at 1280px (light and dark) and 500px. Like `references/`, it is gitignored because the repo is public, so it exists only on Abhishek's machine.
+1. `docs/design/home.html`, `about.html`, `projects.html`: the approved pages, working in a browser. Exact markup, spacing and behaviour. Add `?theme=dark` for dark mode. The script block marked "Small helper" only runs these files; do not port it. The `Component` class below it holds the real behaviour.
+2. `docs/screenshots/`: what each page should look like at 1280px (light and dark) and 500px. Like `docs/references/`, it is gitignored because the repo is public, so it exists only on Abhishek's machine.
 3. `docs/DESIGN.md`: the rules and reasons behind the design. Read it before building any UI.
-4. `design/styles.css`: the same CSS as the pages, readable and grouped by page.
-5. `docs/REFERENCES.md`: where ideas and images came from. Inspiration and credits only; when a reference and `design/` disagree, `design/` wins.
+4. `docs/design/styles.css`: the same CSS as the pages, readable and grouped by page.
+5. `docs/REFERENCES.md`: where ideas and images came from. Inspiration and credits only; when a reference and `docs/design/` disagree, `docs/design/` wins.
 
 | Need | Where |
 | --- | --- |
@@ -31,7 +31,7 @@ The design is finished and approved. The job is to build it faithfully, not to r
 - Next.js App Router, TypeScript, latest stable release. Read the docs shipped in `node_modules/next/dist/docs/` before using an API from memory.
 - Routes: `/`, `/about`, `/projects`. Permanently redirect the old `/experience` to `/about`.
 - Fonts: Geist and Geist Mono through `next/font`, as variable fonts. The design uses in-between weights (450, 650).
-- Styling: keep the CSS variables and port `design/styles.css`. CSS Modules or Tailwind are both fine for the rest, as long as the computed result matches.
+- Styling: keep the CSS variables and port `docs/design/styles.css`. CSS Modules or Tailwind are both fine for the rest, as long as the computed result matches.
 - Render on the server by default. Only these need client code: theme button, message dialog, project strip arrows, commit graph, hover glide, project filter.
 - The browser tab says only "Abhishek Raj" on every page, by request. Give every page a description, canonical URL and Open Graph image; add a sitemap.
 - Theme: follow the system setting on a first visit, remember the visitor's choice, and set `data-theme` before first paint so there is no flash. The design files do not do this.
@@ -78,7 +78,7 @@ The design is finished and approved. The job is to build it faithfully, not to r
 feat(home): add message dialog that opens from the link
 
 - Add MessageDialog with open, close and focus return
-- Port the clip-path unfold from design/home.html
+- Port the clip-path unfold from docs/design/home.html
 - Shift sideways on phones so the card fits
 
 Visitors can write without leaving the page. Checked in Chrome at

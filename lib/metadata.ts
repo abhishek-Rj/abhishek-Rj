@@ -7,7 +7,7 @@ interface PageInfo {
 }
 
 export function pageMetadata({ path, description }: PageInfo): Metadata {
-  // Made from design/share-image/share.html.
+  // Made from docs/design/share-image/share.html.
   const images = [{ url: "/images/share.jpg", width: 1200, height: 630, alt: `${site.name}, ${site.role.toLowerCase()}. ${site.description}` }];
   return {
     description,

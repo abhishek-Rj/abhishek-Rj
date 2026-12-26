@@ -1,5 +1,7 @@
 # References
 
+Paths to `design/`, `references/` and `screenshots/` here are inside `docs/`.
+
 Other people's sites are here for ideas. Do not copy their text, images or code.
 
 ## Sites and recordings

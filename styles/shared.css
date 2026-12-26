@@ -1,4 +1,4 @@
-/* Shared by every page. Ported from design/styles.css. */
+/* Shared by every page. Ported from docs/design/styles.css. */
 
 body {
   margin:0;
@@ -255,7 +255,7 @@ a {
 @media(prefers-reduced-motion:reduce){.v2,.v2 *{transition:none!important}.s:hover,:is(a,.play).lift:hover,:is(a,.play):hover>.th .sh,:is(a,.play):hover>.th .wd,:is(a,.play):hover>.th .pill{transform:none}:is(a,.play):hover>.th .pill{transform:translate(-50%,0)}}
 
 
-/* Page shell and repeated pieces. These were inline styles in design/*.html. */
+/* Page shell and repeated pieces. These were inline styles in docs/design/*.html. */
 
 .v2 {
   background:var(--bg);

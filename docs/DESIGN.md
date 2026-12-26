@@ -1,5 +1,7 @@
 # Design notes, version 2
 
+Paths to `design/`, `references/` and `screenshots/` here are inside `docs/`.
+
 A quiet, single-column page that reads like a short letter. Text does most of the work, colour comes from the projects and paintings, and rounded cards sit close together. Exact values are in `design/`; this file explains what matters and why.
 
 ## Foundations

@@ -14,7 +14,7 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Separate Worker package, and reference HTML.
     "backend/**",
-    "design/**",
+    "docs/**",
   ]),
 ]);
 
