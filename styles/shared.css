@@ -266,13 +266,14 @@ a {
 .v2 {
   background:var(--bg);
 }
+/* No overflow here, not even clip: it makes the sticky header wobble while
+   scrolling on iPhones. */
 .page {
   position:relative;
   isolation:isolate;
   min-height:100vh;
   box-sizing:border-box;
   padding:32px 0 40px;
-  overflow-x:clip;
   color:var(--body);
   font:450 16px/1.65 var(--font-geist),system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;
