@@ -357,3 +357,18 @@ textarea.fld {
 .social a:is(:hover,:focus-visible) b {
   rotate:0deg;
 }
+
+/* Page not found: the graph panel with larger squares. */
+.lost-text {
+  margin-top:8px;
+}
+.lost {
+  margin-top:28px;
+  padding:18px;
+}
+.lost .cells {
+  grid-template-rows:repeat(9,auto);
+}
+.lost .cell {
+  border-radius:3px;
+}

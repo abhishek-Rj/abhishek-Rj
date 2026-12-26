@@ -83,6 +83,10 @@ A six-column bento grid with 12px gaps and a filter: all 9, web 4, linux 3, game
 
 Filtered views resize the small cards so no row has a gap. On phones it is one column. A credit line under the grid names Lawrence Yang, whose paintings are behind the thumbnails; keep it as long as they are used. Broom sits low on purpose: Abhishek is not a game developer, it was an experiment.
 
+## Page not found
+
+Not in `design/`; added on request. The usual page header, one sentence with two links, and "404" drawn in the commit graph's squares. It does not move.
+
 ## Later: project detail pages
 
 Not designed yet. Saved for them:
