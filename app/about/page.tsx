@@ -6,9 +6,14 @@ import { Arrow } from "@/components/Arrow";
 import { GlideList } from "@/components/GlideList";
 import { IconTile } from "@/components/Icon";
 import { site } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
 import { RichText } from "@/lib/rich-text";
 
-export const metadata: Metadata = { title: "About" };
+export const metadata: Metadata = pageMetadata({
+  path: "/about",
+  title: "About",
+  description: "Hey, I'm Abhishek, a software engineer who builds backend systems, then breaks them to see how they work.",
+});
 
 const { paragraphs, tools, experience, openSource, achievements, painting } = site.about;
 

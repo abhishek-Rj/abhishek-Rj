@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "@/components/Arrow";
@@ -9,7 +10,10 @@ import { Thumbnail } from "@/components/Thumbnail";
 import { featuredProjects, site } from "@/lib/content";
 import { getContributions, summarise } from "@/lib/contributions";
 import { longDate } from "@/lib/dates";
+import { pageMetadata } from "@/lib/metadata";
 import { RichText } from "@/lib/rich-text";
+
+export const metadata: Metadata = pageMetadata({ path: "/", description: site.description });
 
 const profiles = ["GitHub", "LinkedIn", "X", "LeetCode", "Resume"] as const;
 

@@ -5,6 +5,10 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   // Everything in public/images is already sized and compressed.
   images: { unoptimized: true },
+  redirects: async () => [
+    // Version 1 had a page for this.
+    { source: "/experience", destination: "/about", permanent: true },
+  ],
 };
 
 export default nextConfig;

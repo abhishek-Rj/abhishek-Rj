@@ -4,9 +4,14 @@ import { IconTile } from "@/components/Icon";
 import { ProjectFilter } from "@/components/ProjectFilter";
 import { Thumbnail } from "@/components/Thumbnail";
 import { type Category, type Project, projects, site } from "@/lib/content";
+import { pageMetadata } from "@/lib/metadata";
 import { RichText } from "@/lib/rich-text";
 
-export const metadata: Metadata = { title: "All projects" };
+export const metadata: Metadata = pageMetadata({
+  path: "/projects",
+  title: "All projects",
+  description: `${projects.map((p) => p.title).join(", ")}.`,
+});
 
 const categories: { value: Category; label: string }[] = [
   { value: "web", label: "Web" },
