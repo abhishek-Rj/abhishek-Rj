@@ -59,6 +59,8 @@ export interface IconEntry {
   name: string;
   background: string;
   color: string;
+  /** A thin edge, for white tiles that would vanish on the light page. */
+  outline?: boolean;
   file?: string;
   text?: string;
 }

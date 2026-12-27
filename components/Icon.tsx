@@ -7,7 +7,7 @@ import { type IconEntry, icons } from "@/lib/content";
 export function IconTile({ set, name }: { set: keyof typeof icons; name: string }) {
   const entry = icons[set].find((i) => i.name === name);
   if (!entry) throw new Error(`No ${set} icon for ${name}`);
-  const style = { background: entry.background, color: entry.color };
+  const style = { background: entry.background, color: entry.color, boxShadow: entry.outline ? "inset 0 0 0 1px rgba(0,0,0,.13)" : undefined };
   if (entry.file?.startsWith("public/")) {
     return (
       <b aria-hidden="true" style={style}>

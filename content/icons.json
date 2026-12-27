@@ -86,8 +86,9 @@
     },
     {
       "name": "Linux",
-      "background": "#fcc624",
+      "background": "#ffffff",
       "color": "#111111",
+      "outline": true,
       "file": "icons/tools/linux.svg"
     }
   ],
