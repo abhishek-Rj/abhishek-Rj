@@ -85,10 +85,10 @@
       "file": "icons/tools/cloudflare.svg"
     },
     {
-      "name": "Arch Linux",
-      "background": "#12303f",
-      "color": "#3fb2ee",
-      "file": "icons/tools/arch-linux.svg"
+      "name": "Linux",
+      "background": "#fcc624",
+      "color": "#111111",
+      "file": "icons/tools/linux.svg"
     }
   ],
   "stack": [

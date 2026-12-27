@@ -36,7 +36,7 @@
     "tools": [
       ["Rust", "C++", "Go", "TypeScript"],
       ["Node.js", "Next.js", "PostgreSQL", "Redis", "Kafka"],
-      ["Docker", "Kubernetes", "AWS", "Terraform", "Cloudflare", "Arch Linux"]
+      ["Docker", "Kubernetes", "AWS", "Terraform", "Cloudflare", "Linux"]
     ],
     "experience": [
       {
