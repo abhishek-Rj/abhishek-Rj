@@ -29,7 +29,7 @@
   "about": {
     "paragraphs": [
       "Hey, I'm Abhishek, a **software engineer** who builds backend systems, then breaks them to see how they work. I finished my B.E. in **computer science and technology** at **Chandigarh University** in 2026.",
-      "These days I'm at [AfterQuery](https://experts.afterquery.com), building the environments that AI agents get tested in. Before that I was founding engineer at [Wiranium](https://wiranium.com) and freelanced on [Topprix](https://topprix.re).",
+      "Most recently I was at [AfterQuery](https://experts.afterquery.com), building the environments that AI agents get tested in. I was also founding engineer at [Wiranium](https://wiranium.com) and freelanced on [Topprix](https://topprix.re).",
       "Most of my work has been **backend services, databases, containers** and **LLM tooling**. Now I'm moving into systems and network programming, mostly in Rust and C++.",
       "For fun I've made [desktop widgets](https://github.com/abhishek-Rj/gnome-widgets) for GNOME, a [pixel world](https://webworld.abhishekraj.xyz) you can meet people in, and an [SSH manager](https://github.com/abhishek-Rj/russhx) that lives in the terminal. And yes, I use Arch."
     ],
@@ -40,11 +40,11 @@
     ],
     "experience": [
       {
-        "company": "AfterQuery", "role": "Software engineer, contract", "dates": "September 2025 – present", "href": "https://experts.afterquery.com", "logo": "/images/logos/afterquery.png",
-        "text": "I build reproducible Linux environments and verifiable tasks that test how well AI agents reason and use tools, then trace the cause when a build or a run goes wrong."
+        "company": "AfterQuery", "role": "Software engineer, contract", "dates": "September 2025 – September 2026", "href": "https://experts.afterquery.com", "logo": "/images/logos/afterquery.png",
+        "text": "Built reproducible Linux environments and verifiable tasks that test how well AI agents reason and use tools, then traced the cause when a build or a run went wrong."
       },
       {
-        "company": "Wiranium", "role": "Founding engineer", "dates": "January – November 2025", "href": "https://wiranium.com", "logo": "/images/logos/wiranium.png",
+        "company": "Wiranium", "role": "Founding engineer", "dates": "September – December 2025", "href": "https://wiranium.com", "logo": "/images/logos/wiranium.png",
         "text": "Built a Shopify plugin against return fraud: customer risk scores from Python and LLMs, a Remix and GraphQL front end on Postgres, and alerts that flag suspicious orders."
       },
       {
